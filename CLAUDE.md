@@ -1,0 +1,88 @@
+# West Valley Periodontics website: instructions for Claude
+
+This file is read automatically by Claude Code. It explains how the website works and how to make the changes the practice usually asks for. The person asking is usually **not a developer**: explain in plain language, make the change yourself, check it, and tell them what changed and where to see it.
+
+## What this is
+
+- The website for **West Valley Periodontics**, a periodontal practice with two offices: **Surprise** and **Avondale**, Arizona. Domain: **westvalleyperio.com**. Audience: patients (and referring dentists).
+- Built with **Astro 7 + Tailwind CSS 4**, hosted on **Cloudflare Workers** (free plan). Every page is static HTML; the only server code is the appointment form handler `POST /api/contact` (`src/pages/api/contact.ts`), which emails the practice through **Resend**.
+- There is **no CMS**. All text, lists and photos live in plain files in this repo (table below).
+- **Brand colors are fixed** (taken from the previous site and the logo). Do not rebrand: keep navy `#131A2D`, royal blue `#2E4392`, logo green `#4B7737`.
+- Page URLs are the **same as the old WordPress site** (e.g. `/laser-gum-surgery`, `/about-us`, `/contact-us`) so Google rankings carry over. Don't rename a page URL without adding a 301 in `public/_redirects`.
+
+## How to make a change (always follow this)
+
+1. Make the edit (recipes below).
+2. Run `npm install` once if `node_modules/` is missing (Node 22.23+).
+3. Run **`npm run build`** and **`npm run check`**. Both must finish with 0 errors.
+4. If the change affects how a page **looks** (photos, layout, new sections, long text), run `npm run dev` and look at the page at desktop (1440 px) and phone (390 px) widths; Playwright screenshots work well. Plain text or number edits only need the build and check.
+5. **Tell the user what you changed, then ask before publishing.** Publishing = pushing to the `main` branch: Cloudflare rebuilds and publishes in about 1–2 minutes. A failed build does **not** publish (the live site keeps the last good version).
+6. Keep `README.md`, `IMAGES.md` and **this file** accurate if you change how something works or the Status list below.
+7. If something is left unfinished (e.g. "photo coming later"), say so clearly in your summary.
+
+## Where everything lives
+
+| What | File |
+|---|---|
+| Phones, addresses, hours, **practice email**, social links, online-forms link, menus | `src/data/site.ts` |
+| Page text (SEO title/description, banner, every section, FAQs) | `src/content/pages/<page>.json`: home, services, about-us, team, patient-information, insurance, scheduling, contact-us |
+| Each service page (URL = file name) | `src/content/services/<url>.json` (8 files) |
+| Doctors (name, credentials, bio, photo) | `src/content/doctors.json` |
+| Patient reviews | `src/content/testimonials.json` |
+| Animated numbers (24+ years, 2 offices, 2,500+) | `src/content/stats.json` |
+| Association + insurance logos | `src/content/logos.json` + `public/images/logos/` |
+| **Every photo slot** (which image + alt text) | `src/data/images.ts` (see `IMAGES.md`) |
+| Photo files | `src/assets/images/` (optimized automatically at build) |
+| Logo artwork (mark, wordmark, tagline) | `src/assets/brand/` |
+| New-patient PDF paperwork | `public/forms/` |
+| Form fields & validation | `src/lib/contact.ts` (shared by browser and server) |
+| Old-URL redirects | `public/_redirects` |
+| Colors and fonts | `src/styles/global.css` (`@theme` block) |
+| Privacy / Terms / Accessibility | `src/pages/privacy.astro`, `terms.astro`, `accessibility.astro` |
+
+Content JSON is validated by `src/content.config.ts`; a missing field or broken JSON fails the build with a clear message (and therefore never goes live). Headings may contain `<em>…</em>` for the italic blue accent words, and `<br>` for a line break.
+
+## Common requests
+
+### Change a phone number, address or hours
+Edit `src/data/site.ts` (`offices` / `hours`). The header bar, footer, office cards, contact page, mobile call bar and Google structured data all update. If hours change, also update `openingHoursSpecification` in `src/layouts/Base.astro`.
+
+### Set or change the practice email
+`email` in `src/data/site.ts` (empty = hidden everywhere). The **inbox that receives form requests** is separate: the `CONTACT_TO_EMAIL` secret in Cloudflare (Workers & Pages → wvp-website → Settings → Variables and Secrets). Change both when the address changes.
+
+### Add, remove or edit a doctor
+Edit `src/content/doctors.json` (`order` controls position). Add the portrait (portrait 2:3, ~1200 px tall, JPEG) to `src/assets/images/`, register a slot in `src/data/images.ts`, and set `"image"` to that slot. **When a doctor leaves**, also search the whole repo for their name (`grep -ri "<last name>" src`), e.g. patient-information text ("Dr. Bohra, Dr. Siu or Dr. Chen") and reviews that name them, and check photos that show them (`IMAGES.md`).
+
+### Edit a service page / add a service
+Edit `src/content/services/<url>.json`. To add a service: copy an existing file with a new kebab-case name (that becomes the URL), set `order`, and add it to `serviceLinks` in `src/data/site.ts` (menus + footer).
+
+### Add a review
+Add an entry to `src/content/testimonials.json`. The lowest `order` is shown large. Only use real reviews, with the patient's permission; first names or "Patient" only.
+
+### Replace a photo
+1. Find the slot in `IMAGES.md` / `src/data/images.ts`.
+2. Prepare the file: fix rotation, JPEG quality ~84, long side **2400 px** for page banners (`*Hero`) or **1600 px** for others. Convert iPhone HEIC with `pillow-heif`.
+3. Save in `src/assets/images/` (kebab-case name), import it in `images.ts`, point the slot at it, write a real `alt` (banners keep `alt: ''`). Adjust `position` (CSS object-position) if the subject is cropped.
+4. **Real photos only**, no AI-generated images or graphics with baked-in text. Remove unused files. Update `IMAGES.md`.
+
+### Change the appointment form
+Fields are defined in `src/lib/contact.ts` (validation), `src/components/ContactForm.astro` (inputs) and `src/pages/api/contact.ts` (email). Change all three together. Keep the hidden `website` honeypot field.
+
+## Do not break
+
+- **One form only** (the appointment request on `/contact-us`). Don't add other forms.
+- Don't add an accessibility overlay widget, tracking cookies or chat widgets without asking; the privacy policy says the site has none.
+- Keep the mobile menu **outside** `<header>` (a blur/transform on the header collapses it) and keep `lockScroll()`/`unlockScroll()` for overlays (`src/scripts/scroll-lock.ts`).
+- Decorative big words use `data-text` + CSS `::before`, not real text (keeps contrast checks clean).
+- Tailwind 4: classes used with `@apply` must be declared with `@utility`; don't build class names dynamically.
+- Accessibility bar: **0 axe-core violations** (WCAG 2.2 AA). Motion: fade-ins on headings only.
+
+## Status (keep up to date)
+
+- **Practice email:** unknown. The old site's `hello@westvalleyperiodontics.com` is wrong; the correct address is pending. `email` in `site.ts` is empty, so it's hidden everywhere.
+- **Form delivery:** needs `RESEND_API_KEY` + `CONTACT_TO_EMAIL` in Cloudflare. Until then the form politely asks people to call.
+- **Dr. Katie Martin** has left the practice: removed everywhere (bio, photos, review, patient-info text). Don't re-add.
+- **Dr. Bohra's bio** is the humorous one from the old site, kept on purpose at the practice's request.
+- **Placeholder photo:** `aboutGroup` (group photo of the three current doctors) on the About page.
+- **Dental Implants page** text was rewritten from implant content elsewhere on the old site, because the old page was broken (redirect loop).
+- Cancellation notice standardized to **48 hours** (the old site said 24 in one place and 48 in another).
