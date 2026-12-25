@@ -36,7 +36,7 @@ const hero = img(page.hero.image);
     <div class="relative flex flex-col lg:grid lg:min-h-[min(46rem,calc(100svh-7.5rem))] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
       <div class="order-2 flex items-center lg:order-1">
         <div class="container-x lg:!mr-0 lg:!max-w-[42rem] lg:pr-14">
-          <div class="py-14 sm:py-20">
+          <div class="py-10 sm:py-20">
             <p class="kicker hero-in">{page.hero.kicker}</p>
             <h1 class="hero-in mt-6 h-display !text-white" style="--d:80ms" set:html={page.hero.title} />
             <p class="hero-in mt-7 max-w-xl text-lg leading-relaxed text-white/80" style="--d:160ms">{page.hero.lead}</p>
@@ -62,7 +62,7 @@ const hero = img(page.hero.image);
           </div>
         </div>
       </div>
-      <div class="relative order-1 h-[19rem] sm:h-[28rem] lg:order-2 lg:h-auto">
+      <div class="relative order-1 h-[14rem] sm:h-[24rem] lg:order-2 lg:h-auto">
         <Image
           src={hero.src}
           alt={hero.alt}
