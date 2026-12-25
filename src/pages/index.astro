@@ -4,7 +4,6 @@ import Base from '../layouts/Base.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import Photo from '../components/Photo.astro';
 import Icon from '../components/Icon.astro';
-import LogoRow from '../components/LogoRow.astro';
 import Stats from '../components/Stats.astro';
 import ServiceIndex from '../components/ServiceIndex.astro';
 import DoctorCards from '../components/DoctorCards.astro';
@@ -78,13 +77,6 @@ const hero = img(page.hero.image);
     <div aria-hidden="true" class="h-[3px] bg-gradient-to-r from-leaf via-leaf/70 to-royal"></div>
   </section>
 
-  <!-- CREDENTIALS -->
-  <section aria-labelledby="memberships" class="border-b border-line bg-white py-12">
-    <div class="container-x">
-      <h2 id="memberships" class="mb-8 text-center !font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">Proud members of</h2>
-      <LogoRow group="association" />
-    </div>
-  </section>
 
   <!-- INTRO + STATS -->
   <section class="section">
@@ -133,7 +125,7 @@ const hero = img(page.hero.image);
       </div>
       <ul class="grid gap-px self-end bg-white/10 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
         {
-          health.items.map((it, i) => (
+          health.items.map((it) => (
             <li class="bg-navy p-8">
               <span aria-hidden="true" class="block h-2.5 w-2.5 rotate-45 bg-leaf-light" />
               <h3 class="mt-6 font-display text-[1.75rem] !text-white">{it.title}</h3>

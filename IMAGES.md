@@ -5,7 +5,7 @@ All photos currently come from the old westvalleyperio.com. None show Dr. Katie 
 
 | Slot | Where it appears | Current file | Notes |
 |---|---|---|---|
-| `homeHero` | Home banner (right half) | `team-bohra-staff.jpg` | Dr. Bohra + clinical team with PerioView |
+| `homeHero` | Home banner (right half) | `team-bohra-staff.jpg` | Dr. Bohra + three team members (cropped on purpose: a former team member is cut out; don't restore the wider original) |
 | `homeIntro` | Home "Empowering healthy smiles" | `assistant-endoscope.jpg` | |
 | `homeTechnology` | Home "Technology" | `operatory-perioview.jpg` | |
 | `aboutHero` / `insuranceHero` | About / Insurance banners | `office-operatory.jpg` | |
@@ -19,8 +19,8 @@ All photos currently come from the old westvalleyperio.com. None show Dr. Katie 
 | `implantsHero` / `implantModel` | Dental Implants, All-On-Four | `implant-model.jpg` | stock photo from old site |
 | `allOnFourHero` / `allOnFourModel` | All-On-Four | `all-on-four-model.jpg` | 940 px wide |
 | `graftingHero` / `healthyGums` | Tissue Grafting | `healthy-gums.jpg` | 940 px wide |
-| `aboutOffice` | About "Our practice", Home & About video posters, Laser page | `office-operatory.jpg` | |
-| **`aboutGroup`** | About "The West Valley difference" | **placeholder** | Wanted: group photo of Dr. Bohra, Dr. Siu and Dr. Chen (portrait 4:5) |
-| `drBohra` / `drSiu` / `drChen` | Home + Team portraits | `dr-*.jpg` | 2:3 portraits |
+| `aboutOffice` | About "Our practice", Home & About video posters, Laser page | `office-operatory.jpg` | Cropped to hide the gas tank and hoses |
+| **`aboutGroup`** | About "The West Valley difference" | **placeholder** | Wanted: group photo of Dr. Bohra and Dr. Chen (portrait 4:5) |
+| `drBohra` / `drChen` | Home + Team portraits | `dr-*.jpg` | 2:3 portraits |
 
-Logos: `public/images/logos/` (associations: AAP, ABP, ADA, AzDA, CADS, Academy of Osseointegration; insurance: Delta Dental, MetLife, Cigna, Aetna). Brand artwork: `src/assets/brand/`.
+Logos: `public/images/logos/` (insurance: Delta Dental, MetLife, Cigna, Aetna). Brand artwork: `src/assets/brand/` (`wvp-mark.png` = the diamond used in the header/footer; `wvp-logo.png` = the original full logo, kept for reference).

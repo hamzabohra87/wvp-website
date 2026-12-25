@@ -15,24 +15,8 @@
     ]
   },
   {
-    "id": "trever-siu",
-    "order": 2,
-    "name": "Dr. Trever Siu",
-    "credentials": "DDS, MS",
-    "role": "Periodontist · Diplomate, American Board of Periodontology",
-    "image": "drSiu",
-    "bio": [
-      "Dr. Siu was raised in Vancouver, British Columbia, Canada, and attended the University of British Columbia, graduating with a Bachelor of Science in Biochemistry.",
-      "Immediately after college, he enrolled at Boston University for his dental school training and graduated with honors in 2004.",
-      "After dental school, Dr. Siu went on to specialty training at the University of Louisville, where he received a periodontal certificate and an M.S. degree in Oral Biology in 2007.",
-      "He then relocated to the Greater Phoenix Area in 2007, where he divides his work week between private practice and dental education at the Midwestern University College of Dental Medicine in Glendale, Arizona.",
-      "Dr. Siu is a diplomate of the American Board of Periodontology and received the 2012 Educator Award from the American Academy of Periodontology.",
-      "In his spare time, he enjoys spending time with his spouse and daughter, volunteers at local and international charitable events, and follows the success of his favorite professional sports teams."
-    ]
-  },
-  {
     "id": "clark-chen",
-    "order": 3,
+    "order": 2,
     "name": "Dr. Clark Chen",
     "credentials": "DMD",
     "role": "Periodontics & Prosthodontics",

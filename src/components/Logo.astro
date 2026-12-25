@@ -1,14 +1,12 @@
 ---
 /**
- * Horizontal West Valley Periodontics logo: the diamond mark + wordmark, both cut from the original logo artwork.
- * variant "light" = white wordmark for dark backgrounds.
+ * West Valley Periodontics logo: the original diamond mark + a typeset wordmark in the site's own fonts
+ * ("West Valley" in Newsreader, "PERIODONTICS" in Hanken Grotesk), so the logo matches the rest of the site.
+ * variant "light" = white/light-green text for dark backgrounds.
+ * The visible text ("West Valley Periodontics") is the link's accessible name; the tagline is hidden from screen readers.
  */
 import { Image } from 'astro:assets';
 import mark from '../assets/brand/wvp-mark.png';
-import wordmark from '../assets/brand/wvp-wordmark.png';
-import wordmarkWhite from '../assets/brand/wvp-wordmark-white.png';
-import tagline from '../assets/brand/wvp-tagline.png';
-import taglineWhite from '../assets/brand/wvp-tagline-white.png';
 
 interface Props {
   variant?: 'color' | 'light';
@@ -16,13 +14,36 @@ interface Props {
   class?: string;
 }
 const { variant = 'color', withTagline = false, class: className = '' } = Astro.props;
-const wm = variant === 'light' ? wordmarkWhite : wordmark;
-const tg = variant === 'light' ? taglineWhite : tagline;
+const light = variant === 'light';
 ---
-<span class:list={['flex items-center gap-3', className]}>
-  <Image src={mark} alt="" width={96} loading="eager" class="h-auto w-[2.6rem] shrink-0 sm:w-12" />
-  <span class="flex flex-col gap-1.5">
-    <Image src={wm} alt="" width={560} loading="eager" class="h-auto w-[10.5rem] sm:w-[13.5rem]" />
-    {withTagline && <Image src={tg} alt="" width={400} loading="lazy" class="h-auto w-[8.5rem] opacity-90 sm:w-[10rem]" />}
+<span class:list={['flex items-center gap-3 sm:gap-3.5', className]}>
+  <Image src={mark} alt="" width={112} loading="eager" class="h-auto w-[2.75rem] shrink-0 sm:w-[3.1rem]" />
+  <span class="flex flex-col">
+    <span
+      class:list={[
+        'whitespace-nowrap font-display text-[1.5rem] font-normal leading-[1] tracking-[-0.015em] sm:text-[1.75rem]',
+        light ? 'text-white' : 'text-navy',
+      ]}
+    >
+      West{' '}<em class:list={['font-light italic', light ? 'text-sky' : 'text-royal']}>Valley</em>
+    </span>
+    <span class="mt-[0.4rem] flex items-center gap-2">
+      <span aria-hidden="true" class:list={['h-px w-4 shrink-0', light ? 'bg-leaf-light' : 'bg-leaf']}></span>
+      <span
+        class:list={[
+          'whitespace-nowrap font-sans text-[0.625rem] font-semibold uppercase leading-none tracking-[0.34em] sm:text-[0.6875rem]',
+          light ? 'text-leaf-light' : 'text-leaf',
+        ]}
+      >
+        <span class="sr-only"> </span>Periodontics
+      </span>
+    </span>
+    {
+      withTagline && (
+        <span aria-hidden="true" class:list={['mt-3 font-display text-[0.9375rem] font-light italic leading-snug', light ? 'text-white/75' : 'text-steel']}>
+          Your ultimate team for modern periodontics
+        </span>
+      )
+    }
   </span>
 </span>

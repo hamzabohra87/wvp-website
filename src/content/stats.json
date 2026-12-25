@@ -1,5 +1,4 @@
 [
   { "id": "years", "order": 1, "value": "24+", "label": "Years caring for Arizona smiles" },
-  { "id": "offices", "order": 2, "value": "2", "label": "West Valley offices: Surprise & Avondale" },
-  { "id": "patients", "order": 3, "value": "2,500+", "label": "Healthy patients each month" }
+  { "id": "offices", "order": 2, "value": "2", "label": "West Valley offices: Surprise & Avondale" }
 ]

@@ -29,11 +29,11 @@ This file is read automatically by Claude Code. It explains how the website work
 | Each service page (URL = file name) | `src/content/services/<url>.json` (8 files) |
 | Doctors (name, credentials, bio, photo) | `src/content/doctors.json` |
 | Patient reviews | `src/content/testimonials.json` |
-| Animated numbers (24+ years, 2 offices, 2,500+) | `src/content/stats.json` |
-| Association + insurance logos | `src/content/logos.json` + `public/images/logos/` |
+| Animated numbers (24+ years, 2 offices) | `src/content/stats.json` |
+| Insurance logos | `src/content/logos.json` + `public/images/logos/` |
 | **Every photo slot** (which image + alt text) | `src/data/images.ts` (see `IMAGES.md`) |
 | Photo files | `src/assets/images/` (optimized automatically at build) |
-| Logo artwork (mark, wordmark, tagline) | `src/assets/brand/` |
+| Logo: diamond mark image in `src/assets/brand/`; the words "West Valley Periodontics" are typeset in the site fonts in `src/components/Logo.astro` |
 | New-patient PDF paperwork | `public/forms/` |
 | Form fields & validation | `src/lib/contact.ts` (shared by browser and server) |
 | Old-URL redirects | `public/_redirects` |
@@ -51,7 +51,7 @@ Edit `src/data/site.ts` (`offices` / `hours`). The header bar, footer, office ca
 `email` in `src/data/site.ts` (empty = hidden everywhere). The **inbox that receives form requests** is separate: the `CONTACT_TO_EMAIL` secret in Cloudflare (Workers & Pages → wvp-website → Settings → Variables and Secrets). Change both when the address changes.
 
 ### Add, remove or edit a doctor
-Edit `src/content/doctors.json` (`order` controls position). Add the portrait (portrait 2:3, ~1200 px tall, JPEG) to `src/assets/images/`, register a slot in `src/data/images.ts`, and set `"image"` to that slot. **When a doctor leaves**, also search the whole repo for their name (`grep -ri "<last name>" src`), e.g. patient-information text ("Dr. Bohra, Dr. Siu or Dr. Chen") and reviews that name them, and check photos that show them (`IMAGES.md`).
+Edit `src/content/doctors.json` (`order` controls position). Add the portrait (portrait 2:3, ~1200 px tall, JPEG) to `src/assets/images/`, register a slot in `src/data/images.ts`, and set `"image"` to that slot. **When a doctor leaves**, also search the whole repo for their name (`grep -ri "<last name>" src`), e.g. patient-information text ("Dr. Bohra or Dr. Chen") and reviews that name them, and check photos that show them (`IMAGES.md`).
 
 ### Edit a service page / add a service
 Edit `src/content/services/<url>.json`. To add a service: copy an existing file with a new kebab-case name (that becomes the URL), set `order`, and add it to `serviceLinks` in `src/data/site.ts` (menus + footer).
@@ -79,10 +79,14 @@ Fields are defined in `src/lib/contact.ts` (validation), `src/components/Contact
 
 ## Status (keep up to date)
 
-- **Practice email:** unknown. The old site's `hello@westvalleyperiodontics.com` is wrong; the correct address is pending. `email` in `site.ts` is empty, so it's hidden everywhere.
+- **Practice email:** `wvpfrontoffice@gmail.com` (shown in the footer, contact page and privacy policy). The old site's `hello@westvalleyperiodontics.com` was wrong.
+- **Hours:** Monday–Friday 8 AM–4 PM, closed weekends.
 - **Form delivery:** needs `RESEND_API_KEY` + `CONTACT_TO_EMAIL` in Cloudflare. Until then the form politely asks people to call.
-- **Dr. Katie Martin** has left the practice: removed everywhere (bio, photos, review, patient-info text). Don't re-add.
+- **Dr. Katie Martin** and **Dr. Trever Siu** have left the practice: removed everywhere (bios, photos, review, patient-info text). Don't re-add.
+- **Staff photo** (`team-bohra-staff.jpg`) is cropped to Dr. Bohra and three team members on purpose: a former team member was cropped out. Don't restore the wider original.
+- **Treatment-room photo** (`office-operatory.jpg`) is cropped to hide the gas tank and hoses on the left.
+- **Removed at the practice's request:** the "Proud members of" association logo banner, and the "2,500+ patients each month" stat.
 - **Dr. Bohra's bio** is the humorous one from the old site, kept on purpose at the practice's request.
-- **Placeholder photo:** `aboutGroup` (group photo of the three current doctors) on the About page.
+- **Placeholder photo:** `aboutGroup` (group photo of the current doctors, Dr. Bohra and Dr. Chen) on the About page.
 - **Dental Implants page** text was rewritten from implant content elsewhere on the old site, because the old page was broken (redirect loop).
 - Cancellation notice standardized to **48 hours** (the old site said 24 in one place and 48 in another).

@@ -4,7 +4,6 @@ import PageHero from '../components/PageHero.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import Photo from '../components/Photo.astro';
 import Faq from '../components/Faq.astro';
-import LogoRow from '../components/LogoRow.astro';
 import CtaBand from '../components/CtaBand.astro';
 import Icon from '../components/Icon.astro';
 import { getPage, section } from '../lib/content';
@@ -17,7 +16,6 @@ const firstVisit = section(page, 'firstVisit');
 const forms = section(page, 'forms');
 const financial = section(page, 'financial');
 const faq = section(page, 'faq');
-const associations = section(page, 'associations');
 
 const jump = [
   { label: 'Welcome', href: '#welcome' },
@@ -137,12 +135,6 @@ const jump = [
     </div>
   </section>
 
-  <section aria-labelledby="assoc" class="border-t border-line py-14">
-    <div class="container-x">
-      <h2 id="assoc" class="mb-8 text-center !font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">{associations.title}</h2>
-      <LogoRow group="association" />
-    </div>
-  </section>
 
   <CtaBand title="Questions before <em>your visit?</em>" lead="Our team is happy to help with forms, insurance or anything else." cta={{ label: 'Contact us', href: '/contact-us' }} />
 </Base>

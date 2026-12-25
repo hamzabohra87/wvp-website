@@ -29,7 +29,7 @@
 
 ## 4. Before launch: content to confirm
 
-See the Status list at the bottom of `CLAUDE.md`. Highlights: correct practice email, a group photo of the current doctors, Privacy Policy/Terms legal review, and the stats and video contents.
+See the Status list at the bottom of `CLAUDE.md`. Highlights: a group photo of the current doctors, Privacy Policy/Terms legal review, and the stats and video contents.
 
 ## 5. Access
 

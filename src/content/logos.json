@@ -1,10 +1,4 @@
 [
-  { "id": "aap", "group": "association", "name": "American Academy of Periodontology", "src": "/images/logos/aap.webp", "width": 234, "height": 90, "href": "https://www.perio.org/" },
-  { "id": "abp", "group": "association", "name": "The American Board of Periodontology", "src": "/images/logos/abp.webp", "width": 322, "height": 54 },
-  { "id": "ada", "group": "association", "name": "American Dental Association", "src": "/images/logos/ada.svg", "width": 76, "height": 24, "href": "https://www.ada.org/" },
-  { "id": "azda", "group": "association", "name": "Arizona Dental Association", "src": "/images/logos/azda.webp", "width": 423, "height": 69, "href": "https://www.azda.org/" },
-  { "id": "cads", "group": "association", "name": "Central Arizona Dental Society", "src": "/images/logos/cads.webp", "width": 440, "height": 62, "href": "https://cads.azda.org/" },
-  { "id": "ao", "group": "association", "name": "Academy of Osseointegration", "src": "/images/logos/academy-osseointegration.webp", "width": 253, "height": 160 },
   { "id": "delta", "group": "insurance", "name": "Delta Dental", "src": "/images/logos/delta-dental.webp", "width": 440, "height": 50 },
   { "id": "metlife", "group": "insurance", "name": "MetLife", "src": "/images/logos/metlife.webp", "width": 126, "height": 160 },
   { "id": "cigna", "group": "insurance", "name": "Cigna", "src": "/images/logos/cigna.webp", "width": 149, "height": 160 },

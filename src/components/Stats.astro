@@ -8,7 +8,7 @@ interface Props {
 const { class: className = '' } = Astro.props;
 const stats = await getStats();
 ---
-<dl class:list={['grid gap-px overflow-hidden bg-line sm:grid-cols-3', className]}>
+<dl class:list={['grid gap-px overflow-hidden bg-line sm:grid-cols-2', className]}>
   {
     stats.map((s) => (
       <div class="flex flex-col-reverse gap-2 bg-white px-6 py-7">

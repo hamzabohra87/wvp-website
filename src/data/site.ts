@@ -26,9 +26,8 @@ export const site = {
 
   /**
    * Practice email. Leave empty ('') to hide it everywhere.
-   * TODO: the old site's hello@westvalleyperiodontics.com is wrong; the correct address is still to come.
    */
-  email: '',
+  email: 'wvpfrontoffice@gmail.com',
 
   offices: [
     {
@@ -61,7 +60,7 @@ export const site = {
 
   /** Office hours, as listed on the current site. */
   hours: [
-    { days: 'Monday – Thursday', short: 'Mon – Thu', time: '8 AM – 4 PM' },
+    { days: 'Monday – Friday', short: 'Mon – Fri', time: '8 AM – 4 PM' },
     { days: 'Saturday – Sunday', short: 'Sat – Sun', time: 'Closed' },
   ],
 

@@ -15,7 +15,7 @@
       "title": "Why choose <em>our practice?</em>",
       "body": [
         "We’re delighted you’ve taken the first step toward better periodontal health. Our team puts your smile and overall well-being first, and we hope this site helps you understand your treatment options and answers your questions about periodontal care.",
-        "Our specialists, Dr. Bohra, Dr. Siu and Dr. Chen, are experts in periodontics and implant dentistry. We offer everything from conservative and surgical treatment of gum disease, to cosmetic procedures that enhance your smile, to dental implants that replace single or multiple missing teeth.",
+        "Our specialists, Dr. Bohra and Dr. Chen, are experts in periodontics and implant dentistry. We offer everything from conservative and surgical treatment of gum disease, to cosmetic procedures that enhance your smile, to dental implants that replace single or multiple missing teeth.",
         "We know medical and dental visits can be stressful. Our goal is to make every visit as comfortable and pleasant as possible, because your comfort is a vital part of quality care.",
         "We work closely with your dentist, but a referral is not necessary to visit our office. We also welcome referrals from existing patients and friends of the practice.",
         "Our practice is supported by an extraordinary staff of caring, dedicated professionals who take care of your surgical and administrative needs efficiently and seamlessly. We’re here to listen, answer your questions and find effective solutions. Please contact us with any questions about your care."
@@ -38,7 +38,7 @@
         { "title": "Comprehensive evaluation", "body": "A thorough examination of your mouth, gums and teeth, including a review of your medical and dental history to understand anything that might affect your periodontal health." },
         { "title": "X-rays and imaging", "body": "We may take X-rays or use other imaging for a detailed view of your oral structures, so we can accurately diagnose any underlying issues and plan treatment." },
         { "title": "Periodontal assessment", "body": "Your periodontist checks the health of your gums for signs of inflammation, pocket depth, gum disease or recession." },
-        { "title": "Discussion of findings", "body": "Dr. Bohra, Dr. Siu or Dr. Chen will explain what they found and recommend treatment options tailored to your needs." },
+        { "title": "Discussion of findings", "body": "Dr. Bohra or Dr. Chen will explain what they found and recommend treatment options tailored to your needs." },
         { "title": "Treatment planning", "body": "Together we create a personalized plan, which may include non-surgical treatment, surgical procedures or cosmetic periodontal procedures." },
         { "title": "Questions and concerns", "body": "Ask us anything. We want you to fully understand your condition and the proposed treatment." },
         { "title": "Comfort and care", "body": "Our friendly, professional staff guide you through each step so you feel at ease and well-informed." },
@@ -79,10 +79,6 @@
         { "q": "What is recovery like after gum surgery or dental implant placement?", "a": "It varies with the procedure and the patient. Generally, expect some mild discomfort and swelling, which can be managed with pain medication and ice packs. Following your periodontist’s post-operative instructions helps ensure a smooth recovery." },
         { "q": "How can I prevent periodontal disease at home?", "a": "Brush twice a day, floss daily and see your periodontist regularly for professional cleanings and check-ups. Avoiding tobacco, eating a balanced diet and managing conditions like diabetes also help keep your gums healthy." }
       ]
-    },
-    "associations": {
-      "kicker": "Professional memberships",
-      "title": "Proud members of"
     }
   }
 }

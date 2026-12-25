@@ -14,7 +14,6 @@ import operatoryPerioview from '../assets/images/operatory-perioview.jpg';
 import assistantEndoscope from '../assets/images/assistant-endoscope.jpg';
 import officeOperatory from '../assets/images/office-operatory.jpg';
 import drBohra from '../assets/images/dr-aziz-bohra.jpg';
-import drSiu from '../assets/images/dr-trever-siu.jpg';
 import drChen from '../assets/images/dr-clark-chen.jpg';
 import implantModel from '../assets/images/implant-model.jpg';
 import toothModelTray from '../assets/images/tooth-model-tray.jpg';
@@ -58,7 +57,7 @@ export const images = {
   graftingHero: { src: healthyGums, alt: '', position: '50% 40%' },
 
   // ---- Content photos
-  aboutGroup: { src: placeholder, alt: 'Placeholder for a group photo of Dr. Bohra, Dr. Siu and Dr. Chen', placeholder: true },
+  aboutGroup: { src: placeholder, alt: 'Placeholder for a group photo of Dr. Bohra and Dr. Chen', placeholder: true },
   aboutOffice: { src: officeOperatory, alt: 'A bright, modern treatment room at West Valley Periodontics' },
   gumExam: { src: gumExam, alt: 'A periodontist examining a patient’s gums with a dental mirror and probe' },
   scalingTreatment: { src: scalingTreatment, alt: 'A patient receiving a deep cleaning below the gumline' },
@@ -73,7 +72,6 @@ export const images = {
 
   // ---- Doctors (portraits, 2:3)
   drBohra: { src: drBohra, alt: 'Portrait of Dr. Aziz Bohra, periodontist' },
-  drSiu: { src: drSiu, alt: 'Portrait of Dr. Trever Siu, periodontist' },
   drChen: { src: drChen, alt: 'Portrait of Dr. Clark Chen' },
 } satisfies Record<string, ImageSlot>;
 
