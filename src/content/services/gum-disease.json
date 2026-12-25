@@ -18,14 +18,34 @@
       "Symptoms include red, swollen or tender gums, bleeding when brushing or flossing, persistent bad breath, receding gums, and loose or shifting teeth. Risk factors include poor oral hygiene, smoking, genetics, hormonal changes, certain medications, and health conditions such as diabetes.",
       "Prevention and early detection are crucial. Good daily hygiene and professional cleanings remove plaque and prevent inflammation. If you are diagnosed with gum disease, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, gum surgery or other care, depending on how advanced it is."
     ],
-    "image": "gumExam"
+    "image": "xrayConsult"
   },
-  "highlights": ["Red, swollen or bleeding gums", "Persistent bad breath", "Receding gums", "Loose or shifting teeth"],
+  "highlights": [
+    "Red, swollen or bleeding gums",
+    "Persistent bad breath",
+    "Receding gums",
+    "Loose or shifting teeth"
+  ],
   "faqs": [
-    { "q": "What is gum disease, and what causes it?", "a": "Gum disease, also known as periodontal disease, is an infection of the gums and supporting structures of the teeth. It is primarily caused by bacterial plaque buildup along the gumline, which triggers inflammation and, if left untreated, can progress to more severe stages of periodontitis." },
-    { "q": "What are the common symptoms of gum disease?", "a": "Common symptoms include red, swollen or tender gums, bleeding gums during brushing or flossing, persistent bad breath, receding gums, loose or shifting teeth, and changes in the way your teeth fit together when you bite." },
-    { "q": "How can gum disease be prevented?", "a": "Gum disease can be prevented through good oral hygiene: brushing at least twice a day, flossing daily to remove plaque between teeth, using an antiseptic mouthwash, and scheduling regular dental check-ups and cleanings." },
-    { "q": "What are the treatment options for gum disease?", "a": "Treatment depends on the severity of the condition. Early stages like gingivitis can often be reversed with professional cleanings and improved hygiene at home. For more advanced periodontitis, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, gum surgery and other interventions recommended by your periodontist." },
-    { "q": "Can gum disease affect overall health?", "a": "Yes. Gum disease has been linked to heart disease, diabetes, respiratory infections and adverse pregnancy outcomes. The inflammation and bacteria associated with gum disease can enter the bloodstream and affect other parts of the body, which is why healthy gums matter for your overall well-being." }
+    {
+      "q": "What is gum disease, and what causes it?",
+      "a": "Gum disease, also known as periodontal disease, is an infection of the gums and supporting structures of the teeth. It is primarily caused by bacterial plaque buildup along the gumline, which triggers inflammation and, if left untreated, can progress to more severe stages of periodontitis."
+    },
+    {
+      "q": "What are the common symptoms of gum disease?",
+      "a": "Common symptoms include red, swollen or tender gums, bleeding gums during brushing or flossing, persistent bad breath, receding gums, loose or shifting teeth, and changes in the way your teeth fit together when you bite."
+    },
+    {
+      "q": "How can gum disease be prevented?",
+      "a": "Gum disease can be prevented through good oral hygiene: brushing at least twice a day, flossing daily to remove plaque between teeth, using an antiseptic mouthwash, and scheduling regular dental check-ups and cleanings."
+    },
+    {
+      "q": "What are the treatment options for gum disease?",
+      "a": "Treatment depends on the severity of the condition. Early stages like gingivitis can often be reversed with professional cleanings and improved hygiene at home. For more advanced periodontitis, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, gum surgery and other interventions recommended by your periodontist."
+    },
+    {
+      "q": "Can gum disease affect overall health?",
+      "a": "Yes. Gum disease has been linked to heart disease, diabetes, respiratory infections and adverse pregnancy outcomes. The inflammation and bacteria associated with gum disease can enter the bloodstream and affect other parts of the body, which is why healthy gums matter for your overall well-being."
+    }
   ]
 }

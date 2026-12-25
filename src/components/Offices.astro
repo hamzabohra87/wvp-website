@@ -13,7 +13,7 @@ const H = headingLevel;
   {
     site.offices.map((o, i) => (
       <article class="relative border border-line bg-white p-8 sm:p-10">
-        <span aria-hidden="true" class="absolute right-8 top-8 font-display text-6xl font-light leading-none text-mist sm:right-10 sm:top-10">0{i + 1}</span>
+        <span aria-hidden="true" class="absolute right-8 top-8 font-display text-6xl font-light leading-none text-mist sm:right-10 sm:top-10" data-text={`0${i + 1}`} />
         <p class="kicker">Office</p>
         <H class="mt-3 h-card !text-[2rem]">{o.name}</H>
         <address class="mt-4 not-italic leading-relaxed text-text">

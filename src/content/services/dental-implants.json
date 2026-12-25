@@ -18,12 +18,26 @@
       "Compared with bridges or dentures, implants are a more permanent and stable solution. They don’t rely on neighboring teeth for support, and they help preserve the jawbone where a tooth has been lost.",
       "As periodontists, our doctors specialize in the gums and bone that implants depend on. We plan each implant precisely and work closely with your general dentist on the final restoration."
     ],
-    "image": "implantModel"
+    "image": "xrayConsult"
   },
-  "highlights": ["Single tooth, several teeth or a full arch", "Look and feel like natural teeth", "Help preserve the jawbone", "Planned and placed by specialists"],
+  "highlights": [
+    "Single tooth, several teeth or a full arch",
+    "Look and feel like natural teeth",
+    "Help preserve the jawbone",
+    "Planned and placed by specialists"
+  ],
   "faqs": [
-    { "q": "What are dental implants, and how do they compare with other options?", "a": "Dental implants are titanium posts surgically placed into the jawbone to serve as artificial tooth roots. They offer a permanent, stable way to replace missing teeth, and look and function more like natural teeth than bridges or dentures." },
-    { "q": "What is recovery like after implant placement?", "a": "Recovery varies with the procedure and the patient. Most people have some mild discomfort and swelling, which can be managed with pain medication and ice packs. Following your periodontist’s post-operative instructions helps ensure a smooth recovery." },
-    { "q": "What if I need to replace all of my teeth?", "a": "All-On-Four implant surgery restores a full arch of teeth on just four implants. See our All-On-Four page to learn more." }
+    {
+      "q": "What are dental implants, and how do they compare with other options?",
+      "a": "Dental implants are titanium posts surgically placed into the jawbone to serve as artificial tooth roots. They offer a permanent, stable way to replace missing teeth, and look and function more like natural teeth than bridges or dentures."
+    },
+    {
+      "q": "What is recovery like after implant placement?",
+      "a": "Recovery varies with the procedure and the patient. Most people have some mild discomfort and swelling, which can be managed with pain medication and ice packs. Following your periodontist’s post-operative instructions helps ensure a smooth recovery."
+    },
+    {
+      "q": "What if I need to replace all of my teeth?",
+      "a": "All-On-Four implant surgery restores a full arch of teeth on just four implants. See our All-On-Four page to learn more."
+    }
   ]
 }

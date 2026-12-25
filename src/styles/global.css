@@ -149,8 +149,8 @@
 /* Decorative oversized lettering: drawn from data-text so it is not read or contrast-checked as content. */
 [data-text]::before { content: attr(data-text); }
 .outline-word::before {
-  color: transparent;
-  -webkit-text-stroke: 1px currentColor;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.25px currentColor;
 }
 
 /* Hero entrance: pure CSS so the headline paints immediately (good for LCP). */

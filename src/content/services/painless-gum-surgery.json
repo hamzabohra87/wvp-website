@@ -18,14 +18,34 @@
       "Dr. Bohra and our periodontists specialize in gentle yet effective treatment of gum disease. Using laser technology and the PerioView dental endoscope, we precisely target infected tissue, minimizing discomfort and improving outcomes.",
       "With a tailored treatment plan and clear aftercare guidance, you can keep your gums healthy and enjoy a confident smile, without the fear of pain or complications."
     ],
-    "image": "painlessCare"
+    "image": "laserTreatment"
   },
-  "highlights": ["Laser-assisted", "Guided by the PerioView endoscope", "Less bleeding and swelling", "Faster healing"],
+  "highlights": [
+    "Laser-assisted",
+    "Guided by the PerioView endoscope",
+    "Less bleeding and swelling",
+    "Faster healing"
+  ],
   "faqs": [
-    { "q": "What is painless gum surgery?", "a": "Painless gum surgery refers to modern procedures, such as laser treatment, that minimize discomfort during gum care. They treat gum disease effectively while keeping you comfortable." },
-    { "q": "How is it different from traditional treatment?", "a": "It is minimally invasive. Traditional gum surgery may involve larger incisions and sutures, while laser techniques typically mean less bleeding, less swelling and faster healing." },
-    { "q": "Is painless gum surgery suitable for all gum conditions?", "a": "It is effective for a wide range of conditions, including gum disease, gingivitis and gum recession. Whether it is right for you depends on your diagnosis and your periodontist’s recommendation." },
-    { "q": "What can I expect during the procedure?", "a": "Your periodontist uses specialized laser technology to remove infected gum tissue while minimizing damage to healthy tissue. Most patients experience little to no pain during and after the procedure." },
-    { "q": "What are the benefits?", "a": "Less discomfort during and after treatment, faster recovery, minimal bleeding and swelling, and better gum health. The precision of the laser also preserves healthy tissue." }
+    {
+      "q": "What is painless gum surgery?",
+      "a": "Painless gum surgery refers to modern procedures, such as laser treatment, that minimize discomfort during gum care. They treat gum disease effectively while keeping you comfortable."
+    },
+    {
+      "q": "How is it different from traditional treatment?",
+      "a": "It is minimally invasive. Traditional gum surgery may involve larger incisions and sutures, while laser techniques typically mean less bleeding, less swelling and faster healing."
+    },
+    {
+      "q": "Is painless gum surgery suitable for all gum conditions?",
+      "a": "It is effective for a wide range of conditions, including gum disease, gingivitis and gum recession. Whether it is right for you depends on your diagnosis and your periodontist’s recommendation."
+    },
+    {
+      "q": "What can I expect during the procedure?",
+      "a": "Your periodontist uses specialized laser technology to remove infected gum tissue while minimizing damage to healthy tissue. Most patients experience little to no pain during and after the procedure."
+    },
+    {
+      "q": "What are the benefits?",
+      "a": "Less discomfort during and after treatment, faster recovery, minimal bleeding and swelling, and better gum health. The precision of the laser also preserves healthy tissue."
+    }
   ]
 }

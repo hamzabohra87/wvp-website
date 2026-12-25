@@ -9,3 +9,6 @@
 
 /images/*
   Cache-Control: public, max-age=2592000
+
+/forms/*
+  Cache-Control: public, max-age=86400

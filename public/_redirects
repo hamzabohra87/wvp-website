@@ -1,0 +1,46 @@
+# 301 redirects from retired WordPress URLs (westvalleyperio.com) to the new pages.
+# Every live page keeps its old URL, so only removed or broken addresses are listed here.
+# Trailing slashes on real pages are handled automatically (html_handling: drop-trailing-slash).
+/home                              /                             301
+/home/                             /                             301
+/blog                              /                             301
+/blog/                             /                             301
+/hello-world                       /                             301
+/hello-world/                      /                             301
+/feed                              /                             301
+/feed/                             /                             301
+/cookie-policy                     /privacy                      301
+/cookie-policy/                    /privacy                      301
+/privacy-policy                    /privacy                      301
+/privacy-policy/                   /privacy                      301
+/contact                           /contact-us                   301
+/contact/                          /contact-us                   301
+/about                             /about-us                     301
+/about/                            /about-us                     301
+/scaling-and-root-planning         /scaling-and-root-planing     301
+/scaling-and-root-planning/        /scaling-and-root-planing     301
+/services/dental-implants          /dental-implants              301
+/services/dental-implants/         /dental-implants              301
+/wp-sitemap.xml                    /sitemap-index.xml            301
+/sitemap_index.xml                 /sitemap-index.xml            301
+/wp-content/uploads/2024/06/NEW-PATIENT-PAPERWORK-ENGLISH.pdf  /forms/new-patient-paperwork-english.pdf  301
+/wp-content/uploads/2024/06/NEW-PATIENT-PAPERWORK-SPANISH.pdf  /forms/new-patient-paperwork-spanish.pdf  301
+# Old URLs ended in "/": send them permanently (301) to the same page without it.
+/about-us/                         /about-us                     301
+/team/                             /team                         301
+/services/                         /services                     301
+/patient-information/              /patient-information          301
+/insurance/                        /insurance                    301
+/scheduling/                       /scheduling                   301
+/contact-us/                       /contact-us                   301
+/painless-gum-surgery/             /painless-gum-surgery         301
+/laser-gum-surgery/                /laser-gum-surgery            301
+/perioview-dental-endoscope/       /perioview-dental-endoscope   301
+/dental-implants/                  /dental-implants              301
+/gum-disease/                      /gum-disease                  301
+/scaling-and-root-planing/         /scaling-and-root-planing     301
+/all-on-four-implant-surgery/      /all-on-four-implant-surgery  301
+/tissue-grafting/                  /tissue-grafting              301
+# Wildcard rules last
+/category/*                        /                             301
+/elementor-hf/*                    /                             301
