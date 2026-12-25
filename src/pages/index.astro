@@ -1,0 +1,225 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Photo from '../components/Photo.astro';
+import Icon from '../components/Icon.astro';
+import LogoRow from '../components/LogoRow.astro';
+import Stats from '../components/Stats.astro';
+import ServiceIndex from '../components/ServiceIndex.astro';
+import DoctorCards from '../components/DoctorCards.astro';
+import VideoCard from '../components/VideoCard.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Offices from '../components/Offices.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getPage, section } from '../lib/content';
+import { img } from '../data/images';
+import { site } from '../data/site';
+
+const page = await getPage('home');
+const intro = section(page, 'intro');
+const services = section(page, 'services');
+const health = section(page, 'health');
+const doctors = section(page, 'doctors');
+const technology = section(page, 'technology');
+const promise = section(page, 'promise');
+const testimonials = section(page, 'testimonials');
+const offices = section(page, 'offices');
+const cta = section(page, 'cta');
+const hero = img(page.hero.image);
+---
+<Base title={page.seo.title} description={page.seo.description}>
+  <!-- HERO: headline on navy (left), real team photo (right). No overlay on the photo. -->
+  <section class="on-dark relative overflow-hidden bg-navy text-white">
+    <div aria-hidden="true" class="pointer-events-none absolute -left-40 top-1/2 h-[30rem] w-[30rem] -translate-y-1/2 rotate-45 border border-white/[0.07]"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -left-24 top-1/2 h-[22rem] w-[22rem] -translate-y-1/2 rotate-45 border border-white/[0.05]"></div>
+    <div class="relative lg:grid lg:min-h-[min(46rem,calc(100svh-7.5rem))] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
+      <div class="order-2 flex items-center lg:order-1">
+        <div class="container-x lg:!mr-0 lg:!max-w-[42rem] lg:pr-14">
+          <div class="py-14 sm:py-20">
+            <p class="kicker hero-in">{page.hero.kicker}</p>
+            <h1 class="hero-in mt-6 h-display !text-white" style="--d:80ms" set:html={page.hero.title} />
+            <p class="hero-in mt-7 max-w-xl text-lg leading-relaxed text-white/80" style="--d:160ms">{page.hero.lead}</p>
+            <div class="hero-in mt-10 flex flex-wrap gap-3" style="--d:240ms">
+              <a href="/contact-us" class="btn-light">
+                Request an appointment
+                <Icon name="arrow" class="h-4 w-4" />
+              </a>
+              <a href="/services" class="btn-ghost-light">Explore services</a>
+            </div>
+            <ul class="hero-in mt-12 grid max-w-lg grid-cols-2 gap-px bg-white/10" style="--d:320ms" aria-label="Call an office">
+              {
+                site.offices.map((o) => (
+                  <li class="bg-navy">
+                    <a href={o.phoneHref} class="group block py-4 pr-4 transition-colors">
+                      <span class="block text-[0.75rem] font-semibold uppercase tracking-[0.18em] text-sky">{o.name}</span>
+                      <span class="mt-1 block font-display text-[1.5rem] leading-tight text-white group-hover:underline">{o.phone}</span>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="relative order-1 h-[19rem] sm:h-[28rem] lg:order-2 lg:h-auto">
+        <Image
+          src={hero.src}
+          alt={hero.alt}
+          widths={[640, 960, 1280, 1600, 2000]}
+          sizes="(min-width: 1024px) 52vw, 100vw"
+          loading="eager"
+          fetchpriority="high"
+          class="cut-bl absolute inset-0 h-full w-full object-cover [--cut:3.5rem] lg:[--cut:8rem]"
+          style={`object-position:${hero.position}`}
+        />
+      </div>
+    </div>
+    <div aria-hidden="true" class="h-[3px] bg-gradient-to-r from-leaf via-leaf/70 to-royal"></div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section aria-labelledby="memberships" class="border-b border-line bg-white py-12">
+    <div class="container-x">
+      <h2 id="memberships" class="mb-8 text-center !font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">Proud members of</h2>
+      <LogoRow group="association" />
+    </div>
+  </section>
+
+  <!-- INTRO + STATS -->
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="relative lg:col-span-6">
+        <Photo slot={intro.image!} class="cut-tr aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5] [--cut:5rem]" />
+        <div aria-hidden="true" class="absolute -bottom-6 -left-6 -z-10 hidden h-48 w-48 bg-mist lg:block"></div>
+      </div>
+      <div class="lg:col-span-6 lg:pt-8">
+        <SectionHeading kicker={intro.kicker} title={intro.title} />
+        <div class="prose-wvp mt-7 text-lg">{intro.body.map((p) => <p>{p}</p>)}</div>
+        <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+          {
+            intro.bullets.map((b) => (
+              <li class="flex items-start gap-3 text-[0.9875rem] text-navy">
+                <Icon name="check" class="mt-1 h-4 w-4 shrink-0 text-leaf" />
+                {b}
+              </li>
+            ))
+          }
+        </ul>
+        <Stats class="mt-12 border border-line" />
+        {intro.cta && <a href={intro.cta.href} class="link-arrow mt-10">{intro.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section bg-paper">
+    <div class="container-x">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <SectionHeading kicker={services.kicker} title={services.title} lead={services.lead} />
+        {services.cta && <a href={services.cta.href} class="btn-ghost shrink-0 self-start lg:self-auto">{services.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+      </div>
+      <div class="mt-14"><ServiceIndex /></div>
+    </div>
+  </section>
+
+  <!-- WHY IT MATTERS -->
+  <section class="on-dark relative overflow-hidden bg-navy py-24 text-white lg:py-32">
+    <div aria-hidden="true" class="outline-word pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-display text-[clamp(6rem,17vw,15rem)] font-light italic leading-none text-white/[0.09]" data-text="Whole-body health"></div>
+    <div class="container-x relative grid gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <SectionHeading kicker={health.kicker} title={health.title} class="[&_h2]:!text-white" />
+        <div class="prose-wvp mt-7 text-lg">{health.body.map((p) => <p>{p}</p>)}</div>
+      </div>
+      <ul class="grid gap-px self-end bg-white/10 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
+        {
+          health.items.map((it, i) => (
+            <li class="bg-navy p-8">
+              <span aria-hidden="true" class="block h-2.5 w-2.5 rotate-45 bg-leaf-light" />
+              <h3 class="mt-6 font-display text-[1.75rem] !text-white">{it.title}</h3>
+              <p class="mt-2 text-white/75">{it.body}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="section">
+    <div class="container-x">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <SectionHeading kicker={doctors.kicker} title={doctors.title} lead={doctors.lead} />
+        {doctors.cta && <a href={doctors.cta.href} class="btn-ghost shrink-0 self-start lg:self-auto">{doctors.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+      </div>
+      <div class="mt-14"><DoctorCards /></div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY -->
+  <section class="relative bg-mist">
+    <div class="lg:grid lg:grid-cols-2">
+      <Photo slot={technology.image!} class="h-72 sm:h-96 lg:h-full lg:min-h-[36rem]" sizes="(min-width: 1024px) 50vw, 100vw" />
+      <div class="container-x lg:!ml-0 lg:!max-w-[41rem]">
+        <div class="py-16 lg:py-24 lg:pl-16">
+          <SectionHeading kicker={technology.kicker} title={technology.title} />
+          <div class="prose-wvp mt-7 text-lg">{technology.body.map((p) => <p>{p}</p>)}</div>
+          {technology.cta && <a href={technology.cta.href} class="btn-primary mt-10">{technology.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMISE + VIDEO -->
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker={promise.kicker} title={promise.title} align="center" />
+      <div class="mt-14 grid gap-12 lg:grid-cols-12 lg:items-center">
+        <VideoCard youtubeId={promise.video!} title="Committed to a healthier tomorrow" poster="homeIntro" class="lg:col-span-7" />
+        <ol class="space-y-8 lg:col-span-5">
+          {
+            promise.items.map((it, i) => (
+              <li class="grid grid-cols-[3rem_1fr] gap-4">
+                <span aria-hidden="true" class="font-display text-[2rem] font-light leading-none text-leaf">{String(i + 1).padStart(2, '0')}</span>
+                <div>
+                  <h3 class="h-card">{it.title}</h3>
+                  <p class="mt-2">{it.body}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section relative overflow-hidden bg-paper">
+    <div aria-hidden="true" class="outline-word pointer-events-none absolute -right-8 top-10 select-none whitespace-nowrap font-display text-[clamp(6rem,16vw,14rem)] font-light italic leading-none text-navy/[0.07]" data-text="Trusted"></div>
+    <div class="container-x relative">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <SectionHeading kicker={testimonials.kicker} title={testimonials.title} />
+        {
+          testimonials.cta && (
+            <a href={testimonials.cta.href} target="_blank" rel="noopener" class="link-arrow shrink-0">
+              {testimonials.cta.label}
+              <Icon name="arrow-up-right" class="h-4 w-4" />
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          )
+        }
+      </div>
+      <div class="mt-14"><Testimonials /></div>
+    </div>
+  </section>
+
+  <!-- OFFICES -->
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker={offices.kicker} title={offices.title} lead={offices.lead} />
+      <div class="mt-12"><Offices /></div>
+    </div>
+  </section>
+
+  <CtaBand title={cta.title!} lead={cta.lead} cta={cta.cta} />
+</Base>

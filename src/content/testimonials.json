@@ -1,0 +1,30 @@
+[
+  {
+    "id": "fantastic-experience",
+    "order": 1,
+    "quote": [
+      "I had a fantastic experience with West Valley Periodontics, and I couldn’t be happier with the level of care and professionalism they provided. From the moment I walked in, I was greeted with a warm and friendly atmosphere that immediately put me at ease.",
+      "Dr. Bohra and his team were highly professional, taking the time to explain the procedures and answer all my questions. Their expertise and attention to detail gave me confidence in their abilities, which is crucial when seeking periodontal treatment. I would highly recommend West Valley Periodontics to anyone in need of periodontal services."
+    ],
+    "name": "Patient",
+    "source": "Google review"
+  },
+  {
+    "id": "special-needs",
+    "order": 2,
+    "quote": [
+      "We had a great experience! My son has special needs and I was a little nervous about his situation, but everyone was so helpful and made us feel at ease. From scheduling to the procedure, things went smoothly!"
+    ],
+    "name": "Patient’s parent",
+    "source": "Google review"
+  },
+  {
+    "id": "top-notch",
+    "order": 3,
+    "quote": [
+      "Top notch team. Kind and welcoming. Very clear cut and explanatory in their methods. They are so good, I would even trust them to perform open heart surgery on me, even though they have no knowledge or experience with such a procedure. Dr. Bohra and his support staff are excellent."
+    ],
+    "name": "Patient",
+    "source": "Google review"
+  }
+]

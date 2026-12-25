@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import DoctorCards from '../components/DoctorCards.astro';
+import Photo from '../components/Photo.astro';
+import VideoCard from '../components/VideoCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { getPage, section } from '../lib/content';
+
+const page = await getPage('team');
+const doctors = section(page, 'doctors');
+const staff = section(page, 'staff');
+const video = section(page, 'video');
+const cta = section(page, 'cta');
+---
+<Base title={page.seo.title} description={page.seo.description}>
+  <PageHero {...page.hero} crumbs={[{ label: 'About Us', href: '/about-us' }, { label: 'Our Team' }]} />
+
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker={doctors.kicker} title={doctors.title} />
+      <div class="mt-16"><DoctorCards variant="full" /></div>
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
+      <div class="lg:col-span-5">
+        <SectionHeading kicker={staff.kicker} title={staff.title} />
+        <div class="prose-wvp mt-7 text-lg">{staff.body.map((p) => <p>{p}</p>)}</div>
+      </div>
+      <div class="lg:col-span-7">
+        <VideoCard youtubeId={video.video!} title="Committed to a healthier smile" poster="homeHero" />
+      </div>
+    </div>
+  </section>
+
+  <CtaBand title={cta.title!} lead={cta.lead} cta={cta.cta} />
+</Base>

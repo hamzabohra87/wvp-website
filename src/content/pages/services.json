@@ -1,0 +1,35 @@
+{
+  "seo": {
+    "title": "Periodontal Services in Surprise & Avondale, AZ | West Valley Perio",
+    "description": "Gum disease treatment, scaling and root planing, laser and painless gum surgery, PerioView endoscopy, dental implants, All-On-Four and tissue grafting."
+  },
+  "hero": {
+    "kicker": "Periodontal services · Arizona",
+    "title": "Patient-focused <em>periodontists</em>",
+    "lead": "From a routine exam and cleaning to a full-mouth reconstruction, every treatment is planned around you.",
+    "image": "servicesHero"
+  },
+  "sections": {
+    "intro": {
+      "body": [
+        "Integrity, empathy and patient-centered care are the foundation of West Valley Periodontics, serving patients in Avondale and Surprise, Arizona. Our team brings a high level of expertise to every service we provide, whether it’s a routine preventive treatment or a comprehensive full-mouth reconstruction.",
+        "Most importantly, we put our patients’ needs first and work to earn your trust from your very first visit, and keep it for years to come."
+      ]
+    },
+    "list": {
+      "kicker": "Our services",
+      "title": "Find the right <em>treatment</em>"
+    },
+    "insurance": {
+      "kicker": "Insurance",
+      "title": "Insurance accepted",
+      "lead": "We file claims for you as a courtesy and accept a wide range of dental plans, including:",
+      "cta": { "label": "Insurance & financing", "href": "/insurance" }
+    },
+    "cta": {
+      "title": "Smile with <em>confidence and joy</em>",
+      "lead": "Not sure which treatment you need? That’s what your first visit is for.",
+      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+---
+<Base title="Request Sent | West Valley Periodontics" description="Thank you for your appointment request. A member of the West Valley Periodontics team will call you to confirm." noindex>
+  <section class="on-dark relative flex min-h-[70vh] items-center overflow-hidden bg-navy py-24 text-white">
+    <div aria-hidden="true" class="pointer-events-none absolute left-1/2 top-1/2 h-[32rem] w-[32rem] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-white/[0.07]"></div>
+    <div class="container-x relative text-center">
+      <p class="kicker justify-center">Request sent</p>
+      <h1 class="h-display mt-6 !text-white">Thank you.</h1>
+      <p class="mx-auto mt-6 max-w-xl text-lg text-white/80">Your request is on its way. A member of our team will call you to confirm your appointment.</p>
+      <div class="mt-10 flex flex-wrap justify-center gap-3">
+        <a href="/" class="btn-light">Back to home</a>
+        <a href="/patient-information#forms" class="btn-ghost-light">New patient forms</a>
+      </div>
+      <p class="mt-10 text-white/70">Need us sooner? Call {site.offices.map((o, i) => <>{i > 0 && ' or '}<a href={o.phoneHref} class="text-white underline underline-offset-4">{o.name} {o.phone}</a></>)}.</p>
+    </div>
+  </section>
+</Base>

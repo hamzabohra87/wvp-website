@@ -1,0 +1,97 @@
+---
+/** One template for all eight service pages. Content: src/content/services/<url>.json */
+import type { GetStaticPaths } from 'astro';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Photo from '../components/Photo.astro';
+import Faq from '../components/Faq.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import { getServices } from '../lib/content';
+
+export const getStaticPaths = (async () => {
+  const services = await getServices();
+  return services.map((s, i) => ({
+    params: { service: s.id },
+    props: { service: s, next: services[(i + 1) % services.length] },
+  }));
+}) satisfies GetStaticPaths;
+
+const { service, next } = Astro.props;
+const s = service.data;
+const all = await getServices();
+---
+<Base title={s.seo.title} description={s.seo.description}>
+  <PageHero kicker="Periodontal services · Arizona" title={s.hero.title} lead={s.hero.lead} image={s.hero.image} crumbs={[{ label: 'Services', href: '/services' }, { label: s.name }]} />
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="lg:col-span-7">
+        <SectionHeading title={s.detail.title} />
+        <div class="prose-wvp mt-8 text-lg">{s.detail.body.map((p) => <p>{p}</p>)}</div>
+        {
+          s.highlights.length > 0 && (
+            <ul class="mt-10 grid gap-px bg-line sm:grid-cols-2">
+              {s.highlights.map((h) => (
+                <li class="flex items-start gap-3 bg-white py-4 pr-4 text-navy">
+                  <Icon name="check" class="mt-1 h-4 w-4 shrink-0 text-leaf" />
+                  {h}
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+      <aside class="lg:col-span-5">
+        <Photo slot={s.detail.image} class="cut-tr aspect-[4/3] [--cut:4rem]" />
+        <nav aria-labelledby="other-services" class="mt-10 border-t-2 border-navy pt-6">
+          <h2 id="other-services" class="!font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">All services</h2>
+          <ul class="mt-4 divide-y divide-line">
+            {
+              all.map((o) => (
+                <li>
+                  <a
+                    href={`/${o.id}`}
+                    class="flex items-center justify-between gap-4 py-3 text-[0.9875rem] text-navy transition hover:text-royal aria-[current=page]:font-semibold aria-[current=page]:text-royal"
+                    aria-current={o.id === service.id ? 'page' : undefined}
+                  >
+                    {o.data.name}
+                    <Icon name="arrow" class="h-4 w-4 shrink-0 opacity-60" />
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </aside>
+    </div>
+  </section>
+
+  {
+    s.faqs.length > 0 && (
+      <section class="section bg-paper">
+        <div class="container-x grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-4">
+            <SectionHeading kicker="Frequently asked questions" title={`${s.name}: <em>your questions</em>`} />
+          </div>
+          <div class="lg:col-span-8">
+            <Faq faqs={s.faqs} />
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="border-b border-line">
+    <a href={`/${next.id}`} class="group container-x flex items-center justify-between gap-6 py-10">
+      <span>
+        <span class="kicker">Next service</span>
+        <span class="mt-2 block font-display text-[clamp(1.75rem,3vw,2.5rem)] font-light text-navy transition-colors group-hover:text-royal">{next.data.name}</span>
+      </span>
+      <Icon name="arrow" class="h-7 w-7 shrink-0 text-royal transition-transform group-hover:translate-x-1.5" />
+    </a>
+  </section>
+
+  <CtaBand title={`Ask us about <em>${s.name.toLowerCase().replace('perioview', 'PerioView').replace('all-on-four', 'All-On-Four')}</em>`} lead="Every plan starts with a conversation and a thorough exam. No referral needed." />
+</Base>

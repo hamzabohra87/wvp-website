@@ -1,0 +1,35 @@
+{
+  "seo": {
+    "title": "Meet Our Periodontists | West Valley Periodontics, Arizona",
+    "description": "Meet Dr. Aziz Bohra, Dr. Trever Siu and Dr. Clark Chen, the specialists in periodontics and implant dentistry at West Valley Periodontics in Surprise and Avondale."
+  },
+  "hero": {
+    "kicker": "Our team",
+    "title": "Meet the <em>specialists</em>",
+    "lead": "Skilled, compassionate professionals dedicated to your dental well-being, ready to provide personalized care and support on your oral health journey.",
+    "image": "teamHero"
+  },
+  "sections": {
+    "doctors": {
+      "kicker": "Oral health and wellness, our commitment",
+      "title": "Our <em>periodontists</em>"
+    },
+    "staff": {
+      "kicker": "Behind every visit",
+      "title": "An extraordinary <em>support team</em>",
+      "body": [
+        "Our doctors are supported by a caring, dedicated staff who take care of your surgical and administrative needs efficiently and seamlessly, so every visit feels easy."
+      ]
+    },
+    "video": {
+      "kicker": "Your partner in oral health",
+      "title": "Committed to a <em>healthier smile</em>",
+      "video": "36B9lWDdOB0"
+    },
+    "cta": {
+      "title": "Come <em>meet us</em>",
+      "lead": "Ready to take the first step toward a healthier smile? Schedule your appointment today.",
+      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+    }
+  }
+}

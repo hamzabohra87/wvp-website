@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import ServiceIndex from '../components/ServiceIndex.astro';
+import LogoRow from '../components/LogoRow.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import { getPage, section } from '../lib/content';
+
+const page = await getPage('services');
+const intro = section(page, 'intro');
+const list = section(page, 'list');
+const insurance = section(page, 'insurance');
+const cta = section(page, 'cta');
+---
+<Base title={page.seo.title} description={page.seo.description}>
+  <PageHero {...page.hero} crumbs={[{ label: 'Services' }]} />
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <SectionHeading kicker={list.kicker} title={list.title} />
+      </div>
+      <div class="prose-wvp text-lg lg:col-span-7 lg:col-start-6">
+        {intro.body.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+    <div class="container-x mt-16">
+      <ServiceIndex images headingLevel="h2" />
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="container-x">
+      <SectionHeading kicker={insurance.kicker} title={insurance.title} lead={insurance.lead} align="center" />
+      <LogoRow group="insurance" class="mt-12" />
+      {
+        insurance.cta && (
+          <div class="mt-12 text-center">
+            <a href={insurance.cta.href} class="link-arrow">{insurance.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <CtaBand title={cta.title!} lead={cta.lead} cta={cta.cta} />
+</Base>

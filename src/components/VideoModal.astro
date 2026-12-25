@@ -1,0 +1,60 @@
+---
+/**
+ * One shared, accessible video dialog. Any element with [data-youtube-id] opens it.
+ * The YouTube player (privacy-enhanced youtube-nocookie.com) loads only after a click.
+ */
+import Icon from './Icon.astro';
+---
+<dialog
+  id="video-modal"
+  class="m-auto w-[min(92vw,64rem)] max-w-none overflow-visible bg-transparent p-0 backdrop:bg-navy/90"
+  aria-labelledby="video-modal-title"
+>
+  <div class="relative">
+    <div class="mb-3 flex items-center justify-between gap-4 text-white">
+      <h2 id="video-modal-title" class="font-display text-2xl font-light !text-white"></h2>
+      <button type="button" class="flex h-11 w-11 shrink-0 items-center justify-center border border-white/30 text-white transition hover:bg-white hover:text-navy" data-close>
+        <Icon name="close" class="h-5 w-5" />
+        <span class="sr-only">Close video</span>
+      </button>
+    </div>
+    <div class="relative aspect-video overflow-hidden bg-black shadow-2xl" data-frame></div>
+  </div>
+</dialog>
+
+<script>
+  import { lockScroll, unlockScroll } from '../scripts/scroll-lock';
+
+  const dialog = document.getElementById('video-modal') as HTMLDialogElement;
+  const frame = dialog.querySelector<HTMLElement>('[data-frame]')!;
+  const title = dialog.querySelector('#video-modal-title')!;
+  let opener: HTMLElement | null = null;
+
+  document.addEventListener('click', (e) => {
+    const trigger = (e.target as HTMLElement).closest<HTMLElement>('[data-youtube-id]');
+    if (!trigger) return;
+    opener = trigger;
+    const label = trigger.dataset.videoTitle ?? 'Video';
+    title.textContent = label;
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(trigger.dataset.youtubeId!)}?autoplay=1&rel=0&modestbranding=1`;
+    iframe.title = label;
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    iframe.allowFullscreen = true;
+    iframe.className = 'absolute inset-0 h-full w-full';
+    frame.replaceChildren(iframe);
+    dialog.showModal();
+    lockScroll();
+  });
+
+  const close = () => dialog.close();
+  dialog.querySelector('[data-close]')!.addEventListener('click', close);
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) close();
+  });
+  dialog.addEventListener('close', () => {
+    frame.replaceChildren();
+    unlockScroll();
+    opener?.focus();
+  });
+</script>

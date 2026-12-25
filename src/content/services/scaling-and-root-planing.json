@@ -1,0 +1,31 @@
+{
+  "order": 2,
+  "name": "Scaling and Root Planing",
+  "summary": "A non-surgical deep cleaning that removes plaque and tartar below the gumline so your gums can heal.",
+  "seo": {
+    "title": "Scaling and Root Planing (Deep Cleaning) | West Valley Periodontics",
+    "description": "Non-surgical deep cleaning for gum disease in Surprise and Avondale, AZ. Scaling and root planing removes plaque and tartar below the gumline so gums can heal."
+  },
+  "hero": {
+    "title": "Scaling and Root Planing",
+    "lead": "A non-surgical deep cleaning that clears plaque, tartar and bacterial toxins from below the gumline, so your gums can reattach and heal.",
+    "image": "scalingHero"
+  },
+  "detail": {
+    "title": "Restoring <em>gum health</em>, without surgery",
+    "body": [
+      "Scaling and root planing is a non-surgical procedure for treating gum disease. Your hygienist or periodontist carefully removes plaque and tartar from above and below the gumline (scaling), then smooths the root surfaces of the teeth (root planing) to remove bacterial toxins and help the gum tissue heal.",
+      "Removing these irritants reduces gum inflammation, a hallmark of gum disease. It also helps shrink the pockets that form between the gums and teeth, where bacteria thrive and cause further damage.",
+      "Depending on how advanced the gum disease is and how much buildup there is, treatment may be spread over several visits. This lets us clean every affected area thoroughly and gives your gums the best chance to heal and reattach to the teeth."
+    ],
+    "image": "scalingTreatment"
+  },
+  "highlights": ["Non-surgical", "Local anesthetic for comfort", "Reduces pocket depth", "One or more visits, depending on need"],
+  "faqs": [
+    { "q": "What is scaling and root planing (SRP), and how is it different from a regular cleaning?", "a": "SRP is a deep cleaning performed to treat gum disease. Unlike a regular cleaning, it removes plaque, tartar (calculus) and bacterial toxins from below the gumline and smooths the root surfaces of the teeth to help the gum tissue heal." },
+    { "q": "Who may benefit from scaling and root planing?", "a": "Patients with gum disease, with symptoms such as red, swollen or bleeding gums, gum recession and deep gum pockets. Your dentist or periodontist will evaluate your gums and decide whether SRP is needed." },
+    { "q": "Is scaling and root planing painful?", "a": "Some sensitivity may occur during and after the procedure, but local anesthesia is often used to keep you comfortable. The goal is to clean thoroughly below the gumline without undue discomfort." },
+    { "q": "How many sessions are needed?", "a": "It depends on the extent of the gum disease and the areas that need treatment. Mild cases may be completed in one or two sessions, while more severe cases may need several appointments." },
+    { "q": "What can I expect afterward, and how do I keep my gums healthy?", "a": "You may notice slight gum sensitivity or mild discomfort, which can usually be managed with over-the-counter pain relievers. Follow your periodontist’s instructions: attend follow-up visits, brush and floss regularly, use any prescribed medication as directed, and keep up with regular cleanings to prevent gum disease from coming back." }
+  ]
+}

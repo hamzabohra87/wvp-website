@@ -1,0 +1,188 @@
+@import 'tailwindcss';
+
+/*
+ * West Valley Periodontics design tokens.
+ * Colors come from the current westvalleyperio.com (Elementor global colors) and the logo artwork.
+ * Brand is unchanged; only the presentation is new.
+ *   navy   #131A2D  Elementor "primary" (headings, dark bands, footer)
+ *   ink    #232E4E  secondary navy used in the old site's cards
+ *   royal  #2E4392  Elementor "accent" (buttons, links) ≈ logo blue #2F3B98
+ *   steel  #496491  muted blue used across the old site
+ *   leaf   #4B7737  logo diamond green (used sparingly: the diamond motif)
+ *   text   #54595F  Elementor "text" gray
+ *   paper  #F8F8F8  Elementor light section background
+ */
+@theme {
+  --color-navy: #131a2d;
+  --color-navy-900: #0d1322;
+  --color-ink: #232e4e;
+  --color-royal: #2e4392;
+  --color-royal-dark: #243677;
+  --color-logo: #2f3b98;
+  --color-steel: #496491;
+  --color-sky: #b9c6ec; /* royal, lightened for text on navy (AA on #131A2D) */
+  --color-mist: #eef1f8; /* royal-tinted light background */
+  --color-leaf: #4b7737;
+  --color-leaf-light: #9cc487; /* leaf, lightened for use on navy */
+  --color-text: #54595f;
+  --color-paper: #f8f8f8;
+  --color-line: #e2e5ec;
+
+  --font-display: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 7rem;
+  }
+  body {
+    @apply bg-white font-sans text-text;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-navy;
+    font-variant-numeric: lining-nums;
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  /* Emphasis inside headings: italic royal (e.g. "Healthy gums, <em>for life</em>") */
+  h1 em, h2 em, h3 em { font-style: italic; color: var(--color-royal); font-weight: inherit; }
+  .on-dark h1 em, .on-dark h2 em, .on-dark h3 em { color: var(--color-sky); }
+  .font-display { font-variant-numeric: lining-nums; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-royal); color: white; }
+
+  :focus-visible {
+    outline: 2px solid var(--color-royal);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .on-dark :focus-visible { outline-color: white; }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-[82rem] px-5 sm:px-8 lg:px-12;
+}
+@utility section {
+  @apply relative py-20 sm:py-24 lg:py-28;
+}
+
+/* Small label above headings, led by the logo's green diamond. */
+@utility kicker {
+  @apply inline-flex items-center gap-2.5 text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-steel;
+  &::before {
+    content: '';
+    @apply inline-block h-[7px] w-[7px] rotate-45 bg-leaf;
+  }
+  .on-dark & { @apply text-sky; }
+  .on-dark &::before { @apply bg-leaf-light; }
+}
+@utility h-display {
+  @apply font-display font-light text-navy;
+  font-size: clamp(2.75rem, 6vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+@utility h-section {
+  @apply font-display font-light text-navy;
+  font-size: clamp(2.125rem, 4vw, 3.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.018em;
+}
+@utility h-card {
+  @apply font-display font-normal text-navy;
+  font-size: clamp(1.375rem, 1.8vw, 1.75rem);
+  line-height: 1.15;
+}
+@utility lead {
+  @apply text-lg leading-relaxed text-text sm:text-xl;
+}
+@utility prose-wvp {
+  & a { @apply font-medium text-royal underline decoration-royal/40 underline-offset-4 hover:decoration-royal; }
+  & p + p { @apply mt-5; }
+  .on-dark & p { @apply text-white/80; }
+}
+
+/* Buttons: squared, tracked caps. Deliberately not pills. */
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-3 rounded-[2px] px-6 py-3 text-[0.8125rem] font-semibold uppercase tracking-[0.14em] transition duration-300;
+  transition-timing-function: var(--ease-soft);
+  & svg { @apply transition-transform duration-300; }
+  &:hover svg { @apply translate-x-0.5; }
+}
+@utility btn-primary {
+  @apply btn bg-royal text-white hover:bg-navy;
+}
+@utility btn-light {
+  @apply btn bg-white text-navy hover:bg-mist;
+}
+@utility btn-ghost {
+  @apply btn border border-navy/25 text-navy hover:border-navy hover:bg-navy hover:text-white;
+}
+@utility btn-ghost-light {
+  @apply btn border border-white/40 text-white hover:border-white hover:bg-white hover:text-navy;
+}
+@utility link-arrow {
+  @apply inline-flex items-center gap-2 text-[0.8125rem] font-semibold uppercase tracking-[0.14em] text-royal transition-colors hover:text-navy;
+  & svg { @apply transition-transform duration-300; }
+  &:hover svg { @apply translate-x-1; }
+  .on-dark & { @apply text-sky hover:text-white; }
+}
+
+/* Signature cut: one corner clipped at 45°, echoing the diamond in the logo. Only on images and panels, never on focusable elements. */
+@utility cut-tr {
+  clip-path: polygon(0 0, calc(100% - var(--cut, 3.5rem)) 0, 100% var(--cut, 3.5rem), 100% 100%, 0 100%);
+}
+@utility cut-bl {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, var(--cut, 3.5rem) 100%, 0 calc(100% - var(--cut, 3.5rem)));
+}
+
+/* Decorative oversized lettering: drawn from data-text so it is not read or contrast-checked as content. */
+[data-text]::before { content: attr(data-text); }
+.outline-word::before {
+  color: transparent;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+/* Hero entrance: pure CSS so the headline paints immediately (good for LCP). */
+.hero-in {
+  animation: hero-in 1s var(--ease-soft) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes hero-in {
+  from { opacity: 0.01; transform: translate3d(0, 18px, 0); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Scroll-reveal (used on section headings only). Elements start hidden only when JS is available. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.9s var(--ease-soft), transform 0.9s var(--ease-soft);
+}
+.js [data-reveal].is-visible { opacity: 1; transform: none; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js [data-reveal] { opacity: 1; transform: none; }
+}

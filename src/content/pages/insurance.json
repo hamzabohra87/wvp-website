@@ -1,0 +1,47 @@
+{
+  "seo": {
+    "title": "Insurance & Financing | West Valley Periodontics, Arizona",
+    "description": "We accept a wide range of dental insurance plans and file claims for you. CareCredit and Lending Club financing available at West Valley Periodontics."
+  },
+  "hero": {
+    "kicker": "Insurance & financing",
+    "title": "Financing <em>your care</em>",
+    "lead": "We accept a wide range of dental insurance plans, and our team will help you make the most of your benefits.",
+    "image": "insuranceHero"
+  },
+  "sections": {
+    "insurance": {
+      "kicker": "Dental insurance",
+      "title": "All plans <em>accepted</em>",
+      "body": [
+        "As a courtesy, our office files your insurance electronically, and all plans are accepted. Contact us with your insurance information and our team will verify your coverage and explain your benefits.",
+        "We give an estimate of coverage based on your plan information, but we can’t guarantee payment on behalf of your insurance provider. It is your responsibility to know your plan and its benefits.",
+        "We bill your insurance company and track claims for you. Please keep us informed of any changes to your plan. Most insurers respond to claims within four to six weeks; any remaining cost is your responsibility. You are responsible for our fees regardless of your insurance coverage."
+      ]
+    },
+    "other": {
+      "kicker": "Other options",
+      "title": "Flexible <em>financing</em>",
+      "body": [
+        "CareCredit and Lending Club financing are also accepted. Please note that the patient portion or co-pay is due at the time of service."
+      ]
+    },
+    "faq": {
+      "kicker": "Frequently asked questions",
+      "title": "Insurance <em>questions</em>",
+      "faqs": [
+        { "q": "Does your office accept my dental insurance?", "a": "We accept a wide range of dental insurance plans. Please contact our office with your insurance information, and our team will be happy to verify coverage and explain your benefits." },
+        { "q": "What if I don’t have dental insurance?", "a": "We offer several payment options to make quality periodontal care accessible. Our team can discuss payment plans and financing tailored to your needs." },
+        { "q": "How does insurance coverage work for periodontal procedures?", "a": "Coverage varies with your plan and the treatment you need. Our staff is experienced in working with insurance companies and will help you maximize your benefits." },
+        { "q": "Will I have out-of-pocket costs?", "a": "That depends on your coverage and your treatment plan. We will give you a detailed breakdown of any potential costs before treatment begins." },
+        { "q": "Do I need a referral from my general dentist?", "a": "In most cases, no. We do encourage communication between our office and your dentist so your care is coordinated." },
+        { "q": "What if my insurance doesn’t cover the full cost?", "a": "We offer flexible payment options to help you manage any remaining balance. Our financial team will work with you to find a solution that fits your budget." }
+      ]
+    },
+    "cta": {
+      "title": "Questions about <em>your coverage?</em>",
+      "lead": "Call either office and our team will check your benefits before your visit.",
+      "cta": { "label": "Contact us", "href": "/contact-us" }
+    }
+  }
+}

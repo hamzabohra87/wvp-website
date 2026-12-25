@@ -1,0 +1,31 @@
+---
+/** A static row of logos (professional associations or insurance plans). No scrolling animation. */
+import { getLogos } from '../lib/content';
+
+interface Props {
+  group: 'association' | 'insurance';
+  class?: string;
+}
+const { group, class: className = '' } = Astro.props;
+const logos = await getLogos(group);
+---
+<ul class:list={['flex flex-wrap items-center justify-center gap-x-12 gap-y-8 sm:gap-x-16', className]}>
+  {
+    logos.map((l) => {
+      const h = group === 'insurance' ? 44 : 40;
+      const w = Math.round((l.width / l.height) * h);
+      const image = <img src={l.src} alt={l.name} width={w} height={h} loading="lazy" decoding="async" class="h-auto max-h-11 w-auto max-w-[11rem] object-contain grayscale-[35%] transition hover:grayscale-0" style={`height:${h}px`} />;
+      return (
+        <li>
+          {l.href ? (
+            <a href={l.href} target="_blank" rel="noopener" class="block">
+              {image}
+            </a>
+          ) : (
+            image
+          )}
+        </li>
+      );
+    })
+  }
+</ul>

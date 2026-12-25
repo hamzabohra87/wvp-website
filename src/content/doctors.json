@@ -1,0 +1,47 @@
+[
+  {
+    "id": "aziz-bohra",
+    "order": 1,
+    "name": "Dr. Aziz Bohra",
+    "credentials": "DDS, MS",
+    "role": "Periodontist",
+    "image": "drBohra",
+    "bio": [
+      "Dr. Aziz Bohra’s life reads less like a conventional dentist’s biography and more like the plot of a wildly imaginative novel. Born into a family that mistook a parenting guide for a Spartan warrior training manual, young Aziz was dispatched to Africa at the tender age of eight. There, amidst the wild, he honed his survival skills—skills that, unbeknownst to him, would later make dental extractions seem like child’s play.",
+      "Upon his triumphant return, the Bohras, now thoroughly impressed with their own unconventional child-rearing success, moved to California. Here, Aziz continued his education, which was a breeze thanks to his unique upbringing. By the age of 13, he was already too much for the educational system, outsmarting his peers to the point of causing them existential crises and was promptly asked to leave college for being too brilliant.",
+      "At 25, Marquette Dental School, recognizing a talent that comes once in a lifetime (or, in Aziz’s case, once in a millennium), awarded him an honorary dental degree for his groundbreaking discovery of teeth. Yes, you read that right. Dr. Bohra discovered teeth, a revelation so profound it reshaped our understanding of human anatomy overnight.",
+      "Not one to rest on his laurels, Dr. Bohra then went on to invent a novel technique for treating periodontal disease at the University of Louisville. This innovation sparked such jealousy among his peers that he was compelled to relocate to the then-small village of Phoenix, Arizona. There, through sheer dental prowess and a series of questionable urban development projects, he transformed Phoenix into the metropolis it is today, now known as the seventh largest city in the U.S.",
+      "Today, Dr. Bohra reigns supreme in his beloved Phoenix, a city he built with his bare hands (and an assortment of dental tools). His practice, renowned for bringing both smiles and tears to its clientele, is a testament to a life less ordinary. Staff and patients alike bask in the unique misery that only a visit to Dr. Bohra can provide, forever grateful for the pain, the fear, and the unparalleled dental experience."
+    ]
+  },
+  {
+    "id": "trever-siu",
+    "order": 2,
+    "name": "Dr. Trever Siu",
+    "credentials": "DDS, MS",
+    "role": "Periodontist · Diplomate, American Board of Periodontology",
+    "image": "drSiu",
+    "bio": [
+      "Dr. Siu was raised in Vancouver, British Columbia, Canada, and attended the University of British Columbia, graduating with a Bachelor of Science in Biochemistry.",
+      "Immediately after college, he enrolled at Boston University for his dental school training and graduated with honors in 2004.",
+      "After dental school, Dr. Siu went on to specialty training at the University of Louisville, where he received a periodontal certificate and an M.S. degree in Oral Biology in 2007.",
+      "He then relocated to the Greater Phoenix Area in 2007, where he divides his work week between private practice and dental education at the Midwestern University College of Dental Medicine in Glendale, Arizona.",
+      "Dr. Siu is a diplomate of the American Board of Periodontology and received the 2012 Educator Award from the American Academy of Periodontology.",
+      "In his spare time, he enjoys spending time with his spouse and daughter, volunteers at local and international charitable events, and follows the success of his favorite professional sports teams."
+    ]
+  },
+  {
+    "id": "clark-chen",
+    "order": 3,
+    "name": "Dr. Clark Chen",
+    "credentials": "DMD",
+    "role": "Periodontics & Prosthodontics",
+    "image": "drChen",
+    "bio": [
+      "Dr. Clark Chen grew up in Northern California and attended the University of California, San Diego, where he received his Bachelor of Science in Bioengineering.",
+      "He then moved to Arizona for his dental training at the Arizona School of Dentistry & Oral Health (ASDOH). After graduating, he completed a three-year residency in prosthodontics at the University of California, San Francisco.",
+      "He was recruited back to Arizona to serve as full-time faculty in the prosthodontic department at his alma mater. During his three years on faculty he developed a desire for further surgical training, so he returned to California for a three-year periodontics residency at the University of California, Los Angeles.",
+      "After graduating, Dr. Chen found his way back to Arizona once again, where he divides his time between private practice and teaching at ASDOH."
+    ]
+  }
+]

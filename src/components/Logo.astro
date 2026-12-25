@@ -1,0 +1,28 @@
+---
+/**
+ * Horizontal West Valley Periodontics logo: the diamond mark + wordmark, both cut from the original logo artwork.
+ * variant "light" = white wordmark for dark backgrounds.
+ */
+import { Image } from 'astro:assets';
+import mark from '../assets/brand/wvp-mark.png';
+import wordmark from '../assets/brand/wvp-wordmark.png';
+import wordmarkWhite from '../assets/brand/wvp-wordmark-white.png';
+import tagline from '../assets/brand/wvp-tagline.png';
+import taglineWhite from '../assets/brand/wvp-tagline-white.png';
+
+interface Props {
+  variant?: 'color' | 'light';
+  withTagline?: boolean;
+  class?: string;
+}
+const { variant = 'color', withTagline = false, class: className = '' } = Astro.props;
+const wm = variant === 'light' ? wordmarkWhite : wordmark;
+const tg = variant === 'light' ? taglineWhite : tagline;
+---
+<span class:list={['flex items-center gap-3', className]}>
+  <Image src={mark} alt="" width={96} loading="eager" class="h-auto w-[2.6rem] shrink-0 sm:w-12" />
+  <span class="flex flex-col gap-1.5">
+    <Image src={wm} alt="" width={560} loading="eager" class="h-auto w-[10.5rem] sm:w-[13.5rem]" />
+    {withTagline && <Image src={tg} alt="" width={400} loading="lazy" class="h-auto w-[8.5rem] opacity-90 sm:w-[10rem]" />}
+  </span>
+</span>

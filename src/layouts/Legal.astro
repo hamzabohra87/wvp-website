@@ -1,0 +1,46 @@
+---
+/** Shared layout for Privacy, Terms and Accessibility pages. */
+import Base from './Base.astro';
+
+interface Props {
+  title: string;
+  heading: string;
+  description: string;
+  updated: string;
+  kicker?: string;
+}
+const { title, heading, description, updated, kicker = 'Legal' } = Astro.props;
+---
+<Base title={title} description={description}>
+  <section class="on-dark bg-navy py-20 text-white lg:py-24">
+    <div class="container-x">
+      <p class="kicker">{kicker}</p>
+      <h1 class="h-display mt-6 !text-white">{heading}</h1>
+      <p class="mt-6 text-white/70">Last updated {updated}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container-x">
+      <div class="legal mx-auto max-w-3xl text-lg leading-relaxed text-text">
+        <slot />
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  @reference '../styles/global.css';
+  .legal :global(h2) {
+    @apply mt-14 font-display text-3xl font-normal text-navy;
+  }
+  .legal :global(p),
+  .legal :global(ul) {
+    @apply mt-5;
+  }
+  .legal :global(ul) {
+    @apply list-disc space-y-2 pl-6;
+  }
+  .legal :global(a) {
+    @apply font-medium text-royal underline decoration-royal/30 underline-offset-4 hover:decoration-royal;
+  }
+</style>

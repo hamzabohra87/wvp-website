@@ -1,0 +1,18 @@
+---
+/** Kicker + heading (+ optional lead). Headings may contain <em> for the italic accent. Fades in once on scroll. */
+interface Props {
+  kicker?: string;
+  title?: string;
+  lead?: string;
+  align?: 'left' | 'center';
+  level?: 'h2' | 'h3';
+  class?: string;
+}
+const { kicker, title, lead, align = 'left', level = 'h2', class: className = '' } = Astro.props;
+const Tag = level;
+---
+<div class:list={[align === 'center' && 'mx-auto max-w-3xl text-center', className]} data-reveal>
+  {kicker && <p class="kicker">{kicker}</p>}
+  {title && <Tag class:list={['h-section', kicker && 'mt-4']} set:html={title} />}
+  {lead && <p class:list={['lead mt-5', align === 'center' ? 'mx-auto max-w-2xl' : 'max-w-2xl']}>{lead}</p>}
+</div>

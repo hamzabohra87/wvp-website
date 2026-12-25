@@ -1,0 +1,44 @@
+---
+/**
+ * Renders an image slot from the registry (src/data/images.ts).
+ * Placeholder slots show a faint West Valley diamond so they read as intentional until real photos arrive.
+ */
+import { Image } from 'astro:assets';
+import { img } from '../data/images';
+import mark from '../assets/brand/wvp-mark.png';
+
+interface Props {
+  slot: string;
+  class?: string;
+  imgClass?: string;
+  widths?: number[];
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+}
+const {
+  slot,
+  class: className = '',
+  imgClass = '',
+  widths = [480, 720, 960, 1280],
+  sizes = '(min-width: 1024px) 45vw, 100vw',
+  loading = 'lazy',
+} = Astro.props;
+const photo = img(slot);
+---
+<div class:list={['relative overflow-hidden bg-mist', className]}>
+  <Image
+    src={photo.src}
+    alt={photo.alt}
+    widths={widths}
+    sizes={sizes}
+    loading={loading}
+    class:list={['absolute inset-0 h-full w-full object-cover', imgClass]}
+    style={photo.position ? `object-position:${photo.position}` : undefined}
+  />
+  {
+    photo.placeholder && (
+      <Image src={mark} alt="" width={160} loading="lazy" class="absolute left-1/2 top-1/2 w-24 -translate-x-1/2 -translate-y-1/2 opacity-20 mix-blend-multiply" />
+    )
+  }
+  <slot />
+</div>

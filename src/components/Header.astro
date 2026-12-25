@@ -1,0 +1,251 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { nav, site } from '../data/site';
+
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isActive = (href: string) => path === href;
+const isSectionActive = (item: (typeof nav)[number]) =>
+  isActive(item.href) || !!item.children?.some((c) => isActive(c.href));
+---
+<header id="site-header" class="group/header sticky top-0 z-50 bg-white transition-shadow duration-500 data-scrolled:shadow-[0_12px_40px_-24px_rgba(19,26,45,0.45)]">
+  <!-- Utility bar: both offices + hours. Collapses once you scroll. -->
+  <div class="on-dark grid grid-rows-[1fr] bg-navy text-white transition-[grid-template-rows] duration-500 group-data-scrolled/header:grid-rows-[0fr]">
+    <div class="overflow-hidden">
+      <div class="container-x flex h-10 items-center justify-between gap-4 text-[0.8125rem]">
+        <ul class="flex items-center gap-4 sm:gap-7" aria-label="Call an office">
+          {
+            site.offices.map((o) => (
+              <li>
+                <a href={o.phoneHref} class="inline-flex min-h-8 items-center gap-2 text-white/85 transition hover:text-white">
+                  <Icon name="phone" class="h-3.5 w-3.5 text-leaf-light" />
+                  <span><span class="font-semibold text-white">{o.name}</span> {o.phone}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="hidden items-center gap-6 text-white/75 md:flex">
+          <span>{site.hours[0].short} · {site.hours[0].time}</span>
+          <a href="/patient-information#forms" class="underline-offset-4 transition hover:text-white hover:underline">New patient forms</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main bar -->
+  <div class="container-x flex h-20 items-center justify-between gap-6" data-main-bar>
+    <a href="/" class="shrink-0" aria-label="West Valley Periodontics home">
+      <Logo />
+    </a>
+
+    <nav aria-label="Main" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {
+          nav.map((item, i) =>
+            item.children ? (
+              <li class="group/dd relative" data-dropdown>
+                <button
+                  type="button"
+                  class:list={['nav-link inline-flex items-center gap-1.5', isSectionActive(item) && 'nav-active']}
+                  aria-expanded="false"
+                  aria-controls={`dd-${i}`}
+                >
+                  {item.label}
+                  <Icon name="chevron" class="h-3.5 w-3.5 transition-transform duration-300 group-data-open/dd:rotate-180" />
+                </button>
+                <div
+                  id={`dd-${i}`}
+                  class="invisible absolute left-1/2 top-full -translate-x-1/2 translate-y-2 pt-3 opacity-0 transition duration-300 group-hover/dd:visible group-hover/dd:translate-y-0 group-hover/dd:opacity-100 group-data-open/dd:visible group-data-open/dd:translate-y-0 group-data-open/dd:opacity-100"
+                >
+                  <ul
+                    class:list={[
+                      'border-t-2 border-royal bg-white p-2 text-navy shadow-[0_24px_60px_-28px_rgba(19,26,45,0.5)]',
+                      item.children.length > 5 ? 'grid w-[34rem] grid-cols-2 gap-x-2' : 'w-64',
+                    ]}
+                  >
+                    {item.children.map((child) => (
+                      <li>
+                        <a
+                          href={child.href}
+                          class="group/item flex items-center gap-3 px-4 py-2.5 text-[0.9375rem] transition hover:bg-mist aria-[current=page]:text-royal"
+                          aria-current={isActive(child.href) ? 'page' : undefined}
+                        >
+                          <span class="h-1.5 w-1.5 shrink-0 rotate-45 bg-line transition group-hover/item:bg-leaf" aria-hidden="true" />
+                          {child.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </li>
+            ) : (
+              <li>
+                <a href={item.href} class:list={['nav-link block', isActive(item.href) && 'nav-active']} aria-current={isActive(item.href) ? 'page' : undefined}>
+                  {item.label}
+                </a>
+              </li>
+            ),
+          )
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="/contact-us" class="btn-primary !hidden sm:!inline-flex lg:!hidden xl:!inline-flex">Request appointment</a>
+      <button
+        type="button"
+        id="menu-toggle"
+        class="inline-flex h-11 w-11 items-center justify-center border border-navy/20 text-navy transition hover:bg-mist lg:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span class="sr-only" data-menu-label>Open menu</span>
+        <Icon name="menu" class="h-5 w-5 group-data-menu-open/header:hidden" />
+        <Icon name="close" class="hidden h-5 w-5 group-data-menu-open/header:block" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu: kept outside <header> on purpose, so it always sizes to the screen (see playbook bug #1). -->
+<div id="mobile-menu" class="fixed inset-x-0 bottom-0 top-[var(--header-h,7.5rem)] z-40 hidden overflow-y-auto bg-white text-navy lg:hidden" data-lenis-prevent>
+  <nav aria-label="Mobile" class="container-x flex min-h-full flex-col pb-24 pt-2">
+    <ul class="divide-y divide-line">
+      <li><a href="/" class="mobile-link" aria-current={isActive('/') ? 'page' : undefined}>Home</a></li>
+      {
+        nav.map((item) => (
+          <li>
+            {item.children ? (
+              <details class="group/m" open={isSectionActive(item) || undefined}>
+                <summary class="mobile-link cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  {item.label}
+                  <Icon name="chevron" class="h-5 w-5 text-steel transition-transform group-open/m:rotate-180" />
+                </summary>
+                <ul class="-mt-1 mb-4 space-y-0.5 border-l border-line pl-4">
+                  {item.children.map((c) => (
+                    <li>
+                      <a href={c.href} class="block py-2 text-[1rem] text-text hover:text-royal aria-[current=page]:font-semibold aria-[current=page]:text-royal" aria-current={isActive(c.href) ? 'page' : undefined}>
+                        {c.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ) : (
+              <a href={item.href} class="mobile-link" aria-current={isActive(item.href) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+    <a href="/contact-us" class="btn-primary mt-8 w-full">Request appointment</a>
+    <div class="mt-10 grid gap-5 text-[0.9375rem] sm:grid-cols-2">
+      {
+        site.offices.map((o) => (
+          <div>
+            <p class="font-display text-xl text-navy">{o.name}</p>
+            <a href={o.phoneHref} class="mt-1 flex items-center gap-2 text-royal">
+              <Icon name="phone" class="h-4 w-4" />
+              {o.phone}
+            </a>
+          </div>
+        ))
+      }
+    </div>
+  </nav>
+</div>
+
+<style>
+  @reference '../styles/global.css';
+  .nav-link {
+    @apply relative whitespace-nowrap px-3.5 py-2 text-[0.9375rem] font-medium text-navy transition-colors hover:text-royal;
+  }
+  .nav-link::after {
+    content: '';
+    @apply absolute inset-x-3.5 -bottom-0.5 h-[2px] origin-left scale-x-0 bg-leaf transition-transform duration-300;
+  }
+  .nav-link:hover::after,
+  .nav-active::after {
+    @apply scale-x-100;
+  }
+  .mobile-link {
+    @apply flex items-center justify-between py-4 font-display text-[1.625rem] leading-tight text-navy transition-colors hover:text-royal;
+  }
+  .mobile-link[aria-current='page'] {
+    @apply text-royal;
+  }
+</style>
+
+<script>
+  import { lockScroll, unlockScroll } from '../scripts/scroll-lock';
+
+  const header = document.getElementById('site-header')!;
+  const toggle = document.getElementById('menu-toggle')!;
+  const menu = document.getElementById('mobile-menu')!;
+  const label = toggle.querySelector('[data-menu-label]')!;
+  const mainBar = header.querySelector<HTMLElement>('[data-main-bar]')!;
+
+  const onScroll = () => header.toggleAttribute('data-scrolled', window.scrollY > 24);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const focusables = () =>
+    Array.from(document.querySelectorAll<HTMLElement>('#menu-toggle, #mobile-menu a, #mobile-menu summary')).filter(
+      (el) => el.offsetParent !== null,
+    );
+
+  function setMenu(open: boolean) {
+    const wasOpen = toggle.getAttribute('aria-expanded') === 'true';
+    document.documentElement.style.setProperty('--header-h', `${mainBar.getBoundingClientRect().bottom}px`);
+    header.toggleAttribute('data-menu-open', open);
+    menu.classList.toggle('hidden', !open);
+    toggle.setAttribute('aria-expanded', String(open));
+    label.textContent = open ? 'Close menu' : 'Open menu';
+    if (open && !wasOpen) lockScroll();
+    if (!open && wasOpen) unlockScroll();
+  }
+
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (e) => {
+    if (toggle.getAttribute('aria-expanded') !== 'true') return;
+    if (e.key === 'Escape') {
+      setMenu(false);
+      toggle.focus();
+    }
+    if (e.key === 'Tab') {
+      const els = focusables();
+      const first = els[0];
+      const last = els[els.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
+  });
+  window.matchMedia('(min-width: 64rem)').addEventListener('change', (e) => e.matches && setMenu(false));
+
+  // Desktop dropdowns (click/keyboard; hover is handled in CSS)
+  document.querySelectorAll<HTMLElement>('[data-dropdown]').forEach((dd) => {
+    const btn = dd.querySelector('button')!;
+    const set = (open: boolean) => {
+      dd.toggleAttribute('data-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    };
+    btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+    dd.addEventListener('focusout', (e) => {
+      if (!dd.contains(e.relatedTarget as Node)) set(false);
+    });
+    dd.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        set(false);
+        btn.focus();
+      }
+    });
+  });
+</script>

@@ -1,0 +1,31 @@
+{
+  "order": 5,
+  "name": "PerioView Dental Endoscope",
+  "summary": "A tiny camera that shows us the root surface below the gumline, so we can diagnose and treat without incisions.",
+  "seo": {
+    "title": "PerioView Dental Endoscope | West Valley Periodontics, Arizona",
+    "description": "West Valley Periodontics uses the PerioView dental endoscope to see below the gumline without incisions, for more precise diagnosis and gentler treatment."
+  },
+  "hero": {
+    "title": "PerioView Dental Endoscope",
+    "lead": "A tiny camera lets us see the root surface beneath your gums, in detail, without making a single incision.",
+    "image": "perioviewHero"
+  },
+  "detail": {
+    "title": "See more. <em>Cut less.</em>",
+    "body": [
+      "The PerioView endoscope is a major advance in periodontal care. It lets our periodontists see and diagnose gum disease and other conditions below the gumline with exceptional clarity and detail.",
+      "Because PerioView shows a clear view of the root surface without the need for incisions, treatment is less invasive. That means less discomfort after treatment and a faster recovery.",
+      "Patients can watch on the monitor too. Seeing exactly what we see helps answer questions and ease concerns before treatment begins."
+    ],
+    "image": "perioviewRoom"
+  },
+  "highlights": ["No incisions needed to see the root", "Finds hidden plaque and tartar", "More thorough deep cleaning", "You can see what we see"],
+  "faqs": [
+    { "q": "What is a PerioView endoscope, and how is it used?", "a": "It is a specialized dental instrument that lets us see the gum tissue and tooth roots beneath the gumline without surgery. A very small camera on a flexible fiber lets us examine areas that can’t be seen during a routine exam." },
+    { "q": "What are the benefits?", "a": "A clearer view of periodontal pockets, earlier detection of gum disease, more accurate diagnosis and targeted treatment planning. It also lets us confirm that the roots are thoroughly cleaned during procedures such as scaling and root planing, and monitor healing over time." },
+    { "q": "Is it painful or uncomfortable?", "a": "No. Using the PerioView endoscope is minimally invasive and generally painless. The instrument is small and flexible, so it slips gently beneath the gumline." },
+    { "q": "Which conditions and procedures benefit from it?", "a": "It is particularly helpful for diagnosing and treating gum disease such as periodontitis and gingivitis, finding hidden plaque and tartar, assessing gum tissue health, and making sure periodontal treatment is thorough." },
+    { "q": "How does it lead to better results?", "a": "It allows more precise, thorough cleaning of periodontal pockets, which improves gum health and lowers the risk of gum disease getting worse. Finding problems early means treatment can start sooner and be tailored to you, helping you keep your natural teeth." }
+  ]
+}

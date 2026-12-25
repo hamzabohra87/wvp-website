@@ -1,0 +1,31 @@
+{
+  "order": 3,
+  "name": "Laser Gum Surgery",
+  "summary": "Precise laser treatment that targets diseased gum tissue, with less bleeding and faster healing.",
+  "seo": {
+    "title": "Laser Gum Surgery in Surprise & Avondale, AZ | West Valley Perio",
+    "description": "Laser gum surgery from West Valley Periodontics: precise treatment of diseased gum tissue with less pain, swelling and bleeding, and faster healing."
+  },
+  "hero": {
+    "title": "Laser Gum Surgery",
+    "lead": "Lasers let us treat exactly the tissue that needs it, sealing as we go, for less discomfort and a quicker recovery than traditional surgery.",
+    "image": "laserHero"
+  },
+  "detail": {
+    "title": "Advanced care, <em>precisely</em> where it’s needed",
+    "body": [
+      "As dentistry has evolved, lasers have become a superior tool for performing precise gum surgery safely and efficiently. Our periodontists use laser technology to treat specific gum tissue, minimizing discomfort and speeding healing compared with traditional surgery.",
+      "The laser targets diseased tissue without affecting the healthy tissue around it. Because it seals blood vessels and nerve endings as it works, patients typically have less pain, swelling and bleeding afterward, and recover faster.",
+      "At West Valley Periodontics we use laser gum surgery for a range of treatments, from eliminating infection to reshaping the gums for a more balanced smile."
+    ],
+    "image": "laserTreatment"
+  },
+  "highlights": ["Minimal bleeding", "Less post-operative pain and swelling", "Healthy tissue preserved", "Faster healing"],
+  "faqs": [
+    { "q": "What is laser gum surgery, and how is it different from traditional gum surgery?", "a": "Laser gum surgery uses advanced laser technology to treat specific gum tissue with precision. It minimizes discomfort and promotes faster healing compared with traditional surgery, which relies on incisions and sutures." },
+    { "q": "Is laser gum surgery safe?", "a": "Yes. Laser gum surgery is considered safe when performed by experienced dental professionals. Dental lasers are FDA-cleared and offer precise control, which reduces the risk of damage to surrounding tissue." },
+    { "q": "What are the benefits of laser gum surgery?", "a": "Minimal bleeding, less pain and swelling after the procedure, faster healing, and precise treatment of infected or damaged tissue while healthy tissue is preserved." },
+    { "q": "What conditions can it treat?", "a": "Laser gum surgery can treat a variety of conditions, including gum disease, gingivitis and gum recession, and it can reshape the gums for aesthetic purposes." },
+    { "q": "What can I expect during and after laser gum surgery?", "a": "Expect minimal discomfort during the procedure. Afterward, patients typically have less pain, swelling and bleeding than with traditional surgery, and recover more quickly. We will give you detailed aftercare instructions for the best long-term result." }
+  ]
+}

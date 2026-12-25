@@ -1,0 +1,86 @@
+/**
+ * IMAGE REGISTRY: every photo slot on the site is defined here, and only here.
+ *
+ * To swap a photo: drop the new file into src/assets/images/ and change the import
+ * for that slot. Update the alt text so it describes the new photo. See IMAGES.md.
+ *
+ * Content files (src/content/**) refer to slots by their key, e.g. "homeHero".
+ * Banner slots (*Hero) sit behind or beside page titles; their alt text is '' on purpose.
+ */
+import type { ImageMetadata } from 'astro';
+
+import teamBohraStaff from '../assets/images/team-bohra-staff.jpg';
+import operatoryPerioview from '../assets/images/operatory-perioview.jpg';
+import assistantEndoscope from '../assets/images/assistant-endoscope.jpg';
+import officeOperatory from '../assets/images/office-operatory.jpg';
+import drBohra from '../assets/images/dr-aziz-bohra.jpg';
+import drSiu from '../assets/images/dr-trever-siu.jpg';
+import drChen from '../assets/images/dr-clark-chen.jpg';
+import implantModel from '../assets/images/implant-model.jpg';
+import toothModelTray from '../assets/images/tooth-model-tray.jpg';
+import xrayConsult from '../assets/images/xray-consult.jpg';
+import gumExam from '../assets/images/gum-exam.jpg';
+import scalingTreatment from '../assets/images/scaling-treatment.jpg';
+import allOnFourModel from '../assets/images/all-on-four-model.jpg';
+import healthyGums from '../assets/images/healthy-gums.jpg';
+import placeholder from '../assets/images/placeholder.jpg';
+
+export type ImageSlot = {
+  src: ImageMetadata;
+  alt: string;
+  /** true while the slot still shows a neutral placeholder rather than a real photo */
+  placeholder?: boolean;
+  /** CSS object-position, e.g. '30% center' */
+  position?: string;
+};
+
+export const images = {
+  // ---- Home
+  homeHero: { src: teamBohraStaff, alt: 'Dr. Aziz Bohra with the West Valley Periodontics clinical team beside the PerioView endoscope', position: '30% 35%' },
+  homeIntro: { src: assistantEndoscope, alt: 'A West Valley Periodontics team member treating a patient while watching the PerioView endoscope monitor' },
+  homeTechnology: { src: operatoryPerioview, alt: 'A West Valley Periodontics treatment room with the PerioView dental endoscope beside the chair' },
+
+  // ---- Inner page banners (decorative)
+  aboutHero: { src: officeOperatory, alt: '', position: '60% center' },
+  teamHero: { src: teamBohraStaff, alt: '', position: '35% 30%' },
+  servicesHero: { src: toothModelTray, alt: '', position: '70% center' },
+  patientHero: { src: xrayConsult, alt: '', position: '70% center' },
+  insuranceHero: { src: officeOperatory, alt: '', position: '40% center' },
+  schedulingHero: { src: operatoryPerioview, alt: '', position: '60% center' },
+  contactHero: { src: assistantEndoscope, alt: '', position: '50% center' },
+  gumDiseaseHero: { src: gumExam, alt: '', position: '35% center' },
+  scalingHero: { src: scalingTreatment, alt: '', position: '50% 40%' },
+  laserHero: { src: assistantEndoscope, alt: '', position: '45% center' },
+  painlessHero: { src: teamBohraStaff, alt: '', position: '30% 30%' },
+  perioviewHero: { src: operatoryPerioview, alt: '', position: '50% center' },
+  implantsHero: { src: implantModel, alt: '', position: '40% center' },
+  allOnFourHero: { src: allOnFourModel, alt: '', position: '50% center' },
+  graftingHero: { src: healthyGums, alt: '', position: '50% 40%' },
+
+  // ---- Content photos
+  aboutGroup: { src: placeholder, alt: 'Placeholder for a group photo of Dr. Bohra, Dr. Siu and Dr. Chen', placeholder: true },
+  aboutOffice: { src: officeOperatory, alt: 'A bright, modern treatment room at West Valley Periodontics' },
+  gumExam: { src: gumExam, alt: 'A periodontist examining a patient’s gums with a dental mirror and probe' },
+  scalingTreatment: { src: scalingTreatment, alt: 'A patient receiving a deep cleaning below the gumline' },
+  laserTreatment: { src: assistantEndoscope, alt: 'Gum treatment in progress, guided by a magnified view on the monitor' },
+  painlessCare: { src: teamBohraStaff, alt: 'Dr. Aziz Bohra and his clinical team', position: '25% 30%' },
+  perioviewRoom: { src: operatoryPerioview, alt: 'The PerioView dental endoscope in a West Valley Periodontics treatment room' },
+  implantModel: { src: implantModel, alt: 'A clinician holding a dental model with an implant-supported crown' },
+  allOnFourModel: { src: allOnFourModel, alt: 'A model of a full-arch, implant-supported set of teeth' },
+  healthyGums: { src: healthyGums, alt: 'A close-up of healthy pink gums and a bright smile' },
+  xrayConsult: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient' },
+  toothModel: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit' },
+
+  // ---- Doctors (portraits, 2:3)
+  drBohra: { src: drBohra, alt: 'Portrait of Dr. Aziz Bohra, periodontist' },
+  drSiu: { src: drSiu, alt: 'Portrait of Dr. Trever Siu, periodontist' },
+  drChen: { src: drChen, alt: 'Portrait of Dr. Clark Chen' },
+} satisfies Record<string, ImageSlot>;
+
+export type ImageKey = keyof typeof images;
+
+export function img(key: string): ImageSlot {
+  const slot = (images as Record<string, ImageSlot>)[key];
+  if (!slot) throw new Error(`Unknown image slot "${key}" (see src/data/images.ts)`);
+  return slot;
+}

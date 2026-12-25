@@ -1,0 +1,166 @@
+---
+/** The site's only form: the appointment request. Posts to /api/contact (Cloudflare Worker + Resend). */
+import Icon from './Icon.astro';
+import { LOCATION_OPTIONS, LIMITS, todayInArizona } from '../lib/contact';
+import { site } from '../data/site';
+
+const input =
+  'mt-2 block w-full rounded-[2px] border border-navy/20 bg-white px-4 py-3.5 text-navy outline-none transition placeholder:text-text/60 focus:border-royal focus:ring-2 focus:ring-royal aria-[invalid=true]:border-red-700';
+const callUs = `call Surprise ${site.offices[0].phone} or Avondale ${site.offices[1].phone}`;
+---
+<form id="contact-form" action="/api/contact" method="post" class="relative" novalidate data-contact-form data-call-us={callUs}>
+  <div class="grid gap-x-6 gap-y-5 sm:grid-cols-2">
+    <div>
+      <label for="cf-first" class="text-sm font-semibold text-navy">First name <span class="text-royal" aria-hidden="true">*</span></label>
+      <input id="cf-first" name="firstName" type="text" autocomplete="given-name" required aria-required="true" maxlength={LIMITS.name} class={input} aria-describedby="cf-first-error" />
+      <p id="cf-first-error" class="field-error" data-error-for="firstName"></p>
+    </div>
+    <div>
+      <label for="cf-last" class="text-sm font-semibold text-navy">Last name <span class="text-royal" aria-hidden="true">*</span></label>
+      <input id="cf-last" name="lastName" type="text" autocomplete="family-name" required aria-required="true" maxlength={LIMITS.name} class={input} aria-describedby="cf-last-error" />
+      <p id="cf-last-error" class="field-error" data-error-for="lastName"></p>
+    </div>
+    <div>
+      <label for="cf-email" class="text-sm font-semibold text-navy">Email <span class="text-royal" aria-hidden="true">*</span></label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-required="true" maxlength={LIMITS.email} placeholder="someone@example.com" class={input} aria-describedby="cf-email-error" />
+      <p id="cf-email-error" class="field-error" data-error-for="email"></p>
+    </div>
+    <div>
+      <label for="cf-phone" class="text-sm font-semibold text-navy">Phone <span class="font-normal text-text">(optional)</span></label>
+      <input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength={LIMITS.phone} placeholder="(623) 555-0123" class={input} aria-describedby="cf-phone-error" />
+      <p id="cf-phone-error" class="field-error" data-error-for="phone"></p>
+    </div>
+    <div>
+      <label for="cf-date" class="text-sm font-semibold text-navy">Preferred date <span class="text-royal" aria-hidden="true">*</span></label>
+      <input id="cf-date" name="date" type="date" required aria-required="true" min={todayInArizona()} class={input} aria-describedby="cf-date-hint cf-date-error" data-min-today />
+      <p id="cf-date-hint" class="mt-1.5 text-[0.8125rem] text-text">We’re open {site.hours[0].days.toLowerCase()}. We’ll call to confirm a time.</p>
+      <p id="cf-date-error" class="field-error" data-error-for="date"></p>
+    </div>
+    <div>
+      <label for="cf-location" class="text-sm font-semibold text-navy">Preferred office <span class="text-royal" aria-hidden="true">*</span></label>
+      <div class="relative">
+        <select id="cf-location" name="location" required aria-required="true" class:list={[input, 'appearance-none pr-12']} aria-describedby="cf-location-error">
+          <option value="" selected disabled>Please select a location</option>
+          {LOCATION_OPTIONS.map((o) => <option value={o}>{o}</option>)}
+        </select>
+        <Icon name="chevron" class="pointer-events-none absolute right-4 top-1/2 mt-1 h-4 w-4 -translate-y-1/2 text-text" />
+      </div>
+      <p id="cf-location-error" class="field-error" data-error-for="location"></p>
+    </div>
+
+    <!-- Honeypot: hidden from people and assistive tech; bots tend to fill it. -->
+    <div class="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+      <label for="cf-website">Website</label>
+      <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+  </div>
+
+  <div class="mt-6 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-xs text-text"><span class="text-royal">*</span> Required. Please don’t include medical details; we’ll discuss those by phone.</p>
+    <button type="submit" class="btn-primary shrink-0 disabled:cursor-wait disabled:opacity-70" data-submit>
+      <span data-label>Send request</span>
+      <Icon name="arrow" class="h-4 w-4" />
+    </button>
+  </div>
+
+  <div role="status" aria-live="polite" class="mt-6" data-status></div>
+</form>
+
+<style>
+  @reference '../styles/global.css';
+  .field-error {
+    @apply mt-1.5 min-h-[1.25rem] text-[0.8125rem] font-medium text-red-700;
+  }
+</style>
+
+<script>
+  import { normalize, validate, todayInArizona, type FieldErrors } from '../lib/contact';
+
+  const form = document.querySelector<HTMLFormElement>('[data-contact-form]');
+  if (form) {
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const label = submit.querySelector<HTMLElement>('[data-label]')!;
+    const callUs = form.dataset.callUs ?? '';
+    // The page is pre-built, so refresh the earliest selectable date to today.
+    form.querySelector<HTMLInputElement>('[data-min-today]')?.setAttribute('min', todayInArizona());
+
+    const SUCCESS = 'Thank you, your request has been sent. A member of our team will call you to confirm your appointment.';
+
+    const showErrors = (errors: FieldErrors, focus = true) => {
+      form.querySelectorAll<HTMLElement>('[data-error-for]').forEach((el) => {
+        const name = el.dataset.errorFor as keyof FieldErrors;
+        const field = form.elements.namedItem(name) as HTMLInputElement | null;
+        el.textContent = errors[name] ?? '';
+        field?.setAttribute('aria-invalid', errors[name] ? 'true' : 'false');
+      });
+      const first = Object.keys(errors)[0];
+      if (focus && first) (form.elements.namedItem(first) as HTMLElement | null)?.focus();
+    };
+
+    const setStatus = (kind: 'success' | 'error', text: string) => {
+      status.innerHTML = '';
+      const box = document.createElement('div');
+      box.className =
+        kind === 'success'
+          ? 'border-l-4 border-leaf bg-[#eef5ea] px-5 py-4 text-[0.9375rem] text-[#24401a]'
+          : 'border-l-4 border-red-700 bg-red-50 px-5 py-4 text-[0.9375rem] text-red-900';
+      box.textContent = text;
+      status.appendChild(box);
+    };
+
+    form.addEventListener(
+      'blur',
+      (e) => {
+        const t = e.target as HTMLInputElement;
+        if (!t.name || t.getAttribute('aria-invalid') !== 'true') return;
+        const errors = validate(normalize(Object.fromEntries(new FormData(form))));
+        const el = form.querySelector<HTMLElement>(`[data-error-for="${t.name}"]`);
+        if (el) el.textContent = errors[t.name as keyof FieldErrors] ?? '';
+        t.setAttribute('aria-invalid', errors[t.name as keyof FieldErrors] ? 'true' : 'false');
+      },
+      true,
+    );
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.innerHTML = '';
+      const data = normalize(Object.fromEntries(new FormData(form)));
+      const errors = validate(data);
+      showErrors(errors);
+      if (Object.keys(errors).length) {
+        setStatus('error', 'Please check the highlighted fields and try again.');
+        return;
+      }
+
+      submit.disabled = true;
+      label.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data),
+        });
+        const body = await res.json().catch(() => ({}));
+        if (res.ok && body.ok) {
+          form.reset();
+          showErrors({}, false);
+          setStatus('success', SUCCESS);
+        } else if (body.errors) {
+          showErrors(body.errors);
+          setStatus('error', 'Please check the highlighted fields and try again.');
+        } else {
+          setStatus('error', body.error ?? `Sorry, something went wrong sending your request. Please ${callUs}.`);
+        }
+      } catch {
+        setStatus('error', `We couldn’t reach the server. Please check your connection, or ${callUs}.`);
+      } finally {
+        submit.disabled = false;
+        label.textContent = 'Send request';
+      }
+    });
+
+    const params = new URLSearchParams(location.search);
+    if (params.has('error')) setStatus('error', `Sorry, your request could not be sent. Please check the form and try again, or ${callUs}.`);
+  }
+</script>

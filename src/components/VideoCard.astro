@@ -1,0 +1,22 @@
+---
+/** A photo with a centered play button. Clicking opens the YouTube video in the shared dialog. */
+import Photo from './Photo.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  youtubeId: string;
+  title: string;
+  poster: string;
+  class?: string;
+}
+const { youtubeId, title, poster, class: className = '' } = Astro.props;
+---
+<button type="button" class:list={['group relative block w-full text-left', className]} data-youtube-id={youtubeId} data-video-title={title}>
+  <Photo slot={poster} class="cut-tr aspect-video [--cut:3.5rem]" sizes="(min-width: 1024px) 60vw, 100vw" />
+  <span class="absolute inset-0 bg-navy/25 transition-colors duration-500 group-hover:bg-navy/10" aria-hidden="true"></span>
+  <span class="absolute left-1/2 top-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center" aria-hidden="true">
+    <span class="absolute inset-0 rotate-45 bg-white transition-transform duration-500 group-hover:scale-110"></span>
+    <Icon name="play" class="relative ml-1 h-7 w-7 text-royal" />
+  </span>
+  <span class="sr-only">Play video: {title}</span>
+</button>

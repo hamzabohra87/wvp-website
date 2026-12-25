@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page Not Found | West Valley Periodontics" description="The page you were looking for could not be found. Explore our periodontal services or contact West Valley Periodontics." noindex>
+  <section class="on-dark relative flex min-h-[70vh] items-center overflow-hidden bg-navy py-24 text-white">
+    <span aria-hidden="true" class="outline-word pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none font-display font-light italic leading-none text-white/[0.1]" style="font-size: clamp(10rem, 40vw, 32rem);" data-text="404"></span>
+    <div class="container-x relative text-center">
+      <p class="kicker justify-center">Page not found</p>
+      <h1 class="h-display mt-6 !text-white">We couldn’t find <em>that page.</em></h1>
+      <p class="mx-auto mt-6 max-w-xl text-lg text-white/80">It may have moved when we rebuilt our website. Try one of these instead:</p>
+      <div class="mt-10 flex flex-wrap justify-center gap-3">
+        <a href="/" class="btn-light">Home</a>
+        <a href="/services" class="btn-ghost-light">Services</a>
+        <a href="/contact-us" class="btn-ghost-light">Contact</a>
+      </div>
+    </div>
+  </section>
+</Base>

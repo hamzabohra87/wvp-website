@@ -1,0 +1,71 @@
+---
+/**
+ * Doctor portraits. "compact" (home) links to the Team page;
+ * "full" (Team page) shows each bio in an expandable panel.
+ */
+import Photo from './Photo.astro';
+import Icon from './Icon.astro';
+import { getDoctors } from '../lib/content';
+
+interface Props {
+  variant?: 'compact' | 'full';
+}
+const { variant = 'compact' } = Astro.props;
+const doctors = await getDoctors();
+---
+{
+  variant === 'compact' ? (
+    <ul class="grid gap-8 sm:grid-cols-3">
+      {doctors.map((d, i) => (
+        <li>
+          <a href={`/team#${d.id}`} class="group block">
+            <Photo
+              slot={d.data.image}
+              class:list={['aspect-[4/5]', i === 1 ? 'sm:mt-12' : '']}
+              imgClass="transition-transform duration-700 group-hover:scale-[1.03]"
+              widths={[400, 600, 800]}
+              sizes="(min-width: 640px) 30vw, 100vw"
+            />
+            <div class:list={['mt-5 flex items-start justify-between gap-4']}>
+              <div>
+                <h3 class="h-card transition-colors group-hover:text-royal">{d.data.name}</h3>
+                <p class="mt-1 text-[0.9375rem] text-steel">{d.data.credentials}</p>
+              </div>
+              <Icon name="arrow" class="mt-2 h-5 w-5 shrink-0 text-royal transition-transform group-hover:translate-x-1" />
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <div class="space-y-20 lg:space-y-28">
+      {doctors.map((d, i) => (
+        <article id={d.id} class="grid scroll-mt-32 gap-10 lg:grid-cols-12 lg:gap-16">
+          <div class:list={['lg:col-span-5', i % 2 === 1 && 'lg:order-2']}>
+            <Photo slot={d.data.image} class="cut-tr aspect-[4/5] [--cut:4rem]" widths={[480, 720, 960]} sizes="(min-width: 1024px) 40vw, 100vw" />
+          </div>
+          <div class:list={['lg:col-span-7 lg:pt-6', i % 2 === 1 && 'lg:order-1']}>
+            <p class="kicker">{d.data.credentials}</p>
+            <h3 class="mt-4 h-section">{d.data.name}</h3>
+            <p class="mt-3 text-[0.9375rem] font-medium uppercase tracking-[0.12em] text-steel">{d.data.role}</p>
+            <div class="prose-wvp mt-8">
+              <p>{d.data.bio[0]}</p>
+            </div>
+            {d.data.bio.length > 1 && (
+              <details class="group mt-5">
+                <summary class="link-arrow cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                  <span class="group-open:hidden">Read full bio</span>
+                  <span class="hidden group-open:inline">Show less</span>
+                  <Icon name="chevron" class="h-4 w-4 transition-transform group-open:rotate-180" />
+                </summary>
+                <div class="prose-wvp mt-5">
+                  {d.data.bio.slice(1).map((p) => <p>{p}</p>)}
+                </div>
+              </details>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  )
+}

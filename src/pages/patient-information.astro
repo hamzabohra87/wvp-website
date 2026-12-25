@@ -1,0 +1,148 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Photo from '../components/Photo.astro';
+import Faq from '../components/Faq.astro';
+import LogoRow from '../components/LogoRow.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import { getPage, section } from '../lib/content';
+import { site } from '../data/site';
+
+const page = await getPage('patient-information');
+const welcome = section(page, 'welcome');
+const periodontist = section(page, 'periodontist');
+const firstVisit = section(page, 'firstVisit');
+const forms = section(page, 'forms');
+const financial = section(page, 'financial');
+const faq = section(page, 'faq');
+const associations = section(page, 'associations');
+
+const jump = [
+  { label: 'Welcome', href: '#welcome' },
+  { label: 'Your first visit', href: '#first-visit' },
+  { label: 'Patient forms', href: '#forms' },
+  { label: 'Financial policy', href: '#financial' },
+  { label: 'Insurance', href: '/insurance' },
+  { label: 'Scheduling', href: '/scheduling' },
+  { label: 'FAQ', href: '#faq' },
+];
+---
+<Base title={page.seo.title} description={page.seo.description}>
+  <PageHero {...page.hero} crumbs={[{ label: 'Patient Information' }]} />
+
+  <nav aria-label="On this page" class="border-b border-line bg-white">
+    <ul class="container-x flex gap-x-8 gap-y-2 overflow-x-auto py-4 text-[0.875rem] font-medium">
+      {jump.map((j) => <li class="shrink-0"><a href={j.href} class="text-navy hover:text-royal">{j.label}</a></li>)}
+    </ul>
+  </nav>
+
+  <section id="welcome" class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="lg:col-span-7">
+        <SectionHeading kicker={welcome.kicker} title={welcome.title} />
+        <div class="prose-wvp mt-7 text-lg">{welcome.body.map((p) => <p>{p}</p>)}</div>
+      </div>
+      <aside class="lg:col-span-5">
+        <div class="on-dark bg-navy p-8 text-white sm:p-10 lg:sticky lg:top-32">
+          <p class="kicker">{periodontist.kicker}</p>
+          <h2 class="mt-4 font-display text-[2rem] font-light leading-tight !text-white" set:html={periodontist.title} />
+          <div class="prose-wvp mt-5 text-[0.9875rem]">{periodontist.body.map((p) => <p>{p}</p>)}</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="first-visit" class="section bg-paper">
+    <div class="container-x">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-5"><SectionHeading kicker={firstVisit.kicker} title={firstVisit.title} /></div>
+        <p class="lead lg:col-span-6 lg:col-start-7 lg:self-end">{firstVisit.lead}</p>
+      </div>
+      <ol class="mt-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+        {
+          firstVisit.items.map((it, i) => (
+            <li class="bg-paper p-7 lg:p-8">
+              <span class="relative flex h-11 w-11 items-center justify-center" aria-hidden="true">
+                <span class="absolute inset-1 rotate-45 border border-royal/40" />
+                <span class="relative font-display text-lg text-royal">{i + 1}</span>
+              </span>
+              <h3 class="mt-5 h-card !text-[1.375rem]">{it.title}</h3>
+              <p class="mt-2 text-[0.9875rem]">{it.body}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section id="forms" class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
+      <div class="lg:col-span-6">
+        <SectionHeading kicker={forms.kicker} title={forms.title} />
+        <div class="prose-wvp mt-7 text-lg">{forms.body.map((p) => <p>{p}</p>)}</div>
+        <div class="mt-10 flex flex-wrap gap-3">
+          {forms.cta && (
+            <a href={forms.cta.href} target="_blank" rel="noopener" class="btn-primary">
+              {forms.cta.label}
+              <Icon name="arrow-up-right" class="h-4 w-4" />
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          )}
+        </div>
+        <ul class="mt-8 space-y-3">
+          {
+            site.paperwork.map((p) => (
+              <li>
+                <a href={p.href} class="inline-flex items-center gap-3 font-medium text-royal underline decoration-royal/30 underline-offset-4 hover:decoration-royal" download>
+                  <Icon name="arrow" class="h-4 w-4 rotate-90" />
+                  {p.label} <span class="text-[0.8125rem] text-text no-underline">PDF</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="lg:col-span-5 lg:col-start-8">
+        <Photo slot="xrayConsult" class="cut-tr aspect-[4/3] [--cut:4rem]" />
+      </div>
+    </div>
+  </section>
+
+  <section id="financial" class="section bg-mist">
+    <div class="container-x">
+      <SectionHeading kicker={financial.kicker} title={financial.title} lead={financial.lead} />
+      <dl class="mt-14 grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          financial.items.map((it) => (
+            <div class="border-t-2 border-navy pt-5">
+              <dt class="font-display text-[1.375rem] text-navy">{it.title}</dt>
+              <dd class="mt-2 text-[0.9875rem]">{it.body}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <div class="mt-12 flex flex-wrap gap-3">
+        <a href="/insurance" class="btn-primary">Insurance & financing<Icon name="arrow" class="h-4 w-4" /></a>
+        <a href="/scheduling" class="btn-ghost">Scheduling policy</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="container-x grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4"><SectionHeading kicker={faq.kicker} title={faq.title} /></div>
+      <div class="lg:col-span-8"><Faq faqs={faq.faqs} /></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="assoc" class="border-t border-line py-14">
+    <div class="container-x">
+      <h2 id="assoc" class="mb-8 text-center !font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">{associations.title}</h2>
+      <LogoRow group="association" />
+    </div>
+  </section>
+
+  <CtaBand title="Questions before <em>your visit?</em>" lead="Our team is happy to help with forms, insurance or anything else." cta={{ label: 'Contact us', href: '/contact-us' }} />
+</Base>

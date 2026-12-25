@@ -1,0 +1,52 @@
+---
+/* NOTE: Plain-language template. Have it reviewed by the practice's legal counsel before launch. */
+import Legal from '../layouts/Legal.astro';
+import { site } from '../data/site';
+---
+<Legal
+  title="Terms of Use | West Valley Periodontics"
+  heading="Terms of Use"
+  description="The terms that apply when you use the West Valley Periodontics website, including our medical information disclaimer."
+  updated="December 2026"
+>
+  <p>By using westvalleyperio.com you agree to these terms. If you do not agree, please do not use the website.</p>
+
+  <h2>Not medical advice</h2>
+  <p>
+    The information on this website is for general education only. It is not a diagnosis or a substitute for an examination
+    by a qualified dental professional. Every patient is different; treatment recommendations can only be made after an
+    evaluation. If you have a dental emergency, call our office or seek immediate care.
+  </p>
+
+  <h2>No patient relationship</h2>
+  <p>
+    Using this website or sending an appointment request does not create a dentist–patient relationship. That relationship
+    begins when you are seen at one of our offices.
+  </p>
+
+  <h2>Appointment requests</h2>
+  <p>
+    A request sent through this website is not a confirmed appointment. Our team will contact you to confirm a date and time.
+    Please do not send medical details or urgent concerns through the form.
+  </p>
+
+  <h2>Content and links</h2>
+  <p>
+    The text, photos and logos on this site belong to West Valley Periodontics or are used with permission, and may not be
+    copied without our consent. Links to other websites are provided for convenience; we are not responsible for their content.
+  </p>
+
+  <h2>Accuracy</h2>
+  <p>
+    We work to keep this website accurate and current, but information such as hours, insurance and policies can change.
+    Please call your office to confirm details that matter to your visit.
+  </p>
+
+  <h2>Changes</h2>
+  <p>We may update these terms from time to time. The date at the top shows when they last changed.</p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about these terms? Call {site.offices.map((o, i) => <>{i > 0 && ' or '}<a href={o.phoneHref}>{o.name} {o.phone}</a></>)}.
+  </p>
+</Legal>

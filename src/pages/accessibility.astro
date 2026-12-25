@@ -1,0 +1,39 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { site } from '../data/site';
+---
+<Legal
+  title="Accessibility | West Valley Periodontics"
+  heading="Accessibility"
+  kicker="Our commitment"
+  description="West Valley Periodontics is committed to a website everyone can use. Learn about our accessibility standards and how to reach us for help."
+  updated="December 2026"
+>
+  <p>
+    We want everyone to be able to learn about our care and request an appointment, regardless of ability or technology.
+    This website is designed to meet the Web Content Accessibility Guidelines (WCAG) 2.2, level AA.
+  </p>
+
+  <h2>What we’ve done</h2>
+  <ul>
+    <li>Text and controls meet AA color-contrast requirements.</li>
+    <li>Every page can be used with a keyboard, with a visible focus indicator and a “Skip to content” link.</li>
+    <li>Images have text descriptions; decorative images are hidden from screen readers.</li>
+    <li>The appointment form has labelled fields and clear error messages that are announced to screen readers.</li>
+    <li>Animations are minimal and respect your device’s “reduce motion” setting.</li>
+    <li>Text can be enlarged to 200% with your browser’s zoom without losing content.</li>
+  </ul>
+  <p>
+    We do not use an accessibility overlay widget. Your own browser and assistive technology settings work as you expect.
+  </p>
+
+  <h2>Need help?</h2>
+  <p>
+    If any part of this website is difficult to use, please tell us and we’ll help you directly and fix the problem. Call
+    {' '}{site.offices.map((o, i) => <>{i > 0 && ' or '}<a href={o.phoneHref}>{o.name} {o.phone}</a></>)}.
+  </p>
+  <p>
+    Our patient forms are also available in English and Spanish as downloadable PDFs, and our team is glad to help you
+    complete them by phone or at your visit.
+  </p>
+</Legal>

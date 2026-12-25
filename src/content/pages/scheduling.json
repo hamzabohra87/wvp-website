@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Scheduling & Appointment Policy | West Valley Periodontics",
+    "description": "How to schedule, reschedule or cancel an appointment at West Valley Periodontics in Surprise or Avondale, plus our missed appointment policy."
+  },
+  "hero": {
+    "kicker": "Scheduling",
+    "title": "Booking <em>made simple</em>",
+    "lead": "Call the office nearest you, or send a request online and we’ll follow up to confirm a time that suits you.",
+    "image": "schedulingHero"
+  },
+  "sections": {
+    "booking": {
+      "kicker": "Scheduling an appointment",
+      "title": "We’ll see you <em>promptly</em>",
+      "body": [
+        "To book a visit with one of our specialists in periodontics and implant dentistry, call our office directly. Our friendly staff will find a time that fits your schedule. You can also request an appointment through our website, and we’ll promptly follow up to confirm your preferred date and time.",
+        "Please allow about 60 minutes for your initial comprehensive exam.",
+        "We value your time and do our best to stay on schedule. Please give 48 hours’ notice to cancel or reschedule, so others who need care can be seen."
+      ],
+      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+    },
+    "policy": {
+      "kicker": "Missed appointment fee policy",
+      "title": "Why we ask for <em>48 hours’ notice</em>",
+      "body": [
+        "When an appointment is missed without adequate notice, it disrupts our schedule and limits care for other patients. West Valley Periodontics reserves the right to charge a fee of $50.00 for missed hygiene appointments and up to $250.00 for missed surgical appointments not canceled at least 48 hours in advance.",
+        "These fees are billed directly to the patient and are not covered by insurance. Payment must be settled before your next appointment is scheduled. Repeated missed appointments within a 12-month period may result in termination of services from our practice.",
+        "Thank you for your understanding and cooperation as we work to meet the needs of all our patients."
+      ]
+    },
+    "faq": {
+      "kicker": "Frequently asked questions",
+      "title": "Scheduling <em>questions</em>",
+      "faqs": [
+        { "q": "How do I schedule an appointment?", "a": "Call our office during business hours and our friendly staff will arrange a convenient time. If you prefer, use our contact page to send an online request." },
+        { "q": "What if I need to reschedule or cancel?", "a": "Please let us know as soon as possible by phone. We ask for at least 48 hours’ notice for any changes, so we can offer the time to other patients." },
+        { "q": "How far in advance should I schedule?", "a": "As soon as you can, to ensure availability. If you have an urgent issue or dental emergency, contact us immediately and we’ll do our best to see you quickly." },
+        { "q": "Do you offer flexible appointment times?", "a": "We know our patients are busy, so we offer flexible appointment times. Ask about availability when you schedule." },
+        { "q": "What happens at my first appointment?", "a": "A comprehensive evaluation with your periodontist: a review of your medical and dental history, a thorough examination of your gums and teeth, and any necessary diagnostic tests such as X-rays. Your periodontist will discuss your options and create a personalized treatment plan." },
+        { "q": "What should I bring?", "a": "Any relevant dental records, X-rays or referral forms from your dentist, your insurance information, and a list of any medications you take. Questions before your visit? Just call us." }
+      ]
+    },
+    "cta": {
+      "title": "Let’s find <em>a time</em>",
+      "lead": "Send a request and our team will call to confirm.",
+      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+    }
+  }
+}

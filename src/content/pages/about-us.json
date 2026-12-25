@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "About West Valley Periodontics | Surprise & Avondale, Arizona",
+    "description": "For more than 24 years West Valley Periodontics has provided specialist gum care and dental implants to patients in Surprise, Avondale and the West Valley."
+  },
+  "hero": {
+    "kicker": "About West Valley Periodontics",
+    "title": "Caring for <em>your smile</em>",
+    "lead": "Specialist periodontal care for Avondale, Surprise and the West Valley.",
+    "image": "aboutHero"
+  },
+  "sections": {
+    "story": {
+      "kicker": "Our practice",
+      "title": "Trusted, time and <em>time again</em>",
+      "body": [
+        "The team at West Valley Periodontics has been dedicated to exceptional periodontal care for many years, serving smiles in Avondale and Surprise, Arizona.",
+        "Our patients return to us time and again because they trust our commitment to top-quality care that puts their oral health, comfort and financial considerations first."
+      ],
+      "bullets": [
+        "Patient-focused care",
+        "Warm and friendly staff",
+        "Advanced technology",
+        "Conservative, non-surgical options",
+        "Convenient West Valley locations",
+        "Extensive experience and specializations",
+        "Accommodating scheduling"
+      ],
+      "image": "aboutOffice"
+    },
+    "difference": {
+      "kicker": "Why choose us",
+      "title": "The West Valley <em>difference</em>",
+      "body": [
+        "Choosing West Valley Periodontics means choosing excellence in periodontal care. Our practice stands out for its dedication to patient-centered care, where every treatment is tailored to your specific oral health needs and goals.",
+        "Our experienced, skilled periodontists offer advanced treatments using state-of-the-art technology for the best possible outcomes and your comfort. Whether you need preventive care, gum disease treatment or dental implants, we provide comprehensive services to improve your oral health and restore the beauty and function of your smile."
+      ],
+      "image": "aboutGroup"
+    },
+    "video": {
+      "kicker": "West Valley Periodontics",
+      "title": "Committed to a <em>healthier tomorrow</em>",
+      "video": "OON_LJyWua0"
+    },
+    "cta": {
+      "title": "Trust us with <em>your smile</em>",
+      "lead": "For exceptional care and a healthier, happier smile, start with a visit.",
+      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+    }
+  }
+}

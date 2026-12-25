@@ -1,0 +1,111 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { site, serviceLinks } from '../data/site';
+
+const year = new Date().getFullYear();
+const practiceLinks = [
+  { label: 'About Us', href: '/about-us' },
+  { label: 'Our Team', href: '/team' },
+  { label: 'Patient Information', href: '/patient-information' },
+  { label: 'Insurance & Financing', href: '/insurance' },
+  { label: 'Scheduling', href: '/scheduling' },
+  { label: 'Contact', href: '/contact-us' },
+];
+---
+<footer class="on-dark relative overflow-hidden bg-navy text-white/75">
+  <!-- Oversized outlined diamond echoing the logo mark (decorative) -->
+  <div aria-hidden="true" class="pointer-events-none absolute -right-40 -top-40 h-[34rem] w-[34rem] rotate-45 border border-white/[0.06]"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 h-[26rem] w-[26rem] rotate-45 border border-white/[0.05]"></div>
+
+  <div class="container-x relative pb-10 pt-20">
+    <div class="grid gap-14 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <a href="/" aria-label="West Valley Periodontics home" class="inline-block">
+          <Logo variant="light" withTagline />
+        </a>
+        <ul class="mt-8 flex gap-2" aria-label="West Valley Periodontics on social media">
+          {
+            site.social.map((s) => (
+              <li>
+                <a href={s.href} target="_blank" rel="noopener" class="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition hover:border-white hover:bg-white hover:text-navy">
+                  <Icon name={s.icon} class="h-4 w-4" label={`${s.label} (opens in a new tab)`} />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="mt-8 text-[0.9375rem]">
+          <p class="kicker">Office hours</p>
+          <dl class="mt-3 space-y-1">
+            {
+              site.hours.map((h) => (
+                <div class="flex gap-4">
+                  <dt class="w-40 text-white/65">{h.days}</dt>
+                  <dd class="text-white">{h.time}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </div>
+      </div>
+
+      <div class="grid gap-10 sm:grid-cols-2 lg:col-span-4">
+        <div>
+          <h2 class="kicker !font-sans">Services</h2>
+          <ul class="mt-4 space-y-2 text-[0.9375rem]">
+            {serviceLinks.map((l) => <li><a href={l.href} class="transition hover:text-white">{l.label}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h2 class="kicker !font-sans">Practice</h2>
+          <ul class="mt-4 space-y-2 text-[0.9375rem]">
+            {practiceLinks.map((l) => <li><a href={l.href} class="transition hover:text-white">{l.label}</a></li>)}
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid gap-8 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1">
+        {
+          site.offices.map((o) => (
+            <div>
+              <h2 class="font-display text-2xl !text-white">{o.name} office</h2>
+              <address class="mt-2 text-[0.9375rem] not-italic leading-relaxed">
+                {o.street}, {o.suite}
+                <br />
+                {o.city}, {o.region} {o.postalCode}
+              </address>
+              <div class="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-[0.9375rem]">
+                <a href={o.phoneHref} class="inline-flex items-center gap-2 font-semibold text-white hover:underline">
+                  <Icon name="phone" class="h-4 w-4 text-leaf-light" />
+                  {o.phone}
+                </a>
+                <a href={o.mapUrl} target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-sky hover:text-white">
+                  Directions <Icon name="arrow-up-right" class="h-3.5 w-3.5" />
+                  <span class="sr-only">(opens Google Maps in a new tab)</span>
+                </a>
+              </div>
+            </div>
+          ))
+        }
+        {
+          site.email && (
+            <a href={`mailto:${site.email}`} class="inline-flex items-center gap-2 text-[0.9375rem] text-white hover:underline">
+              <Icon name="mail" class="h-4 w-4 text-leaf-light" />
+              {site.email}
+            </a>
+          )
+        }
+      </div>
+    </div>
+
+    <div class="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-[0.8125rem] text-white/65 sm:flex-row sm:items-center sm:justify-between">
+      <p>© {year} West Valley Periodontics. All rights reserved.</p>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2">
+        <li><a href="/privacy" class="hover:text-white">Privacy Policy</a></li>
+        <li><a href="/terms" class="hover:text-white">Terms of Use</a></li>
+        <li><a href="/accessibility" class="hover:text-white">Accessibility</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>

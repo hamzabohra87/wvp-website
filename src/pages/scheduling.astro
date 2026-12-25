@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Offices from '../components/Offices.astro';
+import Faq from '../components/Faq.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import { getPage, section } from '../lib/content';
+
+const page = await getPage('scheduling');
+const booking = section(page, 'booking');
+const policy = section(page, 'policy');
+const faq = section(page, 'faq');
+const cta = section(page, 'cta');
+---
+<Base title={page.seo.title} description={page.seo.description}>
+  <PageHero {...page.hero} crumbs={[{ label: 'Patient Information', href: '/patient-information' }, { label: 'Scheduling' }]} />
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="lg:col-span-6">
+        <SectionHeading kicker={booking.kicker} title={booking.title} />
+        <div class="prose-wvp mt-7 text-lg">{booking.body.map((p) => <p>{p}</p>)}</div>
+        {booking.cta && <a href={booking.cta.href} class="btn-primary mt-10">{booking.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+      </div>
+      <aside class="border-l-2 border-leaf bg-paper p-8 sm:p-10 lg:col-span-6">
+        <p class="kicker">{policy.kicker}</p>
+        <h2 class="mt-4 font-display text-[2rem] font-light leading-tight" set:html={policy.title} />
+        <div class="prose-wvp mt-5">{policy.body.map((p) => <p>{p}</p>)}</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="container-x">
+      <SectionHeading kicker="Call the office nearest you" title="Two West Valley <em>offices</em>" />
+      <div class="mt-12"><Offices /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-x grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4"><SectionHeading kicker={faq.kicker} title={faq.title} /></div>
+      <div class="lg:col-span-8"><Faq faqs={faq.faqs} /></div>
+    </div>
+  </section>
+
+  <CtaBand title={cta.title!} lead={cta.lead} cta={cta.cta} />
+</Base>
