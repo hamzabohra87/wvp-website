@@ -1,7 +1,8 @@
 ---
 /**
  * "Medically reviewed by … · Last updated …" line for treatment and symptom pages.
- * The reviewer is only named once site.medicalReview.approved is true (see src/data/site.ts).
+ * Shown ONLY once site.medicalReview.approved is true (see src/data/site.ts). Until then
+ * nothing is shown: the practice asked to hide the "Written by the periodontal team" line.
  */
 import { getEntry } from 'astro:content';
 import { site } from '../data/site';
@@ -17,10 +18,11 @@ const doctor = approved ? await getEntry('doctors', reviewer ?? defaultReviewer)
 const date = new Date(`${lastUpdated}-01T12:00:00Z`);
 const updated = date.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
+{doctor && (
 <p class:list={['flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.875rem] text-text', className]}>
   <span aria-hidden="true" class="h-2 w-2 rotate-45 bg-leaf"></span>
   {
-    doctor ? (
+    (
       <span>
         Medically reviewed by{' '}
         <a href={`/team/dr-${doctor.id}`} class="font-semibold text-royal underline-offset-4 hover:underline">
@@ -28,10 +30,9 @@ const updated = date.toLocaleDateString('en-US', { month: 'long', year: 'numeric
         </a>
         , {doctor.data.role.toLowerCase()}
       </span>
-    ) : (
-      <span>Written by the periodontal team at West Valley Periodontics</span>
     )
   }
   <span aria-hidden="true" class="text-line">|</span>
   <span>Last updated <time datetime={lastUpdated}>{updated}</time></span>
 </p>
+)}
