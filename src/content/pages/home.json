@@ -14,7 +14,7 @@
       "kicker": "Do you need a periodontist?",
       "title": "Signs it’s time to <em>see a specialist</em>",
       "body": [
-        "A periodontist is a dentist with three extra years of specialty training in the gums, the bone around the teeth and dental implants. You don’t need a referral to see us. Book a visit if you notice:"
+        "A periodontist is a dentist with three extra years of specialty training in the gums, the bone around the teeth and dental implants. Book a visit if you notice:"
       ],
       "items": [
         {
@@ -66,7 +66,7 @@
         "Two periodontists, including one trained in both periodontics and prosthodontics",
         "World-leading technology: the PerioView dental endoscope, LANAP laser therapy and 3D scans",
         "Offices in Surprise and Avondale, open Monday–Friday",
-        "No referral needed · Se habla español · CareCredit and Lending Club"
+        "Se habla español · CareCredit and Lending Club"
       ],
       "image": "homeIntro",
       "cta": {
@@ -160,7 +160,7 @@
     "offices": {
       "kicker": "Two West Valley offices",
       "title": "Close to home in <em>Surprise and Avondale</em>",
-      "lead": "No referral is needed. Call the office nearest you, or send a request and we’ll call you back."
+      "lead": "Call the office nearest you, or send a request and we’ll call you back."
     },
     "cta": {
       "title": "Ready to take the first step toward <em>a healthier smile?</em>",

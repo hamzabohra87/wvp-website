@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Symptoms",
     "title": "Loose Teeth in Adults: Causes and Treatment Options",
-    "lead": "An adult tooth that feels loose, shifts or changes your bite usually means the gums and bone holding it in place have been damaged. The most common cause is advanced gum disease (periodontitis); others include teeth grinding and injury. Many loose teeth can be saved if they’re treated early. West Valley Periodontics treats loose teeth at our Surprise and Avondale offices, with no referral needed.",
+    "lead": "An adult tooth that feels loose, shifts or changes your bite usually means the gums and bone holding it in place have been damaged. The most common cause is advanced gum disease (periodontitis); others include teeth grinding and injury. Many loose teeth can be saved if they’re treated early. West Valley Periodontics treats loose teeth at our Surprise and Avondale offices.",
     "image": "looseTeethHero"
   },
   "blocks": [
@@ -95,10 +95,6 @@
     {
       "q": "My dentist said I have bone loss. What should I do?",
       "a": "Book a periodontal evaluation. We’ll measure your gums, review X-rays and explain your options; see <a href=\"/gum-disease\">gum disease treatment</a>."
-    },
-    {
-      "q": "Do I need a referral?",
-      "a": "No. Call our Surprise or Avondale office directly. We’ll keep your general dentist updated on your care."
     }
   ]
 }

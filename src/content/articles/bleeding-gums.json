@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Symptoms",
     "title": "Bleeding Gums: Causes, Treatment and When to See a Periodontist",
-    "lead": "Gums that bleed when you brush or floss are most often a sign of gingivitis, the earliest stage of gum disease, which is reversible with treatment. Bleeding can also come from brushing too hard, a new flossing routine, pregnancy or certain medications. If your gums bleed regularly for more than a week or two, a periodontist can find the cause. West Valley Periodontics sees patients with bleeding gums at our Surprise and Avondale offices, with no referral needed.",
+    "lead": "Gums that bleed when you brush or floss are most often a sign of gingivitis, the earliest stage of gum disease, which is reversible with treatment. Bleeding can also come from brushing too hard, a new flossing routine, pregnancy or certain medications. If your gums bleed regularly for more than a week or two, a periodontist can find the cause. West Valley Periodontics sees patients with bleeding gums at our Surprise and Avondale offices.",
     "image": "bleedingGumsHero"
   },
   "blocks": [
@@ -88,10 +88,6 @@
     {
       "q": "Are bleeding gums a sign of something serious?",
       "a": "Usually they point to gum inflammation, which is very treatable. Gum disease is also associated with conditions such as heart disease and diabetes, so it’s worth having persistent bleeding checked by a periodontist."
-    },
-    {
-      "q": "Do I need a referral to see a periodontist for bleeding gums?",
-      "a": "No. You can call our Surprise or Avondale office directly, and we’ll keep your general dentist updated on your care."
     }
   ]
 }

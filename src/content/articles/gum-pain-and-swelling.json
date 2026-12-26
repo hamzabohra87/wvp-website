@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Symptoms",
     "title": "Swollen, Sore or Painful Gums: Causes and When to Get Help",
-    "lead": "Swollen, sore or painful gums are most often caused by gum inflammation from plaque (gingivitis or periodontitis). A painful, swollen spot can also be a gum abscess, food trapped below the gumline or irritation from brushing, and hormones and some medications can play a part. If it lasts more than a few days or keeps coming back, a periodontist can find the cause. West Valley Periodontics treats gum pain and swelling at our Surprise and Avondale offices, with no referral needed.",
+    "lead": "Swollen, sore or painful gums are most often caused by gum inflammation from plaque (gingivitis or periodontitis). A painful, swollen spot can also be a gum abscess, food trapped below the gumline or irritation from brushing, and hormones and some medications can play a part. If it lasts more than a few days or keeps coming back, a periodontist can find the cause. West Valley Periodontics treats gum pain and swelling at our Surprise and Avondale offices.",
     "image": "gumPainHero"
   },
   "blocks": [
@@ -85,10 +85,6 @@
     {
       "q": "What can I take for gum pain?",
       "a": "Over-the-counter pain relievers can help in the short term if they’re safe for you; follow the label and ask your doctor if unsure. They ease the pain but don’t treat the cause."
-    },
-    {
-      "q": "Do I need a referral?",
-      "a": "No. Call our Surprise or Avondale office directly and we’ll find a time to see you."
     }
   ]
 }

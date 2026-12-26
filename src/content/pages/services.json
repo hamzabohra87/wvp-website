@@ -13,7 +13,7 @@
     "intro": {
       "body": [
         "Every treatment is planned and performed by a periodontist: <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> or <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>. We start with a thorough exam, explain what we find, and give you a written estimate before treatment begins.",
-        "You don’t need a referral. Call our <a href=\"/surprise-az-periodontist\">Surprise</a> or <a href=\"/avondale-az-periodontist\">Avondale</a> office to book."
+        "Call our <a href=\"/surprise-az-periodontist\">Surprise</a> or <a href=\"/avondale-az-periodontist\">Avondale</a> office to book."
       ]
     },
     "list": {
@@ -29,12 +29,18 @@
       "kicker": "Insurance",
       "title": "Insurance <em>accepted</em>",
       "lead": "We accept a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna, and file claims for you as a courtesy.",
-      "cta": { "label": "Insurance & financing", "href": "/insurance" }
+      "cta": {
+        "label": "Insurance & financing",
+        "href": "/insurance"
+      }
     },
     "cta": {
       "title": "Smile with <em>confidence and joy</em>",
       "lead": "Not sure which treatment you need? That’s what your first visit is for.",
-      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+      "cta": {
+        "label": "Request an appointment",
+        "href": "/contact-us"
+      }
     }
   }
 }

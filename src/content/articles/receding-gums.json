@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Symptoms",
     "title": "Receding Gums: Causes and Treatment in Surprise & Avondale, AZ",
-    "lead": "Receding gums happen when the gum tissue pulls back from the teeth and exposes the roots. The most common causes are gum disease, brushing too hard and naturally thin gum tissue. Receding gums don’t grow back on their own, but the cause can be treated and lost coverage can often be restored with gum grafting. West Valley Periodontics treats receding gums at our Surprise and Avondale offices, with no referral needed.",
+    "lead": "Receding gums happen when the gum tissue pulls back from the teeth and exposes the roots. The most common causes are gum disease, brushing too hard and naturally thin gum tissue. Receding gums don’t grow back on their own, but the cause can be treated and lost coverage can often be restored with gum grafting. West Valley Periodontics treats receding gums at our Surprise and Avondale offices.",
     "image": "recedingGumsHero"
   },
   "blocks": [
@@ -97,10 +97,6 @@
     {
       "q": "Does insurance cover treatment for receding gums?",
       "a": "Many plans cover gum grafting when it’s needed to treat recession or protect a tooth. We’ll verify your benefits first; see <a href=\"/insurance\">insurance and financing</a>."
-    },
-    {
-      "q": "Do I need a referral?",
-      "a": "No. You can call our Surprise or Avondale office directly to book a consultation."
     }
   ]
 }

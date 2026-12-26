@@ -11,7 +11,7 @@
   "hero": {
     "kicker": "Our Avondale office",
     "title": "Periodontist in Avondale, AZ",
-    "lead": "West Valley Periodontics’ Avondale office, at 13065 W McDowell Rd, Suite A101, is a specialist periodontal and dental implant practice close to Goodyear, Litchfield Park, Tolleson, Buckeye and west Phoenix. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. No referral is needed: call (623) 935-0004.",
+    "lead": "West Valley Periodontics’ Avondale office, at 13065 W McDowell Rd, Suite A101, is a specialist periodontal and dental implant practice close to Goodyear, Litchfield Park, Tolleson, Buckeye and west Phoenix. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. Call (623) 935-0004.",
     "image": "avondaleHero"
   },
   "blocks": [
@@ -65,7 +65,7 @@
   "faqs": [
     {
       "q": "Is there a periodontist in Goodyear?",
-      "a": "Our Avondale office at 13065 W McDowell Rd, Suite A101, Avondale, AZ 85392 is close to Goodyear. Call (623) 935-0004; no referral is needed."
+      "a": "Our Avondale office at 13065 W McDowell Rd, Suite A101, Avondale, AZ 85392 is close to Goodyear."
     },
     {
       "q": "Is there a periodontist near Litchfield Park, Tolleson or Buckeye?",

@@ -87,12 +87,8 @@ const schema = [
             <p class="prose-inline mt-14 border-t border-line pt-8 text-text">
               Related treatments:{' '}
               {relatedServices.map((o, i) => (
-                <>
-                  <a href={`/${o.id}`}>{o.data.name}</a>
-                  {i < relatedServices.length - 1 ? ' · ' : ''}
-                </>
+                <><a href={`/${o.id}`}>{o.data.name}</a>{i < relatedServices.length - 1 ? ' · ' : '.'}</>
               ))}
-              . No referral needed.
             </p>
           )
         }
@@ -160,5 +156,5 @@ const schema = [
     </a>
   </section>
 
-  <CtaBand title={`Ask us about <em>${s.name.toLowerCase().replace('perioview', 'PerioView').replace('all-on-four', 'All-on-Four')}</em>`} lead="Every plan starts with a conversation and a thorough exam. No referral needed." />
+  <CtaBand title={`Ask us about <em>${s.name.toLowerCase().replace('perioview', 'PerioView').replace('all-on-four', 'All-on-Four')}</em>`} lead="Every plan starts with a conversation and a thorough exam." />
 </Base>

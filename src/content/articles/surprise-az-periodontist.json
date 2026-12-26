@@ -11,7 +11,7 @@
   "hero": {
     "kicker": "Our Surprise office",
     "title": "Periodontist in Surprise, AZ",
-    "lead": "West Valley Periodontics’ Surprise office, at 18731 N Reems Rd, Suite F-620, is a specialist periodontal and dental implant practice close to Sun City, Sun City West, El Mirage and Waddell. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. No referral is needed: call (623) 556-1294.",
+    "lead": "West Valley Periodontics’ Surprise office, at 18731 N Reems Rd, Suite F-620, is a specialist periodontal and dental implant practice close to Sun City, Sun City West, El Mirage and Waddell. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. Call (623) 556-1294.",
     "image": "surpriseHero"
   },
   "blocks": [
@@ -81,7 +81,7 @@
   "faqs": [
     {
       "q": "Is there a periodontist near Sun City West?",
-      "a": "Yes. Our Surprise office at 18731 N Reems Rd, Suite F-620, Surprise, AZ 85374 is close to Sun City West. Call (623) 556-1294; no referral is needed."
+      "a": "Yes. Our Surprise office at 18731 N Reems Rd, Suite F-620, Surprise, AZ 85374 is close to Sun City West."
     },
     {
       "q": "Is there a periodontist near Sun City or El Mirage?",
@@ -94,10 +94,6 @@
     {
       "q": "What are the Surprise office hours?",
       "a": "Monday through Friday, 8 AM to 4 PM. We’re closed on weekends."
-    },
-    {
-      "q": "Do I need a referral from my dentist?",
-      "a": "No. You can call our Surprise office directly at (623) 556-1294. We’ll keep your general dentist updated on your care."
     },
     {
       "q": "Does your staff speak Spanish?",

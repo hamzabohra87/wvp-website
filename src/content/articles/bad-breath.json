@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Symptoms",
     "title": "Bad Breath That Won’t Go Away: Could It Be Gum Disease?",
-    "lead": "Bad breath that lasts even with good brushing and flossing is often caused by bacteria trapped below the gumline, a common sign of gum disease. Other causes include a coated tongue, dry mouth, certain foods, tobacco and some health conditions. A periodontist can check whether your gums are the source. West Valley Periodontics sees patients with chronic bad breath at our Surprise and Avondale offices, with no referral needed.",
+    "lead": "Bad breath that lasts even with good brushing and flossing is often caused by bacteria trapped below the gumline, a common sign of gum disease. Other causes include a coated tongue, dry mouth, certain foods, tobacco and some health conditions. A periodontist can check whether your gums are the source. West Valley Periodontics sees patients with chronic bad breath at our Surprise and Avondale offices.",
     "image": "badBreathHero"
   },
   "blocks": [
@@ -91,10 +91,6 @@
     {
       "q": "Can bad breath come from somewhere other than my mouth?",
       "a": "Sometimes. Sinus and throat problems, acid reflux and some other health conditions can affect breath. If your gums and teeth are healthy, we’ll suggest checking with your doctor."
-    },
-    {
-      "q": "Do I need a referral?",
-      "a": "No. You can call our Surprise or Avondale office directly."
     }
   ]
 }

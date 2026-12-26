@@ -10,7 +10,7 @@
   "hero": {
     "kicker": "Patient guide",
     "title": "What Is a Periodontist, and When Should You See One?",
-    "lead": "A periodontist is a dentist who specializes in the gums and the bone that support the teeth. After dental school, periodontists complete three additional years of specialty training in preventing, diagnosing and treating gum disease, treating receding gums and placing dental implants. You don’t need a referral to see one: at West Valley Periodontics in Surprise and Avondale, AZ, you can call either office directly.",
+    "lead": "A periodontist is a dentist who specializes in the gums and the bone that support the teeth. After dental school, periodontists complete three additional years of specialty training in preventing, diagnosing and treating gum disease, treating receding gums and placing dental implants. At West Valley Periodontics in Surprise and Avondale, AZ, our periodontists are Dr. Aziz Bohra and Dr. Clark Chen.",
     "image": "periodontistHero"
   },
   "blocks": [
@@ -63,12 +63,6 @@
             "Routine care, cavities, early gingivitis",
             "Gum disease, receding gums, loose teeth, implants",
             "Wisdom teeth, jaw surgery, facial injuries"
-          ],
-          [
-            "Referral needed at our office?",
-            "—",
-            "No",
-            "—"
           ]
         ]
       }
@@ -87,13 +81,6 @@
         "Your dentist has mentioned “deep pockets,” bone loss or periodontitis",
         "A missing or failing tooth you’d like to replace",
         "Diabetes, pregnancy or another health condition that can make gum disease harder to control"
-      ]
-    },
-    {
-      "title": "Do I need a referral?",
-      "body": [
-        "No. You can book with West Valley Periodontics directly by calling our <a href=\"/surprise-az-periodontist\">Surprise office</a> at (623) 556-1294 or our <a href=\"/avondale-az-periodontist\">Avondale office</a> at (623) 935-0004. Many patients are referred by their dentist, and we welcome that too; either way, we keep your general dentist updated on your care.",
-        "Your first visit is a comprehensive exam of about 60 minutes. See <a href=\"/patient-information\">new patient information</a> for what to expect and our forms in English and Spanish."
       ]
     }
   ],
