@@ -1,6 +1,6 @@
 # West Valley Periodontics website
 
-The new westvalleyperio.com: Astro 7 + Tailwind CSS 4, hosted on Cloudflare Workers, appointment form emailed via Resend.
+The new westvalleyperio.com: Astro 7 + Tailwind CSS 4, hosted on Cloudflare Workers, appointment and doctor referral forms emailed via Resend.
 
 - **Maintaining it:** open this repo in Claude Code and ask for the change in plain English. `CLAUDE.md` tells Claude how everything works.
 - **Launch & accounts:** see `HANDOFF.md`.

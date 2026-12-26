@@ -42,6 +42,7 @@ This file is read automatically by Claude Code. It explains how the website work
 | Logo: diamond mark image in `src/assets/brand/`; the words "West Valley Periodontics" are typeset in the site fonts in `src/components/Logo.astro` |
 | New-patient PDF paperwork | `public/forms/` |
 | Form fields & validation | `src/lib/contact.ts` (shared by browser and server) |
+| Doctor referral form (`/referring-dentists`) | fields/validation `src/lib/referral.ts`, form `src/components/ReferralForm.astro`, email handler `src/pages/api/referral.ts`, PDF filling `src/lib/referral-pdf.ts`, blank slip `public/forms/referral-slip.pdf` |
 | Old-URL redirects | `public/_redirects` |
 | Colors and fonts | `src/styles/global.css` (`@theme` block) |
 | Privacy / Terms / Accessibility | `src/pages/privacy.astro`, `terms.astro`, `accessibility.astro` |
@@ -82,7 +83,7 @@ Fields are defined in `src/lib/contact.ts` (validation), `src/components/Contact
 
 ## Do not break
 
-- **One form only** (the appointment request on `/contact-us`). Don't add other forms.
+- **Two forms only**: the appointment request on `/contact-us` and the doctor referral form on `/referring-dentists`. Don't add other forms.
 - Don't add an accessibility overlay widget, tracking cookies or chat widgets without asking; the privacy policy says the site has none.
 - Keep the mobile menu **outside** `<header>` (a blur/transform on the header collapses it) and keep `lockScroll()`/`unlockScroll()` for overlays (`src/scripts/scroll-lock.ts`).
 - Decorative big words use `data-text` + CSS `::before`, not real text (keeps contrast checks clean).
@@ -93,7 +94,8 @@ Fields are defined in `src/lib/contact.ts` (validation), `src/components/Contact
 
 - **Practice email:** `wvpfrontoffice@gmail.com` (shown in the footer, contact page and privacy policy). The old site's `hello@westvalleyperiodontics.com` was wrong.
 - **Hours:** Monday–Friday 8 AM–4 PM, closed weekends.
-- **Form delivery:** needs `RESEND_API_KEY` + `CONTACT_TO_EMAIL` in Cloudflare. Until then the form politely asks people to call.
+- **Form delivery:** needs `RESEND_API_KEY` + `CONTACT_TO_EMAIL` in Cloudflare (used by both forms). Until then the forms politely ask people to call.
+- **Referring Dentists page (Dec 2026):** its own top-menu tab. Shows only the hero (text from `src/content/articles/referring-dentists.json`; its other blocks/FAQs are no longer displayed), two options (download/print `public/forms/referral-slip.pdf`, or fill it in online) and the office cards. The online form mirrors the paper slip; on Send the **browser** fills in the PDF (pdf-lib, so the free Worker's CPU limit isn't hit) and `/api/referral` emails it to `CONTACT_TO_EMAIL` with the answers and any X-ray uploads (max 10 files, 20 MB). The practice confirmed its receiving inbox is HIPAA-compliant. **If the paper slip's layout changes**, replace the PDF and re-measure the positions in `src/lib/referral-pdf.ts` (pdfplumber word positions).
 - **Dr. Katie Martin** and **Dr. Trever Siu** have left the practice: removed everywhere (bios, photos, review, patient-info text). Don't re-add.
 - **Staff photo** (`team-bohra-staff.jpg`) is cropped to Dr. Bohra and three team members on purpose: a former team member was cropped out. Don't restore the wider original.
 - **Treatment-room photo** (`office-operatory.jpg`) is cropped to hide the gas tank and hoses on the left.

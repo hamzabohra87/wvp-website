@@ -7,7 +7,7 @@
 3. Settings: build command `npm run build`, deploy command `npx wrangler deploy`, production branch `main`.
 4. After the first deploy the site is live at `https://wvp-website.<account>.workers.dev`. Review it on your phone.
 
-## 2. Make the appointment form deliver email (Resend, free)
+## 2. Make the appointment and referral forms deliver email (Resend, free)
 
 1. Sign up at resend.com, **ideally with the inbox that should receive requests** (until the domain is verified, Resend's test sender only delivers to the account owner's address).
 2. Create an API key.

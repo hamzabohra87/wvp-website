@@ -1,4 +1,78 @@
 ---
-import ArticlePage from '../components/ArticlePage.astro';
+/**
+ * For referring dentists: the hero (text in src/content/articles/referring-dentists.json),
+ * two ways to send a referral (print the PDF slip, or fill it in online) and the office cards.
+ * The online form is src/components/ReferralForm.astro → /api/referral.
+ */
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import ReferralForm from '../components/ReferralForm.astro';
+import Offices from '../components/Offices.astro';
+import Icon from '../components/Icon.astro';
+import { breadcrumbs } from '../lib/schema';
+import { ogImageFor } from '../lib/og';
+
+const entry = await getEntry('articles', 'referring-dentists');
+if (!entry) throw new Error('Missing src/content/articles/referring-dentists.json');
+const a = entry.data;
+const og = await ogImageFor(a.hero.image);
+const SLIP = '/forms/referral-slip.pdf';
 ---
-<ArticlePage id="referring-dentists" />
+<Base title={a.seo.title} description={a.seo.description} ogImage={og.src} ogImageAlt={og.alt} schema={[breadcrumbs([{ name: a.name }])]}>
+  <PageHero kicker={a.hero.kicker} title={a.hero.title} lead={a.hero.lead} image={a.hero.image} crumbs={[{ label: a.name }]} />
+
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker="Doctor referral slip" title="Two ways to <em>refer a patient</em>" />
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <article class="relative border border-line bg-white p-8 sm:p-10">
+          <span aria-hidden="true" class="absolute right-8 top-8 font-display text-6xl font-light leading-none text-mist sm:right-10 sm:top-10" data-text="01"></span>
+          <p class="kicker">Option 1</p>
+          <h3 class="mt-3 h-card !text-[2rem]">Print the slip</h3>
+          <p class="mt-4 max-w-md text-text">Download our referral slip, fill it in by hand and send it with your patient.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href={SLIP} download="West Valley Periodontics referral slip.pdf" class="btn-primary">
+              Download PDF
+              <Icon name="arrow" class="h-4 w-4 rotate-90" />
+            </a>
+            <a href={SLIP} target="_blank" rel="noopener" class="btn-ghost">
+              Open to print
+              <Icon name="arrow-up-right" class="h-4 w-4" />
+              <span class="sr-only">(opens the PDF in a new tab)</span>
+            </a>
+          </div>
+        </article>
+        <article class="relative border border-line bg-white p-8 sm:p-10">
+          <span aria-hidden="true" class="absolute right-8 top-8 font-display text-6xl font-light leading-none text-mist sm:right-10 sm:top-10" data-text="02"></span>
+          <p class="kicker">Option 2</p>
+          <h3 class="mt-3 h-card !text-[2rem]">Send it online</h3>
+          <p class="mt-4 max-w-md text-text">Fill in the same slip below and press Send. We receive it as a completed PDF, with any X-rays you attach.</p>
+          <div class="mt-8">
+            <a href="#referral-form" class="btn-primary">
+              Fill in online
+              <Icon name="arrow" class="h-4 w-4 rotate-90" />
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-paper !pt-16">
+    <div class="container-x">
+      <div class="mx-auto max-w-4xl border border-line bg-white p-6 sm:p-10 lg:p-14">
+        <SectionHeading kicker="Online referral" title="Doctor referral <em>slip</em>" />
+        <div class="mt-10"><ReferralForm /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker="Two West Valley offices" title="Close to home in <em>Surprise and Avondale</em>" />
+      <div class="mt-12"><Offices /></div>
+    </div>
+  </section>
+</Base>

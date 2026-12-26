@@ -1,0 +1,376 @@
+---
+/**
+ * The doctor referral form (mirrors public/forms/referral-slip.pdf). Posts to /api/referral.
+ * On submit the browser fills in the PDF slip (src/lib/referral-pdf.ts) and sends it with the answers.
+ */
+import Icon from './Icon.astro';
+import { PERIO_SERVICES, IMPLANT_SERVICES, CROWN_TYPES, QUADRANTS, XRAY_OPTIONS, FOLLOW_UP, UPPER_TEETH, LOWER_TEETH, LIMITS, UPLOADS } from '../lib/referral';
+import { todayInArizona } from '../lib/contact';
+import { site } from '../data/site';
+
+const input =
+  'mt-2 block w-full rounded-[2px] border border-navy/20 bg-white px-4 py-3.5 text-navy outline-none transition placeholder:text-text/60 focus:border-royal focus:ring-2 focus:ring-royal aria-[invalid=true]:border-red-700';
+const small =
+  'block w-full rounded-[2px] border border-navy/20 bg-white px-3 py-2 text-[0.9375rem] text-navy outline-none transition focus:border-royal focus:ring-2 focus:ring-royal aria-[invalid=true]:border-red-700';
+const check = 'mt-[0.2rem] h-[1.125rem] w-[1.125rem] shrink-0 accent-royal';
+const legend = 'font-display text-[1.5rem] leading-tight text-navy';
+const callUs = `call Surprise ${site.offices[0].phone} or Avondale ${site.offices[1].phone}`;
+const textFields = [
+  { id: 'rf-patient', name: 'patientName', label: 'Patient name', type: 'text' as const, max: LIMITS.name, auto: 'off' },
+  { id: 'rf-patient-phone', name: 'patientPhone', label: 'Patient phone', type: 'tel' as const, max: LIMITS.phone, auto: 'off', ph: '(623) 555-0123' },
+  { id: 'rf-doctor', name: 'doctorName', label: 'Referring doctor', type: 'text' as const, max: LIMITS.name, auto: 'name' },
+  { id: 'rf-doctor-phone', name: 'doctorPhone', label: 'Doctor phone', type: 'tel' as const, max: LIMITS.phone, auto: 'tel', ph: '(623) 555-0123' },
+];
+const toothRow = (label: string, teeth: number[]) => ({ label, teeth });
+---
+<form id="referral-form" action="/api/referral" method="post" enctype="multipart/form-data" class="relative" novalidate data-referral-form data-call-us={callUs}>
+  <!-- Patient / doctor information -->
+  <fieldset>
+    <legend class={legend}>Patient and doctor information</legend>
+    <div class="mt-6 grid gap-x-6 gap-y-5 sm:grid-cols-2">
+      {
+        textFields.map((f) => (
+          <div>
+            <label for={f.id} class="text-sm font-semibold text-navy">
+              {f.label} <span class="text-royal" aria-hidden="true">*</span>
+            </label>
+            <input id={f.id} name={f.name} type={f.type} autocomplete={f.auto} inputmode={f.type === 'tel' ? 'tel' : undefined} required aria-required="true" maxlength={f.max} placeholder={f.ph} class={input} aria-describedby={`${f.id}-error`} />
+            <p id={`${f.id}-error`} class="field-error" data-error-for={f.name}></p>
+          </div>
+        ))
+      }
+      <div>
+        <label for="rf-date" class="text-sm font-semibold text-navy">Date <span class="text-royal" aria-hidden="true">*</span></label>
+        <input id="rf-date" name="date" type="date" required aria-required="true" value={todayInArizona()} class={input} aria-describedby="rf-date-error" data-today />
+        <p id="rf-date-error" class="field-error" data-error-for="date"></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- Reason for referral -->
+  <fieldset class="mt-12 border-t border-navy/10 pt-10">
+    <legend class={`${legend} float-left w-full`}>Reason for referral</legend>
+    <div class="clear-both grid gap-10 pt-6 md:grid-cols-2">
+      <fieldset>
+        <legend class="text-sm font-semibold uppercase tracking-[0.12em] text-leaf">Periodontal therapy &amp; surgery</legend>
+        <ul class="mt-4 space-y-3">
+          {
+            PERIO_SERVICES.map((s) => (
+              <li>
+                <label class="flex gap-3 text-navy">
+                  <input type="checkbox" name="services" value={s.value} class={check} data-service={s.value} />
+                  <span>{s.label}</span>
+                </label>
+                {s.value === 'crown' && (
+                  <fieldset class="ml-8 mt-2 flex flex-wrap gap-x-6 gap-y-2 text-[0.9375rem]">
+                    <legend class="sr-only">Crown lengthening type</legend>
+                    {CROWN_TYPES.map((c) => (
+                      <label class="flex gap-2 text-text">
+                        <input type="checkbox" name="crownType" value={c.value} class={check} data-crown-type />
+                        <span>{c.label}</span>
+                      </label>
+                    ))}
+                  </fieldset>
+                )}
+                {s.value === 'other' && (
+                  <div class="ml-8 mt-2">
+                    <label for="rf-other" class="sr-only">Other: please describe</label>
+                    <input id="rf-other" name="otherText" type="text" maxlength={LIMITS.other} placeholder="Please describe" class={small} aria-describedby="rf-other-error" data-checks="other" />
+                    </div>
+                  <p id="rf-other-error" class="field-error ml-8 !min-h-0" data-error-for="otherText"></p>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </fieldset>
+      <fieldset>
+        <legend class="text-sm font-semibold uppercase tracking-[0.12em] text-leaf">Implant &amp; specialized care</legend>
+        <ul class="mt-4 space-y-3">
+          {
+            IMPLANT_SERVICES.map((s) => (
+              <li>
+                <label class="flex gap-3 text-navy">
+                  <input type="checkbox" name="services" value={s.value} class={check} data-service={s.value} />
+                  <span>{s.label}</span>
+                </label>
+                {s.value === 'implant' && (
+                  <div class="ml-8 mt-2 flex items-center gap-3">
+                    <label for="rf-implant-tooth" class="text-[0.9375rem] text-text">Tooth #</label>
+                    <input id="rf-implant-tooth" name="implantTooth" type="text" maxlength={LIMITS.tooth} class:list={[small, '!w-28']} aria-describedby="rf-implant-tooth-error" data-checks="implant" />
+                    </div>
+                  <p id="rf-implant-tooth-error" class="field-error ml-8 !min-h-0" data-error-for="implantTooth"></p>
+                )}
+              </li>
+            ))
+          }
+        </ul>
+      </fieldset>
+    </div>
+  </fieldset>
+
+  <!-- Teeth involved & radiographs -->
+  <fieldset class="mt-12 border-t border-navy/10 pt-10">
+    <legend class={`${legend} float-left w-full`}>Teeth involved and X-rays</legend>
+    <div class="clear-both pt-6">
+      <p class="text-[0.9375rem] text-text" id="rf-teeth-hint">Tap each tooth involved (universal numbering).</p>
+      {
+        [toothRow('Upper', UPPER_TEETH), toothRow('Lower', LOWER_TEETH)].map((row) => (
+          <fieldset class="mt-4" aria-describedby="rf-teeth-hint">
+            <legend class="text-sm font-semibold text-navy">{row.label}</legend>
+            <div class="mt-2 grid grid-cols-8 gap-1.5 lg:grid-cols-16">
+              {row.teeth.map((t) => (
+                <label class="tooth relative block cursor-pointer">
+                  <input type="checkbox" name="teeth" value={t} class="peer sr-only" />
+                  <span class="flex h-11 items-center justify-center border border-navy/20 bg-white text-[0.9375rem] tabular-nums text-navy transition peer-checked:border-royal peer-checked:bg-royal peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-royal peer-focus-visible:ring-offset-2 hover:border-royal">
+                    <span class="sr-only">Tooth </span>
+                    {t}
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ))
+      }
+
+      <div class="mt-8 grid gap-8 md:grid-cols-2">
+        <fieldset>
+          <legend class="text-sm font-semibold text-navy">Quadrants</legend>
+          <div class="mt-3 grid grid-cols-2 gap-3">
+            {
+              QUADRANTS.map((q) => (
+                <label class="flex gap-3 text-navy">
+                  <input type="checkbox" name="quadrants" value={q.value} class={check} />
+                  <span>{q.label}</span>
+                </label>
+              ))
+            }
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="text-sm font-semibold text-navy">X-rays</legend>
+          <div class="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+            {
+              XRAY_OPTIONS.map((x) => (
+                <label class="flex gap-3 text-navy">
+                  <input type="checkbox" name="xrays" value={x.value} class={check} />
+                  <span>{x.label}</span>
+                </label>
+              ))
+            }
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="mt-8">
+        <label for="rf-files" class="text-sm font-semibold text-navy">Attach X-rays <span class="font-normal text-text">(optional)</span></label>
+        <input
+          id="rf-files"
+          name="xrayFiles"
+          type="file"
+          multiple
+          accept={UPLOADS.accept}
+          class="mt-2 block w-full rounded-[2px] border border-dashed border-navy/30 bg-white px-4 py-4 text-[0.9375rem] text-text file:mr-4 file:cursor-pointer file:border-0 file:bg-mist file:px-4 file:py-2 file:text-sm file:font-semibold file:text-navy focus:outline-none focus:ring-2 focus:ring-royal"
+          aria-describedby="rf-files-hint rf-files-error"
+        />
+        <p id="rf-files-hint" class="mt-1.5 text-[0.8125rem] text-text">JPG, PNG, PDF, HEIC, TIFF or DICOM · up to {UPLOADS.maxFiles} files, {UPLOADS.maxTotalBytes / 1024 / 1024} MB in total.</p>
+        <ul class="mt-2 space-y-1 text-[0.875rem] text-navy" data-file-list></ul>
+        <p id="rf-files-error" class="field-error" data-error-for="xrayFiles"></p>
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- Clinical notes / restorative plan -->
+  <fieldset class="mt-12 border-t border-navy/10 pt-10">
+    <legend class={`${legend} float-left w-full`}>Clinical notes and restorative plan</legend>
+    <div class="clear-both pt-6">
+      <label for="rf-notes" class="text-sm font-semibold text-navy">Notes <span class="font-normal text-text">(optional)</span></label>
+      <textarea id="rf-notes" name="notes" rows="4" maxlength={LIMITS.notes} class:list={[input, 'resize-y']} aria-describedby="rf-notes-error"></textarea>
+      <p id="rf-notes-error" class="field-error" data-error-for="notes"></p>
+      <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:gap-8">
+        {
+          FOLLOW_UP.map((f) => (
+            <label class="flex gap-3 text-navy">
+              <input type="checkbox" name="followUp" value={f.value} class={check} />
+              <span>{f.label}</span>
+            </label>
+          ))
+        }
+      </div>
+    </div>
+  </fieldset>
+
+  <!-- Honeypot: hidden from people and assistive tech; bots tend to fill it. -->
+  <div class="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+    <label for="rf-website">Website</label>
+    <input id="rf-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <div class="mt-12 flex flex-col gap-5 border-t border-navy/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-xs text-text"><span class="text-royal">*</span> Required. We receive the completed slip as a PDF, with any X-rays attached.</p>
+    <button type="submit" class="btn-primary shrink-0 disabled:cursor-wait disabled:opacity-70" data-submit>
+      <span data-label>Send referral</span>
+      <Icon name="arrow" class="h-4 w-4" />
+    </button>
+  </div>
+
+  <div role="status" aria-live="polite" class="mt-6" data-status></div>
+</form>
+
+<style>
+  @reference '../styles/global.css';
+  .field-error {
+    @apply mt-1.5 min-h-[1.25rem] text-[0.8125rem] font-medium text-red-700;
+  }
+</style>
+
+<script>
+  import { normalizeReferral, validateReferral, checkUploads, type ReferralErrors } from '../lib/referral';
+  import { todayInArizona } from '../lib/contact';
+
+  const form = document.querySelector<HTMLFormElement>('[data-referral-form]');
+  if (form) {
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+    const label = submit.querySelector<HTMLElement>('[data-label]')!;
+    const fileInput = form.querySelector<HTMLInputElement>('#rf-files')!;
+    const fileList = form.querySelector<HTMLElement>('[data-file-list]')!;
+    const dateInput = form.querySelector<HTMLInputElement>('[data-today]')!;
+    const callUs = form.dataset.callUs ?? '';
+    const SUCCESS = 'Thank you, your referral has been sent. Our team will contact your patient to schedule.';
+    const INVALID = 'Please check the highlighted fields and try again.';
+
+    // The page is pre-built, so put today's date in the Date field when it loads.
+    const setToday = () => (dateInput.value = todayInArizona());
+    setToday();
+
+    const files = () => Array.from(fileInput.files ?? []);
+    const mb = (n: number) => (n / 1024 / 1024 < 0.1 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1024 / 1024).toFixed(1)} MB`);
+
+    const showErrors = (errors: ReferralErrors, focus = true) => {
+      form.querySelectorAll<HTMLElement>('[data-error-for]').forEach((el) => {
+        const name = el.dataset.errorFor as keyof ReferralErrors;
+        const field = form.querySelector<HTMLElement>(`[name="${name}"]`);
+        el.textContent = errors[name] ?? '';
+        field?.setAttribute('aria-invalid', errors[name] ? 'true' : 'false');
+      });
+      const first = Object.keys(errors)[0];
+      if (focus && first) form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
+    };
+
+    const allErrors = () => {
+      const errors = validateReferral(normalizeReferral(new FormData(form)));
+      const up = checkUploads(files());
+      if (up) errors.xrayFiles = up;
+      return errors;
+    };
+
+    const setStatus = (kind: 'success' | 'error', text: string) => {
+      status.innerHTML = '';
+      const box = document.createElement('div');
+      box.className =
+        kind === 'success'
+          ? 'border-l-4 border-leaf bg-[#eef5ea] px-5 py-4 text-[0.9375rem] text-[#24401a]'
+          : 'border-l-4 border-red-700 bg-red-50 px-5 py-4 text-[0.9375rem] text-red-900';
+      box.textContent = text;
+      status.appendChild(box);
+    };
+
+    // Typing in "Other" or "Tooth #" ticks the matching box.
+    form.querySelectorAll<HTMLInputElement>('[data-checks]').forEach((el) =>
+      el.addEventListener('input', () => {
+        const box = form.querySelector<HTMLInputElement>(`[data-service="${el.dataset.checks}"]`);
+        if (box && el.value.trim()) box.checked = true;
+      }),
+    );
+    // Choosing Functional/Esthetic ticks Crown Lengthening.
+    form.querySelectorAll<HTMLInputElement>('[data-crown-type]').forEach((el) =>
+      el.addEventListener('change', () => {
+        const box = form.querySelector<HTMLInputElement>('[data-service="crown"]');
+        if (box && el.checked) box.checked = true;
+      }),
+    );
+
+    fileInput.addEventListener('change', () => {
+      fileList.innerHTML = '';
+      for (const f of files()) {
+        const li = document.createElement('li');
+        li.textContent = `${f.name} (${mb(f.size)})`;
+        fileList.appendChild(li);
+      }
+      const err = checkUploads(files());
+      const el = form.querySelector<HTMLElement>('[data-error-for="xrayFiles"]')!;
+      el.textContent = err;
+      fileInput.setAttribute('aria-invalid', err ? 'true' : 'false');
+    });
+
+    form.addEventListener(
+      'blur',
+      (e) => {
+        const t = e.target as HTMLInputElement;
+        if (!t.name || t.getAttribute('aria-invalid') !== 'true') return;
+        const errors = allErrors();
+        const el = form.querySelector<HTMLElement>(`[data-error-for="${t.name}"]`);
+        if (el) el.textContent = errors[t.name as keyof ReferralErrors] ?? '';
+        t.setAttribute('aria-invalid', errors[t.name as keyof ReferralErrors] ? 'true' : 'false');
+      },
+      true,
+    );
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.innerHTML = '';
+      const errors = allErrors();
+      showErrors(errors);
+      if (Object.keys(errors).length) {
+        setStatus('error', INVALID);
+        return;
+      }
+
+      submit.disabled = true;
+      label.textContent = 'Preparing…';
+      const fd = new FormData(form);
+      try {
+        // Fill in the paper slip so the office receives a ready-to-file PDF.
+        const [{ fillReferralPdf }, template] = await Promise.all([
+          import('../lib/referral-pdf'),
+          fetch('/forms/referral-slip.pdf').then((r) => {
+            if (!r.ok) throw new Error('template');
+            return r.arrayBuffer();
+          }),
+        ]);
+        const pdf = await fillReferralPdf(template, normalizeReferral(fd));
+        fd.append('slip', new Blob([pdf as BlobPart], { type: 'application/pdf' }), 'referral-slip.pdf');
+      } catch (err) {
+        console.error('Could not create the referral PDF', err);
+      }
+
+      label.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: fd });
+        const body = await res.json().catch(() => ({}));
+        if (res.ok && body.ok) {
+          form.reset();
+          setToday();
+          fileList.innerHTML = '';
+          showErrors({}, false);
+          setStatus('success', SUCCESS);
+        } else if (body.errors) {
+          showErrors(body.errors);
+          setStatus('error', INVALID);
+        } else {
+          setStatus('error', body.error ?? `Sorry, something went wrong sending the referral. Please ${callUs}.`);
+        }
+      } catch {
+        setStatus('error', `We couldn’t reach the server. Please check your connection, or ${callUs}.`);
+      } finally {
+        submit.disabled = false;
+        label.textContent = 'Send referral';
+      }
+    });
+
+    const params = new URLSearchParams(location.search);
+    if (params.has('sent')) setStatus('success', SUCCESS);
+    if (params.has('error')) setStatus('error', `Sorry, the referral could not be sent. Please check the form and try again, or ${callUs}.`);
+  }
+</script>
