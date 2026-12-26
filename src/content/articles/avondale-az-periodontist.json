@@ -28,7 +28,7 @@
         "<a href=\"/gum-disease\">Gum disease treatment</a> for <a href=\"/bleeding-gums\">bleeding</a>, <a href=\"/gum-pain-and-swelling\">swollen</a> or <a href=\"/receding-gums\">receding</a> gums",
         "<a href=\"/scaling-and-root-planing\">Scaling and root planing (deep cleaning)</a>",
         "<a href=\"/perioview-dental-endoscope\">PerioView endoscope-guided treatment</a> that lets us see below the gumline without incisions",
-        "<a href=\"/laser-gum-surgery\">Laser gum surgery</a> for pockets that don’t heal with deep cleaning alone",
+        "<a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a> for pockets that don’t heal with deep cleaning alone",
         "<a href=\"/tissue-grafting\">Gum grafting</a> to cover exposed roots",
         "<a href=\"/periodontal-maintenance\">Periodontal maintenance</a> visits, which many patients alternate with their general dentist"
       ]
@@ -82,6 +82,10 @@
     {
       "q": "What are the Avondale office hours?",
       "a": "Monday through Friday, 8 AM to 4 PM. We’re closed on weekends."
+    },
+    {
+      "q": "Does your staff speak Spanish?",
+      "a": "Yes. Se habla español: our team includes Spanish speakers, and new-patient forms are available in Spanish. Call (623) 935-0004."
     }
   ]
 }

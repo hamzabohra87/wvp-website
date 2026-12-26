@@ -1,15 +1,15 @@
 {
   "order": 3,
-  "name": "Laser Gum Surgery",
-  "summary": "Laser treatment that targets diseased gum tissue, with less bleeding, swelling and discomfort than traditional surgery.",
+  "name": "LANAP Laser Gum Surgery",
+  "summary": "LANAP® laser treatment for gum disease, with less bleeding, swelling and discomfort than traditional gum surgery.",
   "category": "Treating gum disease",
   "seo": {
-    "title": "Laser Gum Surgery in Surprise & Avondale, AZ | West Valley Perio",
-    "description": "Laser gum treatment for gum disease in Surprise and Avondale, AZ: less bleeding, swelling and discomfort than traditional gum surgery. Performed by periodontists."
+    "title": "LANAP Laser Gum Surgery in Surprise & Avondale, AZ",
+    "description": "LANAP® laser gum surgery for gum disease in Surprise and Avondale, AZ: less bleeding, swelling and discomfort than traditional gum surgery. Performed by periodontists."
   },
   "hero": {
-    "title": "Laser Gum Surgery",
-    "lead": "Laser gum surgery uses a dental laser instead of a scalpel to remove infected gum tissue and help deep pockets heal. Because the laser seals blood vessels and nerve endings as it works, patients at West Valley Periodontics in Surprise and Avondale typically have less bleeding, swelling and post-op discomfort than with traditional gum surgery, and a faster recovery.",
+    "title": "LANAP Laser Gum Surgery",
+    "lead": "Laser gum surgery uses a dental laser instead of a scalpel to remove infected gum tissue and help deep pockets heal. Our periodontists use LANAP® (Laser-Assisted New Attachment Procedure), a laser protocol for treating gum disease. Because the laser seals blood vessels and nerve endings as it works, patients at West Valley Periodontics in Surprise and Avondale typically have less bleeding, swelling and post-op discomfort than with traditional gum surgery, and a faster recovery.",
     "image": "laserHero"
   },
   "detail": {
@@ -71,10 +71,16 @@
     "type": "SurgicalProcedure",
     "name": "Laser gum surgery",
     "alternateName": [
+      "LANAP",
+      "Laser-Assisted New Attachment Procedure",
       "Laser periodontal therapy"
     ]
   },
   "faqs": [
+    {
+      "q": "What is LANAP?",
+      "a": "LANAP® stands for Laser-Assisted New Attachment Procedure. It’s a laser protocol for treating gum disease: the laser removes diseased tissue and bacteria from the pocket around the tooth, the root is cleaned, and the gums are helped to reattach, without cutting the gums open with a scalpel. It’s the laser treatment our periodontists use for gum disease."
+    },
     {
       "q": "What is laser gum surgery, and how is it different from traditional gum surgery?",
       "a": "Laser gum surgery uses a dental laser to treat specific gum tissue with precision. It typically means less discomfort and faster healing than traditional surgery, which relies on incisions and sutures."

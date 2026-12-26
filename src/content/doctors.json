@@ -4,12 +4,13 @@
     "order": 1,
     "name": "Dr. Aziz Bohra",
     "credentials": "DDS, MS",
-    "role": "Periodontist",
+    "role": "Periodontist and founder",
     "image": "drBohra",
-    "intro": "Dr. Aziz Bohra, DDS, MS, is a periodontist at West Valley Periodontics, which has cared for patients in Surprise, Avondale and the West Valley for more than 24 years. He is also a co-founder of PerioView, the company behind the PerioView dental endoscope used in our treatment rooms.",
+    "intro": "Dr. Aziz Bohra, DDS, MS, is a periodontist and the founder of West Valley Periodontics, which he started in 2002 and which now cares for patients in Surprise, Avondale and across the West Valley. He is also a co-founder of PerioView, the company behind the PerioView dental endoscope used in our treatment rooms.",
     "credentialsList": [
-      "DDS, MS",
-      "Periodontist, West Valley Periodontics",
+      "DDS, Marquette University School of Dentistry",
+      "Certificate in Periodontics and MS in Oral Biology, University of Louisville",
+      "Founder of West Valley Periodontics (2002)",
       "Co-founder, PerioView dental endoscope"
     ],
     "focus": [
@@ -24,17 +25,20 @@
       "familyName": "Bohra",
       "honorificSuffix": "DDS, MS",
       "jobTitle": "Periodontist",
-      "alumniOf": [],
+      "alumniOf": [
+        "Marquette University School of Dentistry",
+        "University of Louisville School of Dentistry"
+      ],
       "knowsAbout": [
         "Periodontics",
         "Gum disease",
         "Periodontal endoscopy",
-        "Laser gum surgery",
+        "LANAP laser gum surgery",
         "Dental implants"
       ]
     },
     "bio": [
-      "Dr. Bohra treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care.",
+      "Dr. Bohra earned his Doctor of Dental Surgery (DDS) at Marquette University School of Dentistry, then completed his specialty training in periodontics, along with a Master of Science in Oral Biology, at the University of Louisville. He founded West Valley Periodontics in 2002 and treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care, including <a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a>.",
       "Periodontal endoscopy lets a periodontist see the root surface below the gumline without cutting the gums open. Dr. Bohra has worked with the technology for years, and that experience led him to co-found PerioView, to carry it forward and make it more accessible. At West Valley Periodontics, the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> is part of everyday care, so patients can be treated less invasively and see exactly what their periodontist sees."
     ],
     "legend": [

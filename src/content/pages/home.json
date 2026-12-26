@@ -4,9 +4,9 @@
     "description": "Periodontists treating gum disease, receding gums and missing teeth in Surprise and Avondale, AZ. Laser gum therapy, PerioView endoscope and implants. No referral needed."
   },
   "hero": {
-    "kicker": "Periodontists in Surprise & Avondale, Arizona",
+    "kicker": "Periodontists in Surprise & Avondale, Arizona · Since 2002",
     "title": "Healthy gums.<br><em>A confident smile.</em>",
-    "lead": "West Valley Periodontics is a periodontal and dental implant practice with offices in Surprise and Avondale, Arizona. For more than 24 years, our periodontists have treated gum disease, receding gums, loose teeth and missing teeth for patients across the West Valley. No referral is needed: call the office nearest you.",
+    "lead": "West Valley Periodontics is a periodontal and dental implant practice with offices in Surprise and Avondale, Arizona. Since 2002, our periodontists have treated gum disease, receding gums, loose teeth and missing teeth for patients across the West Valley. No referral is needed: call the office nearest you. Se habla español.",
     "image": "homeHero"
   },
   "sections": {
@@ -59,14 +59,14 @@
       "kicker": "About us",
       "title": "Specialists in the gums <em>and bone</em>",
       "body": [
-        "West Valley Periodontics treats the gums and bone that hold your teeth in place. Our two periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, offer everything from non-surgical <a href=\"/scaling-and-root-planing\">deep cleaning</a> to <a href=\"/laser-gum-surgery\">laser gum therapy</a>, <a href=\"/tissue-grafting\">gum grafts</a> and <a href=\"/dental-implants\">dental implants</a>.",
+        "Founded in 2002 by periodontist <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a>, West Valley Periodontics treats the gums and bone that hold your teeth in place. Our two periodontists, Dr. Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, offer everything from non-surgical <a href=\"/scaling-and-root-planing\">deep cleaning</a> to <a href=\"/laser-gum-surgery\">LANAP laser gum therapy</a>, <a href=\"/tissue-grafting\">gum grafts</a> and <a href=\"/dental-implants\">dental implants</a>.",
         "Our treatment rooms are equipped with the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>, which lets us see below the gumline without incisions. Dr. Bohra is a co-founder of PerioView."
       ],
       "bullets": [
         "Two periodontists, including one trained in both periodontics and prosthodontics",
-        "PerioView dental endoscope and laser gum therapy",
+        "PerioView dental endoscope, LANAP laser therapy and 3D scans",
         "Offices in Surprise and Avondale, open Monday–Friday",
-        "No referral needed · CareCredit and Lending Club financing"
+        "No referral needed · Se habla español · CareCredit and Lending Club"
       ],
       "image": "homeIntro",
       "cta": {
@@ -136,7 +136,7 @@
       "items": [
         {
           "title": "Comprehensive periodontics",
-          "body": "For more than 24 years, our team has treated gum disease and replaced missing teeth for patients across Arizona’s West Valley."
+          "body": "Since 2002, our team has treated gum disease and replaced missing teeth for patients across Arizona’s West Valley."
         },
         {
           "title": "Patient care & comfort",

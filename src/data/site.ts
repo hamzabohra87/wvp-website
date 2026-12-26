@@ -23,9 +23,12 @@ export const site = {
   name: 'West Valley Periodontics',
   url: 'https://www.westvalleyperio.com',
   /** Shown under the logo in the footer */
-  tagline: 'Periodontists serving Surprise, Avondale and the West Valley',
+  tagline: 'Periodontists serving Surprise, Avondale and the West Valley since 2002',
+  foundingYear: 2002,
+  /** Languages spoken by the team */
+  languages: ['English', 'Spanish'],
   defaultDescription:
-    'Periodontists in Surprise and Avondale, Arizona. Gum disease treatment, deep cleaning, laser gum surgery, gum grafting and dental implants. No referral needed.',
+    'Periodontists in Surprise and Avondale, Arizona. Gum disease treatment, deep cleaning, LANAP laser gum surgery, gum grafting and dental implants since 2002. No referral needed.',
 
   /**
    * "Medically reviewed by" line on treatment and symptom pages.
@@ -104,7 +107,7 @@ export type NavItem = { label: string; href: string; children?: NavChild[] };
 export const serviceLinks: NavChild[] = [
   { label: 'Gum Disease', href: '/gum-disease' },
   { label: 'Scaling and Root Planing', href: '/scaling-and-root-planing' },
-  { label: 'Laser Gum Surgery', href: '/laser-gum-surgery' },
+  { label: 'LANAP Laser Gum Surgery', href: '/laser-gum-surgery' },
   { label: 'Painless Gum Surgery', href: '/painless-gum-surgery' },
   { label: 'Periodontal Maintenance', href: '/periodontal-maintenance' },
   { label: 'PerioView Dental Endoscope', href: '/perioview-dental-endoscope' },

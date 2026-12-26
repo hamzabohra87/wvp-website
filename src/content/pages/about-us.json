@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "About West Valley Periodontics | Periodontists in Surprise & Avondale",
-    "description": "For more than 24 years, West Valley Periodontics has provided specialist gum care and dental implants in Surprise and Avondale, AZ. Meet our team and technology."
+    "description": "Founded in 2002 by Dr. Aziz Bohra, West Valley Periodontics provides specialist gum care and dental implants in Surprise and Avondale, AZ. Meet our team."
   },
   "hero": {
     "kicker": "About us",
@@ -12,9 +12,9 @@
   "sections": {
     "story": {
       "kicker": "Our practice",
-      "title": "Trusted for more than <em>24 years</em>",
+      "title": "Caring for the West Valley <em>since 2002</em>",
       "body": [
-        "West Valley Periodontics has cared for patients in Arizona’s West Valley for more than 24 years. Today our two periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at offices in <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a>, treating <a href=\"/gum-disease\">gum disease</a>, <a href=\"/receding-gums\">receding gums</a> and <a href=\"/dental-implants\">missing teeth</a> with technology including <a href=\"/laser-gum-surgery\">laser gum therapy</a> and the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>.",
+        "West Valley Periodontics was founded in 2002 by periodontist <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and has cared for patients in Arizona’s West Valley ever since. Today our two periodontists, Dr. Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at offices in <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a>, treating <a href=\"/gum-disease\">gum disease</a>, <a href=\"/receding-gums\">receding gums</a> and <a href=\"/dental-implants\">missing teeth</a> with technology including <a href=\"/laser-gum-surgery\">LANAP laser gum therapy</a>, 3D scans and the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>.",
         "Our patients return to us because they trust our commitment to care that puts their oral health, comfort and financial considerations first."
       ],
       "bullets": [],
@@ -34,12 +34,12 @@
           "body": "Periodontics and dental implants"
         },
         {
-          "title": "Experience",
-          "body": "Serving the West Valley for more than 24 years"
+          "title": "Founded",
+          "body": "2002, by Dr. Aziz Bohra"
         },
         {
           "title": "Periodontists",
-          "body": "<a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> · <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> (periodontics and prosthodontics)"
+          "body": "<a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> (founder) · <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> (periodontics and prosthodontics)"
         },
         {
           "title": "Offices",
@@ -55,7 +55,7 @@
         },
         {
           "title": "Technology",
-          "body": "PerioView dental endoscope, dental lasers"
+          "body": "PerioView dental endoscope, LANAP® laser gum therapy, 3D scans"
         },
         {
           "title": "Insurance",
@@ -68,6 +68,10 @@
         {
           "title": "New-patient forms",
           "body": "English and Spanish (<a href=\"/patient-information#forms\">download</a>)"
+        },
+        {
+          "title": "Languages",
+          "body": "English and Spanish (se habla español); new-patient forms in both"
         }
       ]
     },

@@ -14,9 +14,9 @@ export const GET: APIRoute = async () => {
   const lines = [
     `# ${site.name}`,
     '',
-    `> Periodontal and dental implant practice with offices in Surprise and Avondale, Arizona, serving the West Valley for more than 24 years.`,
+    `> Periodontal and dental implant practice with offices in Surprise and Avondale, Arizona, founded in ${site.foundingYear} by periodontist Dr. Aziz Bohra.`,
     `> Periodontists: ${doctors.map((d) => `${d.data.name}, ${d.data.credentials} (${d.data.role.toLowerCase()})`).join(' and ')}.`,
-    `> No referral needed. Hours: ${site.hours.map((h) => `${h.days}, ${h.time}`).join('; ')}.`,
+    `> No referral needed. Se habla español (English and Spanish). Hours: ${site.hours.map((h) => `${h.days}, ${h.time}`).join('; ')}.`,
     '',
     '## Offices',
     ...site.offices.map((o) => `- [${o.name}](${url(o.page)}): ${o.street}, ${o.suite}, ${o.city}, ${o.region} ${o.postalCode}. ${o.phone}`),

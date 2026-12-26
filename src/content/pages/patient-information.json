@@ -15,7 +15,7 @@
       "title": "Why choose <em>our practice?</em>",
       "body": [
         "We’re delighted you’ve taken the first step toward better periodontal health. Our team puts your smile and overall well-being first, and we hope this site helps you understand your treatment options and answers your questions about periodontal care.",
-        "Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Chen</a>, specialize in periodontics and implant dentistry. We offer everything from conservative and surgical <a href=\"/gum-disease\">treatment of gum disease</a>, to procedures that enhance your smile, to <a href=\"/dental-implants\">dental implants</a> that replace single or multiple missing teeth. New-patient forms are available in English and Spanish.",
+        "Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Chen</a>, specialize in periodontics and implant dentistry. We offer everything from conservative and surgical <a href=\"/gum-disease\">treatment of gum disease</a>, to procedures that enhance your smile, to <a href=\"/dental-implants\">dental implants</a> that replace single or multiple missing teeth. Our team speaks Spanish, and new-patient forms are available in English and Spanish.",
         "We know medical and dental visits can be stressful. Our goal is to make every visit as comfortable and pleasant as possible, because your comfort is a vital part of quality care.",
         "We work closely with your dentist, but a referral is not necessary to visit our office. We also welcome referrals from existing patients and friends of the practice.",
         "Our practice is supported by an extraordinary staff of caring, dedicated professionals who take care of your surgical and administrative needs efficiently and seamlessly. We’re here to listen, answer your questions and find effective solutions. Please contact us with any questions about your care."
@@ -145,6 +145,10 @@
         {
           "q": "How can I prevent periodontal disease at home?",
           "a": "Brush twice a day, floss daily and see your periodontist regularly for professional cleanings and check-ups. Avoiding tobacco, eating a balanced diet and managing conditions like diabetes also help keep your gums healthy."
+        },
+        {
+          "q": "Do you have Spanish-speaking staff?",
+          "a": "Yes. Se habla español: our team includes Spanish speakers, and new-patient forms are available in Spanish."
         }
       ]
     }

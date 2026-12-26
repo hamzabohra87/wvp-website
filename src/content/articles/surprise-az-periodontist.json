@@ -23,7 +23,7 @@
       "bullets": [
         "<a href=\"/gum-disease\">Gum disease treatment</a>, from early gingivitis to advanced periodontitis",
         "<a href=\"/scaling-and-root-planing\">Deep cleaning (scaling and root planing)</a>, often guided by the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>",
-        "<a href=\"/laser-gum-surgery\">Laser gum surgery</a> and <a href=\"/painless-gum-surgery\">comfort-focused gum treatment</a>",
+        "<a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a> and <a href=\"/painless-gum-surgery\">comfort-focused gum treatment</a>",
         "<a href=\"/tissue-grafting\">Gum grafting</a> for <a href=\"/receding-gums\">receding gums</a>",
         "<a href=\"/dental-implants\">Dental implants</a> and <a href=\"/all-on-four-implant-surgery\">All-on-4 full-arch implants</a>",
         "<a href=\"/periodontal-maintenance\">Periodontal maintenance</a> to keep gum disease under control"
@@ -98,6 +98,10 @@
     {
       "q": "Do I need a referral from my dentist?",
       "a": "No. You can call our Surprise office directly at (623) 556-1294. We’ll keep your general dentist updated on your care."
+    },
+    {
+      "q": "Does your staff speak Spanish?",
+      "a": "Yes. Se habla español: our team includes Spanish speakers, and new-patient forms are available in Spanish. Call (623) 556-1294."
     }
   ]
 }
