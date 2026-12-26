@@ -9,14 +9,13 @@
   },
   "hero": {
     "title": "Scaling and Root Planing (Deep Cleaning)",
-    "lead": "Scaling and root planing, usually called a deep cleaning, is the standard first treatment for gum disease. It removes plaque and tartar from below the gumline and smooths the tooth roots so the gums can heal and reattach. At West Valley Periodontics, our team often uses the PerioView dental endoscope during deep cleanings to see the root surface magnified on a monitor and confirm it’s clean.",
+    "lead": "Scaling and root planing, usually called a deep cleaning, is the standard first treatment for gum disease. It removes plaque and tartar from below the gumline and smooths the tooth roots so the gums can heal and reattach. At West Valley Periodontics, our team uses the PerioView dental endoscope during every deep cleaning to see the root surface magnified on a monitor and confirm it’s clean.",
     "image": "scalingHero"
   },
   "detail": {
     "title": "Restoring <em>gum health</em>, without surgery",
     "body": [
-      "Scaling and root planing is a non-surgical procedure for treating <a href=\"/gum-disease\">gum disease</a>. Your hygienist or periodontist carefully removes plaque and tartar from above and below the gumline (scaling), then smooths the root surfaces of the teeth (root planing) to remove bacterial toxins and help the gum tissue heal.",
-      "Removing these irritants reduces gum inflammation. It also helps shrink the pockets that form between the gums and teeth, where bacteria thrive and cause further damage. With the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, we can see tartar on the root that would otherwise stay hidden.",
+      "Removing plaque and tartar from below the gumline reduces <a href=\"/gum-disease\">gum inflammation</a>. It also helps shrink the pockets that form between the gums and teeth, where bacteria thrive and cause further damage. With the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, we can see tartar on the root that would otherwise stay hidden.",
       "Depending on how advanced the gum disease is and how much buildup there is, treatment may be spread over more than one visit. Afterward, most patients move to regular <a href=\"/periodontal-maintenance\">periodontal maintenance</a> cleanings."
     ],
     "image": "toothModel"
@@ -109,11 +108,11 @@
     },
     {
       "q": "Does insurance cover scaling and root planing?",
-      "a": "Most dental insurance plans cover a portion of scaling and root planing when gum disease is diagnosed. We verify your benefits and give you an estimate before treatment."
+      "a": "Most dental insurance plans cover a portion of scaling and root planing when gum disease is diagnosed."
     },
     {
       "q": "What happens after scaling and root planing?",
-      "a": "We re-check your gums after they’ve had time to heal. If the pockets have healed, you’ll move to periodontal maintenance cleanings. If some areas haven’t, we may recommend laser therapy or another treatment for those spots."
+      "a": "We re-check your gums after they’ve had time to heal. If the pockets have healed, you’ll move to periodontal maintenance cleanings. If some areas haven’t, we may recommend another treatment for those spots."
     }
   ]
 }

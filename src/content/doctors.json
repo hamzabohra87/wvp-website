@@ -6,19 +6,12 @@
     "credentials": "DDS, MS",
     "role": "Periodontist and founder",
     "image": "drBohra",
-    "intro": "Dr. Aziz Bohra, DDS, MS, is a periodontist and the founder of West Valley Periodontics, which he started in 2002 and which now cares for patients in Surprise, Avondale and across the West Valley. He is also a co-founder of PerioView, the company behind the PerioView dental endoscope used in our treatment rooms.",
+    "intro": "Dr. Aziz Bohra, DDS, MS, is a periodontist and the founder of West Valley Periodontics. He is also a co-founder of PerioView, a dental endoscope used for minimally invasive treatment of gum disease.",
     "credentialsList": [
       "DDS, Marquette University School of Dentistry",
       "Certificate in Periodontics and MS in Oral Biology, University of Louisville",
-      "Founder of West Valley Periodontics (2002)",
-      "Co-founder, PerioView dental endoscope"
-    ],
-    "focus": [
-      "perioview-dental-endoscope",
-      "scaling-and-root-planing",
-      "laser-gum-surgery",
-      "gum-disease",
-      "dental-implants"
+      "Lectures nationally and internationally on minimally invasive periodontal treatment",
+      "Trains periodontal residents and lectures at Oregon Health & Science University, The Ohio State University, Indiana University, the University of Pittsburgh and the University of Bologna, Italy"
     ],
     "schema": {
       "givenName": "Aziz",
@@ -38,8 +31,8 @@
       ]
     },
     "bio": [
-      "Dr. Bohra earned his Doctor of Dental Surgery (DDS) at Marquette University School of Dentistry, then completed his specialty training in periodontics, along with a Master of Science in Oral Biology, at the University of Louisville. He founded West Valley Periodontics in 2002 and treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care, including <a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a>.",
-      "Periodontal endoscopy lets a periodontist see the root surface below the gumline without cutting the gums open. Dr. Bohra has worked with the technology for years, and that experience led him to co-found PerioView, to carry it forward and make it more accessible. At West Valley Periodontics, the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> is part of everyday care, so patients can be treated less invasively and see exactly what their periodontist sees."
+      "Dr. Bohra earned his Doctor of Dental Surgery (DDS) at Marquette University School of Dentistry, then completed his specialty training in periodontics, along with a Master of Science in Oral Biology, at the University of Louisville. He founded West Valley Periodontics in 2002 and treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care.",
+      "Periodontal endoscopy lets a periodontist see the root surface below the gumline without cutting the gums open. Dr. Bohra has worked with the technology for over 15 years, and that experience led him to co-found PerioView, to carry it forward and make it more accessible. At West Valley Periodontics, the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> is part of everyday care, so patients can be treated less invasively and see exactly what their periodontal therapist sees."
     ]
   },
   {
@@ -49,19 +42,12 @@
     "credentials": "DMD",
     "role": "Periodontist and prosthodontist",
     "image": "drChen",
-    "intro": "Dr. Clark Chen, DMD, is a periodontist and prosthodontist at West Valley Periodontics, one of a small number of dentists trained in both specialties. That means expertise in placing dental implants and in designing the teeth that go on them.",
+    "intro": "Dr. Clark Chen, DMD, is a periodontist and prosthodontist at West Valley Periodontics, one of a small number of dentists trained in both specialties.",
     "credentialsList": [
       "B.S. Bioengineering, University of California, San Diego",
       "DMD, Arizona School of Dentistry & Oral Health (A.T. Still University)",
       "Certificate in Prosthodontics, University of California, San Francisco",
-      "Certificate in Periodontics, University of California, Los Angeles",
-      "Former full-time faculty and current teacher, Arizona School of Dentistry & Oral Health"
-    ],
-    "focus": [
-      "dental-implants",
-      "all-on-four-implant-surgery",
-      "tissue-grafting",
-      "gum-disease"
+      "Certificate in Periodontics, University of California, Los Angeles"
     ],
     "schema": {
       "givenName": "Clark",
@@ -86,7 +72,7 @@
       "Dr. Clark Chen grew up in Northern California and attended the University of California, San Diego, where he received his Bachelor of Science in Bioengineering.",
       "He then moved to Arizona for his dental training at the Arizona School of Dentistry & Oral Health (ASDOH). After graduating, he completed a three-year residency in prosthodontics at the University of California, San Francisco.",
       "He was recruited back to Arizona to serve as full-time faculty in the prosthodontic department at his alma mater. During his three years on faculty he developed a desire for further surgical training, so he returned to California for a three-year periodontics residency at the University of California, Los Angeles.",
-      "After graduating, Dr. Chen found his way back to Arizona once again, where he divides his time between private practice and teaching at ASDOH."
+      "After graduating, Dr. Chen found his way back to Arizona once again, where he now practices at West Valley Periodontics."
     ]
   }
 ]

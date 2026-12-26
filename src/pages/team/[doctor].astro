@@ -1,12 +1,10 @@
 ---
 /** One page per doctor: /team/dr-<id>. Content: src/content/doctors.json */
 import type { GetStaticPaths } from 'astro';
-import { getEntries } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import Photo from '../../components/Photo.astro';
-import LinkList from '../../components/LinkList.astro';
 import Offices from '../../components/Offices.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import Icon from '../../components/Icon.astro';
@@ -24,10 +22,6 @@ const { doctor } = Astro.props;
 const d = doctor.data;
 const path = `/team/dr-${doctor.id}`;
 const shortName = d.name.replace('Dr. ', '').split(' ').pop();
-const focus = (await getEntries(d.focus.map((id) => ({ collection: 'services' as const, id })))).map((s, i) => {
-  if (!s) throw new Error(`Doctor "${doctor.id}": unknown focus service "${d.focus[i]}"`);
-  return { href: `/${s.id}`, title: s.data.name, summary: s.data.summary };
-});
 const reviews = (await getTestimonials()).filter((t) => t.mentions.includes(doctor.id));
 const og = await ogImageFor(d.image);
 const title = `${d.name}, ${d.credentials} | Periodontist in Surprise & Avondale, AZ`;
@@ -87,17 +81,6 @@ const schema = [
       </div>
     </div>
   </section>
-
-  {
-    focus.length > 0 && (
-      <section class="section bg-paper">
-        <div class="container-x">
-          <SectionHeading kicker="Treatments" title={`Treatments Dr. ${shortName} <em>focuses on</em>`} />
-          <LinkList items={focus} columns={3} class="mt-10" />
-        </div>
-      </section>
-    )
-  }
 
   {
     reviews.length > 0 && (

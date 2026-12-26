@@ -140,8 +140,6 @@ const doctors = defineCollection({
     intro: z.string(),
     /** "Credentials at a glance" list */
     credentialsList: z.array(z.string()).default([]),
-    /** Service ids this doctor focuses on */
-    focus: z.array(z.string()).default([]),
     /** For schema.org Person */
     schema: z.object({
       givenName: z.string(),
