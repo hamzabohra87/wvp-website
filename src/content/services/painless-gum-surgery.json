@@ -1,28 +1,28 @@
 {
   "order": 4,
   "name": "Painless Gum Surgery",
-  "summary": "Gum treatment planned around your comfort: thorough numbing, minimally invasive techniques and extra care for anxious patients.",
+  "summary": "Gum treatment planned around your comfort: local anesthesia, sedation options and minimally invasive techniques.",
   "category": "Treating gum disease",
   "seo": {
     "title": "Painless Gum Surgery & Comfort Care | Surprise & Avondale, AZ",
-    "description": "Gentle, minimally invasive gum treatment for anxious patients in Surprise and Avondale, AZ: thorough local anesthesia, laser therapy and endoscope-guided care."
+    "description": "Gentle, comfortable gum treatment in Surprise and Avondale, AZ: local anesthesia, nitrous oxide, oral sedation and IV sedation with a dental anesthesiologist."
   },
   "hero": {
     "title": "Painless, Comfortable Gum Surgery",
-    "lead": "Many people put off gum treatment because they’re worried it will hurt. At West Valley Periodontics, we design every procedure around your comfort: thorough local anesthesia and minimally invasive techniques such as laser therapy and PerioView endoscope-guided cleaning that mean fewer incisions and an easier recovery. Most patients tell us treatment was far easier than they expected.",
+    "lead": "Many people put off gum treatment because they’re worried it will hurt. We design every procedure around your comfort, with local anesthesia, sedation options and minimally invasive techniques. That means fewer incisions and an easier recovery. Most patients tell us treatment was far easier than they expected.",
     "image": "painlessHero"
   },
   "detail": {
     "title": "Comfort comes <em>first</em>",
     "body": [
       "Feeling nervous about gum treatment is normal, and it’s one of the most common reasons people wait too long. Waiting usually makes <a href=\"/gum-disease\">gum disease</a> harder to treat, so our first goal is to make treatment something you don’t dread.",
-      "Before anything begins, the area is fully numbed. Where it fits your diagnosis, we use gentler approaches such as <a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a> and the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, which can reduce the need for incisions and stitches.",
+      "Before anything begins, the area is fully numbed. Where it fits your diagnosis, we use gentler approaches, which can reduce the need for incisions and stitches.",
       "You’ll get a clear plan, honest answers and aftercare instructions to keep you comfortable at home. Ask for <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> or <a href=\"/team/dr-clark-chen\">Dr. Chen</a> with any questions before your visit."
     ],
     "image": "laserTreatment"
   },
   "highlights": [
-    "Thorough local anesthesia",
+    "Local anesthesia and sedation options",
     "Minimally invasive techniques",
     "Every step explained first",
     "Extra time for anxious patients"
@@ -33,8 +33,9 @@
       "title": "Your comfort options",
       "bullets": [
         "<strong>Local anesthesia:</strong> the area is fully numbed before we begin.",
-        "<strong>Options to help you relax:</strong> ask us at your consultation which option fits your procedure and health history.",
-        "<strong>Minimally invasive techniques:</strong> laser therapy and endoscope-guided treatment reduce the need for incisions and stitches."
+        "<strong>Nitrous oxide (laughing gas):</strong> helps you relax during treatment.",
+        "<strong>Oral sedation:</strong> a prescribed medication that helps you feel calm.",
+        "<strong>IV sedation:</strong> provided by a dental anesthesiologist for deeper relaxation."
       ]
     },
     {
@@ -49,9 +50,9 @@
     "gum-pain-and-swelling"
   ],
   "relatedServices": [
-    "laser-gum-surgery",
+    "gum-disease",
     "perioview-dental-endoscope",
-    "gum-disease"
+    "laser-gum-surgery"
   ],
   "medical": {
     "type": "SurgicalProcedure",
@@ -61,15 +62,15 @@
   "faqs": [
     {
       "q": "Is gum surgery painful?",
-      "a": "With modern anesthesia, most patients feel pressure but not pain during gum surgery. Afterward, discomfort is usually mild and managed with over-the-counter pain relievers. Laser techniques typically mean less soreness than traditional surgery."
+      "a": "With modern anesthesia, most patients feel pressure but not pain during gum surgery. Afterward, discomfort is usually mild and managed with over-the-counter pain relievers."
     },
     {
       "q": "Do you offer sedation for gum surgery?",
-      "a": "Ask us at your consultation about options to help you relax. We’ll recommend what fits your procedure and health history."
+      "a": "Yes. Along with local anesthesia, we offer nitrous oxide (laughing gas), oral sedation, and IV sedation provided by a dental anesthesiologist. We’ll recommend the option that fits your procedure and health history."
     },
     {
       "q": "Can I drive home after treatment?",
-      "a": "After local anesthesia alone, usually yes. If you have sedation of any kind, you’ll need someone to drive you home."
+      "a": "After local anesthesia alone, usually yes. If you have oral or IV sedation, you’ll need someone to drive you home."
     }
   ]
 }

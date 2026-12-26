@@ -60,7 +60,7 @@ const schema = [
 ];
 ---
 <Base title={s.seo.title} description={s.seo.description} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
-  <PageHero kicker={s.category} title={s.hero.title} place={place} lead={s.hero.lead} image={s.hero.image} crumbs={[{ label: 'Services', href: '/services' }, { label: s.name }]}>
+  <PageHero kicker={s.category} title={s.hero.title} lead={s.hero.lead} image={s.hero.image} crumbs={[{ label: 'Services', href: '/services' }, { label: s.name }]}>
     <MedicalReview reviewer={s.reviewer} class="hero-in mt-8 !text-white/70 [&_a]:!text-sky" />
   </PageHero>
 

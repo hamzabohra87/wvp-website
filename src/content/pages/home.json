@@ -77,7 +77,7 @@
     "services": {
       "kicker": "What we treat",
       "title": "Specialist care for your <em>gums and smile</em>",
-      "lead": "Every treatment at West Valley Periodontics is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants.",
+      "lead": "Every treatment we provide is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants.",
       "cta": {
         "label": "All services",
         "href": "/services"
@@ -112,7 +112,7 @@
     "doctors": {
       "kicker": "Our periodontists",
       "title": "Specialists you can <em>trust</em>",
-      "lead": "Meet Dr. Aziz Bohra and Dr. Clark Chen, the periodontists at West Valley Periodontics.",
+      "lead": "Meet Dr. Aziz Bohra and Dr. Clark Chen, our periodontists.",
       "cta": {
         "label": "Meet our periodontists",
         "href": "/team"
