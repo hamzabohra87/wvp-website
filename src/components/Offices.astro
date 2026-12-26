@@ -7,10 +7,8 @@ interface Props {
   headingLevel?: 'h2' | 'h3';
   /** Show only this office (location pages) */
   only?: 'surprise' | 'avondale';
-  /** Hide the "About our … office" link (on the office's own page) */
-  hidePageLink?: boolean;
 }
-const { headingLevel = 'h3', only, hidePageLink = false } = Astro.props;
+const { headingLevel = 'h3', only } = Astro.props;
 const H = headingLevel;
 const offices = only ? site.offices.filter((o) => o.id === only) : site.offices;
 ---
@@ -45,12 +43,6 @@ const offices = only ? site.offices.filter((o) => o.id === only) : site.offices;
             <span class="sr-only">to the {o.name} office (opens Google Maps in a new tab)</span>
           </a>
         </div>
-        {!hidePageLink && (
-          <a href={o.page} class="link-arrow mt-7">
-            About our {o.name} office
-            <Icon name="arrow" class="h-4 w-4" />
-          </a>
-        )}
       </article>
     ))
   }

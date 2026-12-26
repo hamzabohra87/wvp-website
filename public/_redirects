@@ -31,7 +31,8 @@
 /team/                             /team                         301
 /services/                         /services                     301
 /patient-information/              /patient-information          301
-/insurance/                        /insurance                    301
+/insurance/                        /patient-information          301
+/insurance                         /patient-information          301
 /scheduling/                       /scheduling                   301
 /contact-us/                       /contact-us                   301
 /painless-gum-surgery/             /painless-gum-surgery         301

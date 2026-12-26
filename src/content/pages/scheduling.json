@@ -15,23 +15,13 @@
       "title": "We’ll see you <em>promptly</em>",
       "body": [
         "To book a visit with one of our specialists in periodontics and implant dentistry, call our office directly. Our friendly staff will find a time that fits your schedule. You can also request an appointment through our website, and we’ll promptly follow up to confirm your preferred date and time.",
-        "Please allow about 60 minutes for your initial comprehensive exam.",
-        "If you have gum pain, swelling or a loose tooth, call us right away and we’ll do our best to see you quickly. For facial swelling with fever, trouble swallowing or trouble breathing, go to an emergency room or call 911.",
-        "We value your time and do our best to stay on schedule. Please give 48 hours’ notice to cancel or reschedule, so others who need care can be seen."
+        "Please allow at least 60 minutes for your initial comprehensive exam.",
+        "If you have gum pain, swelling or a loose tooth, call us right away and we’ll do our best to see you quickly."
       ],
       "cta": {
         "label": "Request an appointment",
         "href": "/contact-us"
       }
-    },
-    "policy": {
-      "kicker": "Missed appointment fee policy",
-      "title": "Why we ask for <em>48 hours’ notice</em>",
-      "body": [
-        "When an appointment is missed without adequate notice, it disrupts our schedule and limits care for other patients. West Valley Periodontics reserves the right to charge a fee of $50.00 for missed hygiene appointments and up to $250.00 for missed surgical appointments not canceled at least 48 hours in advance.",
-        "These fees are billed directly to the patient and are not covered by insurance. Payment must be settled before your next appointment is scheduled. Repeated missed appointments within a 12-month period may result in termination of services from our practice.",
-        "Thank you for your understanding and cooperation as we work to meet the needs of all our patients."
-      ]
     },
     "faq": {
       "kicker": "Frequently asked questions",
@@ -39,7 +29,7 @@
       "faqs": [
         {
           "q": "How do I schedule an appointment?",
-          "a": "Call our office during business hours and our friendly staff will arrange a convenient time. If you prefer, use our contact page to send an online request."
+          "a": "Call our <a href=\"/surprise-az-periodontist\">Surprise office</a> at <a href=\"tel:+16235561294\">(623) 556-1294</a> or our <a href=\"/avondale-az-periodontist\">Avondale office</a> at <a href=\"tel:+16239350004\">(623) 935-0004</a> during business hours, and our friendly staff will arrange a convenient time. If you prefer, use our <a href=\"/contact-us\">contact page</a> to send an online request."
         },
         {
           "q": "What if I need to reschedule or cancel?",
@@ -55,7 +45,7 @@
         },
         {
           "q": "What happens at my first appointment?",
-          "a": "A comprehensive evaluation with your periodontist: a review of your medical and dental history, a thorough examination of your gums and teeth, and any necessary diagnostic tests such as X-rays. Your periodontist will discuss your options and create a personalized treatment plan."
+          "a": "A comprehensive evaluation with your doctor: a review of your medical and dental history, a thorough examination of your gums and teeth, and any necessary diagnostic tests such as X-rays. We will discuss your options and create a personalized treatment plan."
         },
         {
           "q": "What should I bring?",

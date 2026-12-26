@@ -151,7 +151,7 @@ export const nav: NavItem[] = [
     href: '/patient-information',
     children: [
       { label: 'Patient Information', href: '/patient-information' },
-      { label: 'Insurance & Financing', href: '/insurance' },
+      { label: 'Patient Forms', href: '/patient-information#forms' },
       { label: 'Scheduling', href: '/scheduling' },
       { label: 'For Referring Dentists', href: '/referring-dentists' },
     ],

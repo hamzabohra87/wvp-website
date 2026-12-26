@@ -32,7 +32,7 @@
     "firstVisit": {
       "kicker": "Your first visit",
       "title": "What to <em>expect</em>",
-      "lead": "Your first visit is an important step toward excellent periodontal health. Please allow about 60 minutes for your initial comprehensive exam.",
+      "lead": "Your first visit is an important step toward excellent periodontal health. Please allow at least 60 minutes for your initial comprehensive exam.",
       "items": [
         {
           "title": "Comprehensive evaluation",
@@ -102,7 +102,7 @@
         },
         {
           "title": "Estimates and fees",
-          "body": "Before treatment begins, we provide an estimate of fees. Actual costs may vary based on individual treatment needs and circumstances."
+          "body": "Before treatment begins, we provide you with an estimate of fees. Actual costs may vary based on individual treatment needs and circumstances."
         },
         {
           "title": "Missed appointments",

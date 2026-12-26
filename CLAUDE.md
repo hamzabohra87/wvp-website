@@ -26,7 +26,7 @@ This file is read automatically by Claude Code. It explains how the website work
 | What | File |
 |---|---|
 | Phones, addresses, hours, **practice email**, social links, online-forms link, menus | `src/data/site.ts` |
-| Page text (SEO title/description, banner, every section, FAQs) | `src/content/pages/<page>.json`: home, services, about-us, team, patient-information, insurance, scheduling, contact-us |
+| Page text (SEO title/description, banner, every section, FAQs) | `src/content/pages/<page>.json`: home, services, about-us, team, patient-information, scheduling, contact-us |
 | Each service page (URL = file name) | `src/content/services/<url>.json` (9 files; `category` groups them on /services) |
 | Symptom pages, office (location) pages, guides | `src/content/articles/<url>.json` (`kind`: symptom / location / guide) + a 4-line page file in `src/pages/<url>.astro` |
 | Doctor profile pages `/team/dr-<id>` | `src/content/doctors.json` → `src/pages/team/[doctor].astro` |
@@ -109,4 +109,5 @@ Fields are defined in `src/lib/contact.ts` (validation), `src/components/Contact
 - **Reviews:** Cristina A., Margaret and Lisa D. (Google review supplied by the practice, Dec 2026; shown on Dr. Bohra's page). Arthur's "open heart surgery" joke review is not used (an AI could read it literally).
 - **Group photo wanted:** `aboutGroup` slot (Dr. Bohra and Dr. Chen together) is not shown anywhere until a real photo arrives; the About page uses the team photo instead.
 - **Dental Implants page** text was rewritten from implant content elsewhere on the old site, because the old page was broken (redirect loop).
-- Cancellation notice standardized to **48 hours** (the old site said 24 in one place and 48 in another).
+- Cancellation notice standardized to **48 hours** (the old site said 24 in one place and 48 in another). The Scheduling page no longer has the missed-appointment fee section (practice request, Dec 2026).
+- **Insurance & Financing page removed** (practice request, Dec 2026): `/insurance` 301-redirects to `/patient-information`, whose financial-policy section (`#financial`) covers insurance and Cherry. The Patients menu has a **Patient Forms** item (`/patient-information#forms`). Office cards have no "About our … office" link; the office pages stay live for search (linked from the footer and FAQs).

@@ -34,7 +34,7 @@ export const GET: APIRoute = async () => {
     '## Patients',
     ...ofKind('guide').map((a) => `- [${a.data.name}](${url(`/${a.id}`)}): ${a.data.summary}`),
     `- [New patient information and forms (English and Spanish)](${url('/patient-information')})`,
-    `- [Insurance and financing](${url('/insurance')}): a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna; Cherry financing.`,
+    `- [Insurance and financing](${url('/patient-information#financial')}): a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna; Cherry financing.`,
     `- [Scheduling](${url('/scheduling')})`,
     `- [About the practice](${url('/about-us')})`,
     `- [Contact](${url('/contact-us')})`,
