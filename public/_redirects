@@ -23,6 +23,7 @@
 /services/dental-implants/         /dental-implants              301
 /wp-sitemap.xml                    /sitemap-index.xml            301
 /sitemap_index.xml                 /sitemap-index.xml            301
+/sitemap.xml                       /sitemap-index.xml            301
 /wp-content/uploads/2024/06/NEW-PATIENT-PAPERWORK-ENGLISH.pdf  /forms/new-patient-paperwork-english.pdf  301
 /wp-content/uploads/2024/06/NEW-PATIENT-PAPERWORK-SPANISH.pdf  /forms/new-patient-paperwork-spanish.pdf  301
 # Old URLs ended in "/": send them permanently (301) to the same page without it.

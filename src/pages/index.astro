@@ -10,12 +10,14 @@ import DoctorCards from '../components/DoctorCards.astro';
 import VideoCard from '../components/VideoCard.astro';
 import Testimonials from '../components/Testimonials.astro';
 import Offices from '../components/Offices.astro';
+import LinkList from '../components/LinkList.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { getPage, section } from '../lib/content';
 import { img } from '../data/images';
 import { site } from '../data/site';
 
 const page = await getPage('home');
+const need = section(page, 'need');
 const intro = section(page, 'intro');
 const services = section(page, 'services');
 const health = section(page, 'health');
@@ -36,8 +38,8 @@ const hero = img(page.hero.image);
       <div class="order-2 flex items-center lg:order-1">
         <div class="container-x lg:!mr-0 lg:!max-w-[42rem] lg:pr-14">
           <div class="py-10 sm:py-20">
-            <p class="kicker hero-in">{page.hero.kicker}</p>
-            <h1 class="hero-in mt-6 h-display !text-white" style="--d:80ms" set:html={page.hero.title} />
+            <h1 class="kicker hero-in">{page.hero.kicker}</h1>
+            <p class="hero-in mt-6 h-display !text-white" style="--d:80ms" set:html={page.hero.title} />
             <p class="hero-in mt-7 max-w-xl text-lg leading-relaxed text-white/80" style="--d:160ms">{page.hero.lead}</p>
             <div class="hero-in mt-10 flex flex-wrap gap-3" style="--d:240ms">
               <a href="/contact-us" class="btn-light">
@@ -78,6 +80,20 @@ const hero = img(page.hero.image);
   </section>
 
 
+  <!-- DO YOU NEED A PERIODONTIST? (symptom links) -->
+  <section class="section bg-paper">
+    <div class="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+      <div class="lg:col-span-4">
+        <SectionHeading kicker={need.kicker} title={need.title} />
+        <div class="prose-wvp mt-6 text-lg">{need.body.map((p) => <p set:html={p} />)}</div>
+        {need.cta && <a href={need.cta.href} class="link-arrow mt-8">{need.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
+      </div>
+      <div class="lg:col-span-8">
+        <LinkList items={need.items.map((it) => ({ href: it.body!, title: it.title }))} />
+      </div>
+    </div>
+  </section>
+
   <!-- INTRO + STATS -->
   <section class="section">
     <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
@@ -87,7 +103,7 @@ const hero = img(page.hero.image);
       </div>
       <div class="lg:col-span-6 lg:pt-8">
         <SectionHeading kicker={intro.kicker} title={intro.title} />
-        <div class="prose-wvp mt-7 text-lg">{intro.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg">{intro.body.map((p) => <p set:html={p} />)}</div>
         <ul class="mt-8 grid gap-3 sm:grid-cols-2">
           {
             intro.bullets.map((b) => (
@@ -121,7 +137,7 @@ const hero = img(page.hero.image);
     <div class="container-x relative grid gap-14 lg:grid-cols-12">
       <div class="lg:col-span-5">
         <SectionHeading kicker={health.kicker} title={health.title} class="[&_h2]:!text-white" />
-        <div class="prose-wvp mt-7 text-lg">{health.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg [&_a]:!text-sky [&_a]:!decoration-sky/50">{health.body.map((p) => <p set:html={p} />)}</div>
       </div>
       <ul class="grid gap-px self-end bg-white/10 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
         {

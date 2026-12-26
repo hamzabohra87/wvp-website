@@ -1,39 +1,58 @@
 {
-  "order": 7,
-  "name": "All-On-Four Implant Surgery",
-  "summary": "A full arch of fixed teeth on just four implants, restoring function and aesthetics in one procedure.",
+  "order": 8,
+  "name": "All-on-Four Dental Implants",
+  "summary": "A full arch of fixed teeth on four implants: a permanent alternative to dentures.",
+  "category": "Replacing teeth",
   "seo": {
-    "title": "All-On-Four Implant Surgery in Arizona | West Valley Periodontics",
-    "description": "Replace a full arch of missing teeth with All-On-Four implants: four precisely placed implants supporting a fixed set of natural-looking teeth."
+    "title": "All-on-4 Full-Arch Dental Implants | Surprise & Avondale, AZ",
+    "description": "Replace a full arch of teeth with All-on-4 implants in Surprise and Avondale, AZ: a fixed, permanent alternative to dentures, planned by a periodontist-prosthodontist."
   },
   "hero": {
-    "title": "All-On-Four Implant Surgery",
-    "lead": "A complete, fixed set of teeth on just four implants: a permanent alternative to dentures.",
+    "title": "All-on-Four Full-Arch Dental Implants",
+    "lead": "All-on-Four replaces a full upper or lower arch of teeth with a fixed bridge supported by four dental implants. It’s a permanent alternative to dentures: the teeth don’t come out, don’t need adhesive and let you eat normally again. At West Valley Periodontics, full-arch cases are planned by our periodontists, including Dr. Clark Chen, who is trained in both implant surgery and prosthodontics.",
     "image": "allOnFourHero"
   },
   "detail": {
     "title": "Transform <em>your smile</em>",
     "body": [
-      "All-On-Four implant surgery restores a full arch of missing teeth using just four strategically placed dental implants. They provide a stable foundation for a complete set of fixed teeth, a permanent solution for tooth loss.",
-      "Unlike traditional dentures, All-On-Four implants are anchored in the jawbone, so they are more stable, more comfortable and work more like natural teeth. Precise implant placement often avoids the need for bone grafting.",
-      "The result is a natural-looking smile, better chewing and renewed confidence, with minimal downtime. Regular dental care and maintenance keep your new teeth healthy for the long term."
+      "All-on-Four (also called full-arch implants, permanent dentures or implant-supported dentures) restores a full arch of missing teeth using four strategically placed <a href=\"/dental-implants\">dental implants</a>. They provide a stable foundation for a complete set of fixed teeth.",
+      "Unlike traditional dentures, the teeth are anchored in the jawbone, so they are more stable, more comfortable and work more like natural teeth. Angled implant placement can often make use of the bone you have, which may reduce the need for bone grafting.",
+      "The implants are placed in surgery, and the final teeth are attached after the implants have healed and bonded with the bone. Full-arch cases are planned with <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, and consultations are available at our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
     ],
     "image": "implantModel"
   },
   "highlights": [
     "A full arch on four implants",
     "Fixed in place: no adhesives",
-    "Often avoids bone grafting",
+    "May reduce the need for bone grafting",
     "Natural look, better chewing"
   ],
+  "blocks": [],
+  "relatedSymptoms": [
+    "loose-teeth"
+  ],
+  "relatedServices": [
+    "dental-implants",
+    "gum-disease"
+  ],
+  "reviewer": "clark-chen",
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Full-arch dental implants",
+    "alternateName": [
+      "All-on-Four",
+      "Implant-supported dentures",
+      "Permanent dentures"
+    ]
+  },
   "faqs": [
     {
-      "q": "What are All-On-Four implants, and how do they differ from traditional implants?",
-      "a": "All-On-Four is a technique that restores a full arch of missing teeth using just four implants. Traditional full-arch restorations may need more implants; All-On-Four provides a stable foundation with fewer, often reducing the need for bone grafting."
+      "q": "What is All-on-Four, and how does it differ from traditional implants?",
+      "a": "All-on-Four is a technique that restores a full arch of missing teeth using four implants. Traditional full-arch restorations may need more implants; All-on-Four provides a stable foundation with fewer, often reducing the need for bone grafting."
     },
     {
       "q": "Who is a good candidate?",
-      "a": "People with many missing teeth or severe tooth loss in a full arch who want a permanent, stable replacement. Candidates should have good overall oral health and enough jawbone to support the implants."
+      "a": "People with many missing teeth or severe tooth loss in a full arch who want a permanent, stable replacement. Candidates should have good overall health and enough jawbone to support the implants."
     },
     {
       "q": "What are the benefits over traditional dentures?",
@@ -41,11 +60,27 @@
     },
     {
       "q": "How long does treatment take, and what is recovery like?",
-      "a": "Treatment typically involves an evaluation, implant surgery and attachment of the new teeth over several appointments. Timelines vary, but many patients have minimal downtime and return to normal activities soon after. Following your post-operative instructions is essential."
+      "a": "Treatment typically involves an evaluation, implant surgery and attachment of the final teeth over several appointments, once the implants have healed. Timelines vary from patient to patient. Following your post-operative instructions is essential."
     },
     {
-      "q": "How do I care for All-On-Four implants, and how long do they last?",
-      "a": "Brush, floss and keep up with routine check-ups to keep the implants and surrounding gums healthy. With good care and follow-up visits, All-On-Four implants can last for many years."
+      "q": "How do I care for All-on-Four implants, and how long do they last?",
+      "a": "Brush, clean around the implants and keep up with routine check-ups to keep the implants and surrounding gums healthy. With good care and follow-up visits, All-on-Four implants can last for many years."
+    },
+    {
+      "q": "How much does All-on-Four cost?",
+      "a": "The cost depends on whether teeth need to be removed, whether bone grafting is needed, and the material of the final bridge. We give you a written estimate at your consultation, and CareCredit and Lending Club financing are available."
+    },
+    {
+      "q": "Can I get All-on-Four if I already wear dentures?",
+      "a": "Yes. Many All-on-Four patients are long-time denture wearers who want teeth that stay in place. Bone loss from years of denture wear can often be managed with angled implant placement."
+    },
+    {
+      "q": "What’s the difference between All-on-Four and snap-in dentures?",
+      "a": "All-on-Four teeth are fixed: only the dental team can remove them. Snap-in dentures (overdentures) attach to implants but are removed by you for cleaning. We’ll explain which fits your needs at your consultation."
+    },
+    {
+      "q": "Am I too old for full-arch implants?",
+      "a": "Age alone isn’t a barrier. What matters is your overall health and bone, which we’ll review at your consultation."
     }
   ]
 }

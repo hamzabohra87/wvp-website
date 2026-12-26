@@ -1,80 +1,161 @@
 {
   "seo": {
-    "title": "West Valley Periodontics | Periodontists in Surprise & Avondale, AZ",
-    "description": "Specialist gum care and dental implants in Surprise and Avondale, Arizona. Gum disease treatment, laser gum surgery, implants and All-On-Four. Call to schedule."
+    "title": "Periodontist in Surprise & Avondale, AZ | West Valley Periodontics",
+    "description": "Periodontists treating gum disease, receding gums and missing teeth in Surprise and Avondale, AZ. Laser gum therapy, PerioView endoscope and implants. No referral needed."
   },
   "hero": {
-    "kicker": "Periodontics & dental implants · Surprise & Avondale, AZ",
+    "kicker": "Periodontists in Surprise & Avondale, Arizona",
     "title": "Healthy gums.<br><em>A confident smile.</em>",
-    "lead": "Exceptional periodontal care across Arizona’s West Valley. From gum disease therapy to dental implants, our specialists use the latest techniques and technology, always with your comfort in mind.",
+    "lead": "West Valley Periodontics is a periodontal and dental implant practice with offices in Surprise and Avondale, Arizona. For more than 24 years, our periodontists have treated gum disease, receding gums, loose teeth and missing teeth for patients across the West Valley. No referral is needed: call the office nearest you.",
     "image": "homeHero"
   },
   "sections": {
+    "need": {
+      "kicker": "Do you need a periodontist?",
+      "title": "Signs it’s time to <em>see a specialist</em>",
+      "body": [
+        "A periodontist is a dentist with three extra years of specialty training in the gums, the bone around the teeth and dental implants. You don’t need a referral to see us. Book a visit if you notice:"
+      ],
+      "items": [
+        {
+          "title": "Gums that bleed when you brush or floss",
+          "body": "/bleeding-gums"
+        },
+        {
+          "title": "Gums pulling back or teeth looking longer",
+          "body": "/receding-gums"
+        },
+        {
+          "title": "Loose, shifting or spreading teeth",
+          "body": "/loose-teeth"
+        },
+        {
+          "title": "Bad breath that doesn’t go away",
+          "body": "/bad-breath"
+        },
+        {
+          "title": "Swollen, sore or tender gums",
+          "body": "/gum-pain-and-swelling"
+        },
+        {
+          "title": "A missing or failing tooth you want replaced",
+          "body": "/dental-implants"
+        },
+        {
+          "title": "Your dentist mentioned “deep pockets,” “bone loss” or “periodontitis”",
+          "body": "/gum-disease"
+        },
+        {
+          "title": "Not sure? Book an exam and we’ll tell you",
+          "body": "/contact-us"
+        }
+      ],
+      "cta": {
+        "label": "What is a periodontist?",
+        "href": "/what-is-a-periodontist"
+      }
+    },
     "intro": {
       "kicker": "About us",
-      "title": "Empowering <em>healthy smiles</em>",
+      "title": "Specialists in the gums <em>and bone</em>",
       "body": [
-        "We are dedicated to preserving and enhancing your oral health. With a focus on advanced periodontal care and personalized treatment plans, our experienced team provides exceptional care in a comfortable environment.",
-        "From preventive measures to specialized therapies, we help you achieve optimal gum health and a confident smile."
+        "West Valley Periodontics treats the gums and bone that hold your teeth in place. Our two periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, offer everything from non-surgical <a href=\"/scaling-and-root-planing\">deep cleaning</a> to <a href=\"/laser-gum-surgery\">laser gum therapy</a>, <a href=\"/tissue-grafting\">gum grafts</a> and <a href=\"/dental-implants\">dental implants</a>.",
+        "Our treatment rooms are equipped with the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>, which lets us see below the gumline without incisions. Dr. Bohra is a co-founder of PerioView."
       ],
       "bullets": [
-        "Advanced technology treatment options",
-        "Expert, specialized practitioners",
-        "Care built around your comfort",
-        "Personalized plans for lasting oral health"
+        "Two periodontists, including one trained in both periodontics and prosthodontics",
+        "PerioView dental endoscope and laser gum therapy",
+        "Offices in Surprise and Avondale, open Monday–Friday",
+        "No referral needed · CareCredit and Lending Club financing"
       ],
       "image": "homeIntro",
-      "cta": { "label": "More about us", "href": "/about-us" }
+      "cta": {
+        "label": "More about us",
+        "href": "/about-us"
+      }
     },
     "services": {
       "kicker": "What we treat",
       "title": "Specialist care for your <em>gums and smile</em>",
-      "lead": "Every treatment is planned by a periodontist, a dentist with three additional years of specialty training in the gums, bone and implants.",
-      "cta": { "label": "All services", "href": "/services" }
+      "lead": "Every treatment at West Valley Periodontics is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants.",
+      "cta": {
+        "label": "All services",
+        "href": "/services"
+      }
     },
     "health": {
       "kicker": "Why it matters",
       "title": "Because your health <em>matters most</em>",
       "body": [
-        "Periodontal disease doesn’t stop at the mouth. Inflammation and bacterial toxins can enter the bloodstream, worsening existing conditions and weakening the immune system. Keeping your gums healthy with regular care and treatment is part of keeping your whole body healthy."
+        "Gum disease doesn’t stay in your mouth. Research has linked periodontitis with heart disease, diabetes, respiratory infections and pregnancy complications, and the <a href=\"https://www.cdc.gov/oral-health/\" target=\"_blank\" rel=\"noopener\">CDC</a> estimates that nearly half of U.S. adults age 30 and older have some form of periodontitis. Treating gum disease is part of protecting your overall health.",
+        "Learn more from the <a href=\"https://www.perio.org/\" target=\"_blank\" rel=\"noopener\">American Academy of Periodontology</a>."
       ],
       "items": [
-        { "title": "Heart", "body": "Gum disease is linked to cardiovascular disease." },
-        { "title": "Diabetes", "body": "Inflammation can make blood sugar harder to control." },
-        { "title": "Lungs", "body": "Oral bacteria are linked to respiratory infections." },
-        { "title": "Pregnancy", "body": "Gum disease is associated with adverse pregnancy outcomes." }
+        {
+          "title": "Heart",
+          "body": "Gum disease is associated with cardiovascular disease."
+        },
+        {
+          "title": "Diabetes",
+          "body": "Gum disease is associated with poorer blood sugar control."
+        },
+        {
+          "title": "Lungs",
+          "body": "Gum disease is associated with respiratory infections."
+        },
+        {
+          "title": "Pregnancy",
+          "body": "Gum disease is associated with pregnancy complications."
+        }
       ]
     },
     "doctors": {
       "kicker": "Our periodontists",
       "title": "Specialists you can <em>trust</em>",
-      "lead": "Skilled, compassionate professionals dedicated to your dental health, ready to support you at every step.",
-      "cta": { "label": "Meet the team", "href": "/team" }
+      "lead": "Meet Dr. Aziz Bohra and Dr. Clark Chen, the periodontists at West Valley Periodontics.",
+      "cta": {
+        "label": "Meet our periodontists",
+        "href": "/team"
+      }
     },
     "technology": {
       "kicker": "Technology",
       "title": "We see what others <em>can’t</em>",
       "body": [
-        "Our treatment rooms are equipped with the PerioView dental endoscope: a tiny camera that shows the root surface below the gumline, magnified on screen, without a single incision.",
-        "It means more accurate diagnosis, more thorough cleaning and gentler treatment. You can watch on the monitor too."
+        "Our treatment rooms are equipped with the PerioView dental endoscope: a tiny camera that shows the tooth root below the gumline, magnified on a monitor, without a single incision. It lets our periodontists find tartar and bacteria that can’t be seen in a normal exam, clean more thoroughly, and in many cases treat gum disease without traditional gum surgery. You can watch on the screen too."
       ],
       "image": "homeTechnology",
-      "cta": { "label": "About PerioView", "href": "/perioview-dental-endoscope" }
+      "cta": {
+        "label": "About PerioView",
+        "href": "/perioview-dental-endoscope"
+      }
     },
     "promise": {
       "kicker": "Welcome to West Valley Periodontics",
       "title": "Helping Arizona smile for <em>24+ years</em>",
       "items": [
-        { "title": "Comprehensive periodontics", "body": "For decades, our skilled team has been transforming smiles and improving the oral health of Arizona residents." },
-        { "title": "Patient care & comfort", "body": "Your satisfaction and comfort are fundamental to our approach. Our goal is to improve your oral health while keeping you at ease throughout treatment." },
-        { "title": "Personalized care", "body": "We treat our patients like family, with a family-centered approach and care tailored to your unique needs, for a lifetime of smiles." }
+        {
+          "title": "Comprehensive periodontics",
+          "body": "For more than 24 years, our team has treated gum disease and replaced missing teeth for patients across Arizona’s West Valley."
+        },
+        {
+          "title": "Patient care & comfort",
+          "body": "Your satisfaction and comfort are fundamental to our approach. Our goal is to improve your oral health while keeping you at ease throughout treatment."
+        },
+        {
+          "title": "Personalized care",
+          "body": "We treat our patients like family, with a family-centered approach and care tailored to your unique needs, for a lifetime of smiles."
+        }
       ],
       "video": "fZRYrEqaeds"
     },
     "testimonials": {
       "kicker": "Patient stories",
       "title": "Hear it from <em>our patients</em>",
-      "cta": { "label": "Read our Google reviews", "href": "https://maps.app.goo.gl/1EoaKHmd1jC624617" }
+      "cta": {
+        "label": "Read our Google reviews",
+        "href": "https://maps.app.goo.gl/1EoaKHmd1jC624617"
+      }
     },
     "offices": {
       "kicker": "Two West Valley offices",
@@ -84,7 +165,10 @@
     "cta": {
       "title": "Ready to take the first step toward <em>a healthier smile?</em>",
       "lead": "Schedule your appointment today and let us care for your dental needs.",
-      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+      "cta": {
+        "label": "Request an appointment",
+        "href": "/contact-us"
+      }
     }
   }
 }

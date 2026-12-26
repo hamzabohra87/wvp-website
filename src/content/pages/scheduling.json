@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "Scheduling & Appointment Policy | West Valley Periodontics",
-    "description": "How to schedule, reschedule or cancel an appointment at West Valley Periodontics in Surprise or Avondale, plus our missed appointment policy."
+    "title": "Schedule a Periodontist Appointment | Surprise & Avondale, AZ",
+    "description": "How to book, reschedule or cancel at West Valley Periodontics in Surprise or Avondale, AZ. No referral needed. Urgent gum problems: call us right away."
   },
   "hero": {
     "kicker": "Scheduling",
-    "title": "Booking <em>made simple</em>",
+    "title": "Schedule an <em>Appointment</em>",
     "lead": "Call the office nearest you, or send a request online and we’ll follow up to confirm a time that suits you.",
     "image": "schedulingHero"
   },
@@ -16,9 +16,13 @@
       "body": [
         "To book a visit with one of our specialists in periodontics and implant dentistry, call our office directly. Our friendly staff will find a time that fits your schedule. You can also request an appointment through our website, and we’ll promptly follow up to confirm your preferred date and time.",
         "Please allow about 60 minutes for your initial comprehensive exam.",
+        "If you have gum pain, swelling or a loose tooth, call us right away and we’ll do our best to see you quickly. For facial swelling with fever, trouble swallowing or trouble breathing, go to an emergency room or call 911.",
         "We value your time and do our best to stay on schedule. Please give 48 hours’ notice to cancel or reschedule, so others who need care can be seen."
       ],
-      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+      "cta": {
+        "label": "Request an appointment",
+        "href": "/contact-us"
+      }
     },
     "policy": {
       "kicker": "Missed appointment fee policy",
@@ -33,18 +37,39 @@
       "kicker": "Frequently asked questions",
       "title": "Scheduling <em>questions</em>",
       "faqs": [
-        { "q": "How do I schedule an appointment?", "a": "Call our office during business hours and our friendly staff will arrange a convenient time. If you prefer, use our contact page to send an online request." },
-        { "q": "What if I need to reschedule or cancel?", "a": "Please let us know as soon as possible by phone. We ask for at least 48 hours’ notice for any changes, so we can offer the time to other patients." },
-        { "q": "How far in advance should I schedule?", "a": "As soon as you can, to ensure availability. If you have an urgent issue or dental emergency, contact us immediately and we’ll do our best to see you quickly." },
-        { "q": "Do you offer flexible appointment times?", "a": "We know our patients are busy, so we offer flexible appointment times. Ask about availability when you schedule." },
-        { "q": "What happens at my first appointment?", "a": "A comprehensive evaluation with your periodontist: a review of your medical and dental history, a thorough examination of your gums and teeth, and any necessary diagnostic tests such as X-rays. Your periodontist will discuss your options and create a personalized treatment plan." },
-        { "q": "What should I bring?", "a": "Any relevant dental records, X-rays or referral forms from your dentist, your insurance information, and a list of any medications you take. Questions before your visit? Just call us." }
+        {
+          "q": "How do I schedule an appointment?",
+          "a": "Call our office during business hours and our friendly staff will arrange a convenient time. If you prefer, use our contact page to send an online request."
+        },
+        {
+          "q": "What if I need to reschedule or cancel?",
+          "a": "Please let us know as soon as possible by phone. We ask for at least 48 hours’ notice for any changes, so we can offer the time to other patients."
+        },
+        {
+          "q": "How far in advance should I schedule?",
+          "a": "As soon as you can, to ensure availability. If you have an urgent issue or dental emergency, contact us immediately and we’ll do our best to see you quickly."
+        },
+        {
+          "q": "When are you open?",
+          "a": "Both offices are open Monday through Friday, 8 AM to 4 PM, and closed on weekends. Ask about availability when you call."
+        },
+        {
+          "q": "What happens at my first appointment?",
+          "a": "A comprehensive evaluation with your periodontist: a review of your medical and dental history, a thorough examination of your gums and teeth, and any necessary diagnostic tests such as X-rays. Your periodontist will discuss your options and create a personalized treatment plan."
+        },
+        {
+          "q": "What should I bring?",
+          "a": "Any relevant dental records, X-rays or referral forms from your dentist, your insurance information, and a list of any medications you take. Questions before your visit? Just call us."
+        }
       ]
     },
     "cta": {
       "title": "Let’s find <em>a time</em>",
       "lead": "Send a request and our team will call to confirm.",
-      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+      "cta": {
+        "label": "Request an appointment",
+        "href": "/contact-us"
+      }
     }
   }
 }

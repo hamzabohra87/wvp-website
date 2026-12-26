@@ -10,14 +10,17 @@ import { getServices } from '../lib/content';
 interface Props {
   images?: boolean;
   headingLevel?: 'h2' | 'h3';
+  /** Show only the services in this category (numbering still follows the full list) */
+  category?: string;
 }
-const { images = false, headingLevel = 'h3' } = Astro.props;
+const { images = false, headingLevel = 'h3', category } = Astro.props;
 const H = headingLevel;
-const services = await getServices();
+const all = await getServices();
+const services = all.map((s, i) => ({ s, i })).filter(({ s }) => !category || s.data.category === category);
 ---
 <ol class="border-t border-line">
   {
-    services.map((s, i) => (
+    services.map(({ s, i }) => (
       <li class="border-b border-line">
         <a href={`/${s.id}`} class="group relative grid items-center gap-x-8 gap-y-3 py-7 transition-colors sm:grid-cols-[4.5rem_1fr_auto] sm:py-8 lg:grid-cols-[5rem_minmax(0,22rem)_1fr_auto]">
           <span aria-hidden="true" class="absolute inset-y-0 -left-4 -right-4 -z-10 origin-left scale-x-0 bg-mist transition-transform duration-500 group-hover:scale-x-100" />

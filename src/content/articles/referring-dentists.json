@@ -1,0 +1,94 @@
+{
+  "kind": "guide",
+  "order": 2,
+  "name": "For referring dentists",
+  "summary": "How general dentists can refer patients to West Valley Periodontics, and how we keep you involved in their care.",
+  "seo": {
+    "title": "For Referring Dentists | West Valley Periodontics, AZ",
+    "description": "Refer patients to West Valley Periodontics in Surprise or Avondale, AZ, by phone or email. We share our findings and return patients to you for routine care."
+  },
+  "hero": {
+    "kicker": "For dentists",
+    "title": "Referring a Patient to West Valley Periodontics",
+    "lead": "West Valley Periodontics works alongside general dentists across Arizona’s West Valley. To refer a patient, call our Surprise office at (623) 556-1294 or our Avondale office at (623) 935-0004, or email wvpfrontoffice@gmail.com. We share our findings and treatment plan with you and return your patient to your practice for their regular dental care.",
+    "image": "referringHero"
+  },
+  "blocks": [
+    {
+      "title": "How to refer a patient",
+      "steps": [
+        {
+          "title": "Contact either office",
+          "body": "Call Surprise at (623) 556-1294 or Avondale at (623) 935-0004 during office hours (Monday–Friday, 8 AM–4 PM), or email <a href=\"mailto:wvpfrontoffice@gmail.com\">wvpfrontoffice@gmail.com</a>. Let us know the reason for the referral and any areas of concern."
+        },
+        {
+          "title": "Send what you have",
+          "body": "Recent X-rays, periodontal charting and relevant notes help us prepare and can save your patient repeat imaging. Please don’t include patient health information in an unsecured email; call us and we’ll arrange the best way to receive records."
+        },
+        {
+          "title": "We contact your patient",
+          "body": "Our team reaches out to schedule a comprehensive periodontal evaluation at the office most convenient for them. Patients can also call us directly; no referral slip is required."
+        },
+        {
+          "title": "We keep you informed",
+          "body": "After the evaluation we share our findings and recommended treatment plan with you, and we keep you updated as treatment progresses."
+        }
+      ]
+    },
+    {
+      "title": "What we treat",
+      "body": [
+        "Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> (periodontics and prosthodontics), see patients for:"
+      ],
+      "bullets": [
+        "Periodontitis and <a href=\"/gum-disease\">gum disease</a> that hasn’t responded to routine care",
+        "<a href=\"/scaling-and-root-planing\">Scaling and root planing</a>, including endoscope-guided debridement with the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>",
+        "<a href=\"/laser-gum-surgery\">Laser gum surgery</a> and other periodontal surgery",
+        "<a href=\"/tissue-grafting\">Gum grafting</a> for recession",
+        "<a href=\"/dental-implants\">Dental implants</a> and <a href=\"/all-on-four-implant-surgery\">full-arch implant treatment</a>",
+        "Ongoing <a href=\"/periodontal-maintenance\">periodontal maintenance</a>, which many patients alternate with cleanings at your office"
+      ]
+    },
+    {
+      "title": "Our approach to shared care",
+      "body": [
+        "Your patients remain your patients. We focus on the periodontal and implant care they’ve been referred for, then return them to your practice for their routine dental care, restorations and check-ups.",
+        "Good communication between our office and yours keeps care coordinated. If you have a question about a patient we’re seeing, call either office and our team will connect you."
+      ]
+    },
+    {
+      "title": "When to refer",
+      "bullets": [
+        "Probing depths that persist after initial therapy, or bleeding on probing that keeps returning",
+        "Radiographic bone loss, furcation involvement or increasing tooth mobility",
+        "Progressing gingival recession or root sensitivity",
+        "Patients with diabetes, pregnancy or other conditions that complicate periodontal health",
+        "Missing or failing teeth being considered for implants, or problems around an existing implant"
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "scaling-and-root-planing",
+    "dental-implants",
+    "tissue-grafting"
+  ],
+  "faqs": [
+    {
+      "q": "Do patients need a referral to be seen?",
+      "a": "No. Patients can call us directly, but we welcome referrals and will keep you informed either way."
+    },
+    {
+      "q": "Which office should I refer to?",
+      "a": "Whichever is more convenient for your patient: Surprise (18731 N Reems Rd, Suite F-620) or Avondale (13065 W McDowell Rd, Suite A101)."
+    },
+    {
+      "q": "Will my patient come back to my practice?",
+      "a": "Yes. We return patients to you for their regular dental care and keep you updated on their periodontal treatment."
+    },
+    {
+      "q": "How do I send X-rays and records?",
+      "a": "Call either office and our team will arrange the best way to receive them. Please don’t send patient health information by unsecured email."
+    }
+  ]
+}

@@ -18,7 +18,7 @@ const doctors = await getDoctors();
     <ul class="grid max-w-4xl gap-8 sm:grid-cols-2 lg:gap-12">
       {doctors.map((d, i) => (
         <li>
-          <a href={`/team#${d.id}`} class="group block">
+          <a href={`/team/dr-${d.id}`} class="group block">
             <Photo
               slot={d.data.image}
               class:list={['aspect-[4/5]', i === 1 ? 'sm:mt-12' : '']}
@@ -46,23 +46,21 @@ const doctors = await getDoctors();
           </div>
           <div class:list={['lg:col-span-7 lg:pt-6', i % 2 === 1 && 'lg:order-1']}>
             <p class="kicker">{d.data.credentials}</p>
-            <h3 class="mt-4 h-section">{d.data.name}</h3>
+            <h3 class="mt-4 h-section"><a href={`/team/dr-${d.id}`} class="hover:text-royal">{d.data.name}</a></h3>
             <p class="mt-3 text-[0.9375rem] font-medium uppercase tracking-[0.12em] text-steel">{d.data.role}</p>
-            <div class="prose-wvp mt-8">
-              <p>{d.data.bio[0]}</p>
-            </div>
-            {d.data.bio.length > 1 && (
-              <details class="group mt-5">
-                <summary class="link-arrow cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                  <span class="group-open:hidden">Read full bio</span>
-                  <span class="hidden group-open:inline">Show less</span>
-                  <Icon name="chevron" class="h-4 w-4 transition-transform group-open:rotate-180" />
-                </summary>
-                <div class="prose-wvp mt-5">
-                  {d.data.bio.slice(1).map((p) => <p>{p}</p>)}
-                </div>
-              </details>
-            )}
+            <p class="mt-8 text-lg leading-relaxed text-text">{d.data.intro}</p>
+            <ul class="mt-6 space-y-2">
+              {d.data.credentialsList.map((c) => (
+                <li class="flex items-start gap-3 text-[0.9875rem] text-navy">
+                  <span aria-hidden="true" class="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rotate-45 bg-leaf" />
+                  {c}
+                </li>
+              ))}
+            </ul>
+            <a href={`/team/dr-${d.id}`} class="link-arrow mt-8">
+              Full profile: {d.data.name}
+              <Icon name="arrow" class="h-4 w-4" />
+            </a>
           </div>
         </article>
       ))}

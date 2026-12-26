@@ -1,0 +1,98 @@
+{
+  "order": 5,
+  "name": "Periodontal Maintenance",
+  "summary": "Specialized cleanings every few months that keep treated gum disease under control.",
+  "category": "Treating gum disease",
+  "seo": {
+    "title": "Periodontal Maintenance Cleanings | Surprise & Avondale, AZ",
+    "description": "Periodontal maintenance cleanings in Surprise and Avondale, AZ: how they differ from a regular cleaning, how often you need one, and why they keep gum disease in check."
+  },
+  "hero": {
+    "title": "Periodontal Maintenance",
+    "lead": "Periodontal maintenance is a specialized cleaning for people who have been treated for gum disease. It cleans below the gumline, checks the depth of your gum pockets and catches any return of infection early. At West Valley Periodontics in Surprise and Avondale, AZ, these visits are usually scheduled every three to four months, because the bacteria that cause gum disease can rebuild faster than a regular six-month cleaning can control.",
+    "image": "maintenanceHero"
+  },
+  "detail": {
+    "title": "Keeping gum disease <em>under control</em>",
+    "body": [
+      "<a href=\"/gum-disease\">Gum disease</a> can be stopped, but it isn’t gone for good. After <a href=\"/scaling-and-root-planing\">scaling and root planing</a> or gum surgery, the pockets around your teeth can collect bacteria again, often in places a toothbrush and floss can’t reach.",
+      "At each maintenance visit we clean above and below the gumline, measure your gum pockets, compare them with earlier visits and look for bleeding or bone changes. If an area is getting worse, we can treat it early, sometimes with the help of the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>.",
+      "Some patients alternate maintenance visits between our office and their general dentist; we’ll coordinate with your dentist so your care stays on track. Maintenance visits are available at our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
+    ],
+    "image": "toothModel"
+  },
+  "highlights": [
+    "Cleans below the gumline",
+    "Pocket depths checked every visit",
+    "Catches problems early",
+    "Usually every three to four months"
+  ],
+  "blocks": [
+    {
+      "id": "maintenance-vs-regular",
+      "title": "Periodontal maintenance vs. a regular cleaning",
+      "table": {
+        "caption": "How a periodontal maintenance visit differs from a regular cleaning",
+        "head": [
+          "",
+          "Regular cleaning",
+          "Periodontal maintenance"
+        ],
+        "rows": [
+          [
+            "Who it’s for",
+            "Healthy gums, prevention",
+            "Patients treated for gum disease"
+          ],
+          [
+            "Where it cleans",
+            "Above and just below the gumline",
+            "Above and below the gumline, into the gum pockets"
+          ],
+          [
+            "Gum measurements",
+            "Periodic",
+            "Pocket depths checked and compared each visit"
+          ],
+          [
+            "How often",
+            "Usually twice a year",
+            "Usually every three to four months"
+          ]
+        ]
+      }
+    }
+  ],
+  "relatedSymptoms": [
+    "bleeding-gums",
+    "bad-breath"
+  ],
+  "relatedServices": [
+    "scaling-and-root-planing",
+    "gum-disease",
+    "laser-gum-surgery"
+  ],
+  "medical": {
+    "type": "TherapeuticProcedure",
+    "name": "Periodontal maintenance",
+    "alternateName": []
+  },
+  "faqs": [
+    {
+      "q": "What is periodontal maintenance?",
+      "a": "A specialized cleaning for patients who have been treated for gum disease. It removes plaque and tartar from above and below the gumline, checks your gum pockets and helps keep the disease from coming back."
+    },
+    {
+      "q": "How often do I need periodontal maintenance?",
+      "a": "Most patients come every three to four months. We’ll recommend the interval that fits your gums, and adjust it as your gum health changes."
+    },
+    {
+      "q": "Why can’t I just go back to regular cleanings?",
+      "a": "Once gum disease has formed pockets, bacteria can rebuild in them faster than a six-month cleaning can control. Maintenance visits clean those areas more often and let us spot changes early."
+    },
+    {
+      "q": "Does insurance cover periodontal maintenance?",
+      "a": "Many dental insurance plans cover part of periodontal maintenance. We verify your benefits and let you know your estimated cost before your visit."
+    }
+  ]
+}

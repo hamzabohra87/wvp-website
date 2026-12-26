@@ -5,54 +5,27 @@ import Footer from '../components/Footer.astro';
 import MobileActions from '../components/MobileActions.astro';
 import VideoModal from '../components/VideoModal.astro';
 import { site } from '../data/site';
+import { orgSchema } from '../lib/schema';
 
 interface Props {
   title: string;
   description: string;
   /** Absolute or root-relative path to a 1200×630 share image */
   ogImage?: string;
+  /** Alt text for ogImage */
+  ogImageAlt?: string;
   noindex?: boolean;
+  /** Extra schema.org nodes for this page (MedicalWebPage, BreadcrumbList, Person…), merged into one @graph */
+  schema?: Record<string, unknown>[];
 }
 
-const { title, description, ogImage = '/og-default.jpg', noindex = false } = Astro.props;
+const { title, description, ogImage = '/og-default.jpg', ogImageAlt = 'West Valley Periodontics logo', noindex = false, schema: extraSchema = [] } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', site.url).href;
 const ogImageUrl = new URL(ogImage, site.url).href;
 
-const office = (o: (typeof site.offices)[number]) => ({
-  '@type': 'Dentist',
-  name: `${site.name} (${o.name})`,
-  telephone: o.phoneHref.replace('tel:', ''),
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: `${o.street} ${o.suite}`,
-    addressLocality: o.city,
-    addressRegion: o.region,
-    postalCode: o.postalCode,
-    addressCountry: 'US',
-  },
-  geo: { '@type': 'GeoCoordinates', latitude: o.geo.lat, longitude: o.geo.lng },
-  openingHoursSpecification: [
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '08:00',
-      closes: '16:00',
-    },
-  ],
-  medicalSpecialty: 'Periodontic',
-});
-
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'Dentist',
-  name: site.name,
-  url: site.url,
-  logo: new URL('/favicon-512.png', site.url).href,
-  slogan: site.tagline,
-  ...(site.email ? { email: site.email } : {}),
-  medicalSpecialty: 'Periodontic',
-  sameAs: site.social.map((s) => s.href),
-  department: site.offices.map(office),
+  '@graph': [...orgSchema(), ...extraSchema],
 };
 ---
 <!doctype html>
@@ -81,7 +54,7 @@ const schema = {
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="West Valley Periodontics logo" />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />

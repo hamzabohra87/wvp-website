@@ -1,0 +1,147 @@
+---
+/** One page per doctor: /team/dr-<id>. Content: src/content/doctors.json */
+import type { GetStaticPaths } from 'astro';
+import { getEntries } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import Photo from '../../components/Photo.astro';
+import LinkList from '../../components/LinkList.astro';
+import Offices from '../../components/Offices.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import Icon from '../../components/Icon.astro';
+import { getDoctors, getTestimonials } from '../../lib/content';
+import { abs, breadcrumbs, ids } from '../../lib/schema';
+import { ogImageFor } from '../../lib/og';
+import { site } from '../../data/site';
+
+export const getStaticPaths = (async () => {
+  const doctors = await getDoctors();
+  return doctors.map((d) => ({ params: { doctor: `dr-${d.id}` }, props: { doctor: d } }));
+}) satisfies GetStaticPaths;
+
+const { doctor } = Astro.props;
+const d = doctor.data;
+const path = `/team/dr-${doctor.id}`;
+const shortName = d.name.replace('Dr. ', '').split(' ').pop();
+const focus = (await getEntries(d.focus.map((id) => ({ collection: 'services' as const, id })))).map((s, i) => {
+  if (!s) throw new Error(`Doctor "${doctor.id}": unknown focus service "${d.focus[i]}"`);
+  return { href: `/${s.id}`, title: s.data.name, summary: s.data.summary };
+});
+const reviews = (await getTestimonials()).filter((t) => t.mentions.includes(doctor.id));
+const og = await ogImageFor(d.image);
+const title = `${d.name}, ${d.credentials} | Periodontist in Surprise & Avondale, AZ`;
+const description = `${d.intro.split('. ')[0]}.`.slice(0, 165);
+
+const person = {
+  '@type': 'Person',
+  '@id': ids.person(doctor.id),
+  name: `${d.schema.givenName} ${d.schema.familyName}`,
+  givenName: d.schema.givenName,
+  familyName: d.schema.familyName,
+  honorificPrefix: 'Dr.',
+  honorificSuffix: d.schema.honorificSuffix,
+  jobTitle: d.schema.jobTitle,
+  description: d.intro,
+  url: abs(path),
+  image: abs(og.src),
+  worksFor: { '@id': ids.org },
+  workLocation: site.offices.map((o) => ({ '@id': ids.location(o) })),
+  ...(d.schema.alumniOf.length ? { alumniOf: d.schema.alumniOf.map((n) => ({ '@type': 'CollegeOrUniversity', name: n })) } : {}),
+  knowsAbout: d.schema.knowsAbout,
+};
+const schema = [
+  { '@type': 'ProfilePage', '@id': ids.webpage(path), url: abs(path), name: title, mainEntity: { '@id': ids.person(doctor.id) } },
+  person,
+  breadcrumbs([{ name: 'Our Team', path: '/team' }, { name: d.name }]),
+];
+---
+<Base title={title.length > 70 ? `${d.name}, ${d.credentials} | West Valley Periodontics` : title} description={description.length >= 50 ? description : d.intro.slice(0, 160)} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
+  <PageHero
+    kicker={d.credentials}
+    title={`${d.name}, ${d.credentials}`}
+    place={`${d.role} in Surprise & Avondale, AZ`}
+    lead={d.intro}
+    image="teamHero"
+    crumbs={[{ label: 'Our Team', href: '/team' }, { label: d.name }]}
+  />
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="lg:col-span-5">
+        <Photo slot={d.image} class="cut-tr aspect-[4/5] [--cut:4rem]" widths={[480, 720, 960]} sizes="(min-width: 1024px) 40vw, 100vw" />
+      </div>
+      <div class="lg:col-span-7">
+        <SectionHeading kicker="Credentials at a glance" title={`About <em>${d.name}</em>`} />
+        <ul class="mt-8 divide-y divide-line border-y border-line">
+          {
+            d.credentialsList.map((c) => (
+              <li class="flex items-start gap-3 py-3.5 text-navy">
+                <span aria-hidden="true" class="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rotate-45 bg-leaf" />
+                {c}
+              </li>
+            ))
+          }
+        </ul>
+        <div class="prose-wvp mt-10 text-lg">{d.bio.map((p) => <p set:html={p} />)}</div>
+        {
+          d.legend.length > 0 && (
+            <details class="group mt-10 border-t border-line pt-6">
+              <summary class="link-arrow cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                Just for fun: the legend of Dr. {shortName}
+                <Icon name="chevron" class="h-4 w-4 transition-transform group-open:rotate-180" />
+              </summary>
+              <div class="mt-5 border-l-2 border-leaf bg-paper p-6">
+                <p class="text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-steel">A tongue-in-cheek story, not a biography</p>
+                <div class="prose-wvp mt-4 italic">{d.legend.map((p) => <p>{p}</p>)}</div>
+              </div>
+            </details>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  {
+    focus.length > 0 && (
+      <section class="section bg-paper">
+        <div class="container-x">
+          <SectionHeading kicker="Treatments" title={`Treatments Dr. ${shortName} <em>focuses on</em>`} />
+          <LinkList items={focus} columns={3} class="mt-10" />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    reviews.length > 0 && (
+      <section class="section">
+        <div class="container-x">
+          <SectionHeading kicker="Patient reviews" title={`What patients say about <em>Dr. ${shortName}</em>`} />
+          <div class="mt-10 grid gap-6 lg:grid-cols-2">
+            {reviews.map((t) => (
+              <figure class="border-l-2 border-leaf bg-white p-7 shadow-[0_20px_50px_-35px_rgba(19,26,45,0.5)]">
+                <blockquote class="space-y-3 text-[1.0625rem] leading-relaxed text-navy/85">
+                  {t.quote.map((p) => <p>“{p}”</p>)}
+                </blockquote>
+                <figcaption class="mt-4 text-[0.875rem]">
+                  <span class="font-semibold text-navy">{t.name}</span>
+                  {t.source && <span class="text-text"> · {t.source}</span>}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class:list={['section', reviews.length > 0 && 'bg-paper']}>
+    <div class="container-x">
+      <SectionHeading kicker="Where to see us" title={`Book with Dr. ${shortName} in <em>Surprise or Avondale</em>`} lead="Call the office nearest you and ask which days this doctor is in. No referral needed." />
+      <div class="mt-12"><Offices /></div>
+    </div>
+  </section>
+
+  <CtaBand title={`Request a visit with <em>Dr. ${shortName}</em>`} lead="Send a request and our team will call to confirm a time." />
+</Base>

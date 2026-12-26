@@ -2,21 +2,22 @@
   "order": 2,
   "name": "Scaling and Root Planing",
   "summary": "A non-surgical deep cleaning that removes plaque and tartar below the gumline so your gums can heal.",
+  "category": "Treating gum disease",
   "seo": {
-    "title": "Scaling and Root Planing (Deep Cleaning) | West Valley Periodontics",
-    "description": "Non-surgical deep cleaning for gum disease in Surprise and Avondale, AZ. Scaling and root planing removes plaque and tartar below the gumline so gums can heal."
+    "title": "Deep Cleaning (Scaling & Root Planing) | Surprise & Avondale, AZ",
+    "description": "Scaling and root planing, the non-surgical deep cleaning for gum disease, from periodontists in Surprise and Avondale, AZ, guided by the PerioView dental endoscope."
   },
   "hero": {
-    "title": "Scaling and Root Planing",
-    "lead": "A non-surgical deep cleaning that clears plaque, tartar and bacterial toxins from below the gumline, so your gums can reattach and heal.",
+    "title": "Scaling and Root Planing (Deep Cleaning)",
+    "lead": "Scaling and root planing, usually called a deep cleaning, is the standard first treatment for gum disease. It removes plaque and tartar from below the gumline and smooths the tooth roots so the gums can heal and reattach. At West Valley Periodontics in Surprise and Avondale, our team often uses the PerioView dental endoscope during deep cleanings to see the root surface magnified on a monitor and confirm it’s clean.",
     "image": "scalingHero"
   },
   "detail": {
     "title": "Restoring <em>gum health</em>, without surgery",
     "body": [
-      "Scaling and root planing is a non-surgical procedure for treating gum disease. Your hygienist or periodontist carefully removes plaque and tartar from above and below the gumline (scaling), then smooths the root surfaces of the teeth (root planing) to remove bacterial toxins and help the gum tissue heal.",
-      "Removing these irritants reduces gum inflammation, a hallmark of gum disease. It also helps shrink the pockets that form between the gums and teeth, where bacteria thrive and cause further damage.",
-      "Depending on how advanced the gum disease is and how much buildup there is, treatment may be spread over several visits. This lets us clean every affected area thoroughly and gives your gums the best chance to heal and reattach to the teeth."
+      "Scaling and root planing is a non-surgical procedure for treating <a href=\"/gum-disease\">gum disease</a>. Your hygienist or periodontist carefully removes plaque and tartar from above and below the gumline (scaling), then smooths the root surfaces of the teeth (root planing) to remove bacterial toxins and help the gum tissue heal.",
+      "Removing these irritants reduces gum inflammation. It also helps shrink the pockets that form between the gums and teeth, where bacteria thrive and cause further damage. With the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, we can see tartar on the root that would otherwise stay hidden.",
+      "Depending on how advanced the gum disease is and how much buildup there is, treatment may be spread over more than one visit. Afterward, most patients move to regular <a href=\"/periodontal-maintenance\">periodontal maintenance</a> cleanings. Deep cleanings are available at both our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
     ],
     "image": "toothModel"
   },
@@ -26,6 +27,65 @@
     "Reduces pocket depth",
     "One or more visits, depending on need"
   ],
+  "blocks": [
+    {
+      "id": "deep-vs-regular",
+      "title": "Deep cleaning vs. regular cleaning",
+      "table": {
+        "caption": "How a deep cleaning (scaling and root planing) differs from a regular cleaning",
+        "head": [
+          "",
+          "Regular cleaning",
+          "Deep cleaning (SRP)"
+        ],
+        "rows": [
+          [
+            "Who it’s for",
+            "Healthy gums, prevention",
+            "Gum disease with pockets and tartar below the gumline"
+          ],
+          [
+            "Where it cleans",
+            "Above and just below the gumline",
+            "Deep below the gumline, down to the root"
+          ],
+          [
+            "Numbing",
+            "Usually none",
+            "Local anesthetic for comfort"
+          ],
+          [
+            "Visits",
+            "One",
+            "One or more visits, by section of the mouth"
+          ],
+          [
+            "Follow-up",
+            "Regular check-ups and cleanings",
+            "Periodontal maintenance cleanings, usually every few months"
+          ]
+        ]
+      }
+    }
+  ],
+  "relatedSymptoms": [
+    "bleeding-gums",
+    "bad-breath"
+  ],
+  "relatedServices": [
+    "gum-disease",
+    "perioview-dental-endoscope",
+    "periodontal-maintenance"
+  ],
+  "medical": {
+    "type": "TherapeuticProcedure",
+    "name": "Scaling and root planing",
+    "alternateName": [
+      "Deep cleaning",
+      "SRP",
+      "Periodontal scaling"
+    ]
+  },
   "faqs": [
     {
       "q": "What is scaling and root planing (SRP), and how is it different from a regular cleaning?",
@@ -37,7 +97,7 @@
     },
     {
       "q": "Is scaling and root planing painful?",
-      "a": "Some sensitivity may occur during and after the procedure, but local anesthesia is often used to keep you comfortable. The goal is to clean thoroughly below the gumline without undue discomfort."
+      "a": "Some sensitivity may occur during and after the procedure, but local anesthesia is used to keep you comfortable. The goal is to clean thoroughly below the gumline without undue discomfort."
     },
     {
       "q": "How many sessions are needed?",
@@ -45,7 +105,15 @@
     },
     {
       "q": "What can I expect afterward, and how do I keep my gums healthy?",
-      "a": "You may notice slight gum sensitivity or mild discomfort, which can usually be managed with over-the-counter pain relievers. Follow your periodontist’s instructions: attend follow-up visits, brush and floss regularly, use any prescribed medication as directed, and keep up with regular cleanings to prevent gum disease from coming back."
+      "a": "You may notice slight gum sensitivity or mild discomfort, which can usually be managed with over-the-counter pain relievers. Follow your periodontist’s instructions: attend follow-up visits, brush and floss regularly, use any prescribed medication as directed, and keep up with periodontal maintenance cleanings to prevent gum disease from coming back."
+    },
+    {
+      "q": "Does insurance cover scaling and root planing?",
+      "a": "Most dental insurance plans cover a portion of scaling and root planing when gum disease is diagnosed. We verify your benefits and give you an estimate before treatment."
+    },
+    {
+      "q": "What happens after scaling and root planing?",
+      "a": "We re-check your gums after they’ve had time to heal. If the pockets have healed, you’ll move to periodontal maintenance cleanings. If some areas haven’t, we may recommend laser therapy or another treatment for those spots."
     }
   ]
 }

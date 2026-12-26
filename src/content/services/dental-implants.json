@@ -1,22 +1,23 @@
 {
-  "order": 6,
+  "order": 7,
   "name": "Dental Implants",
   "summary": "Durable, natural-looking replacements for missing teeth, anchored in the jawbone like a real root.",
+  "category": "Replacing teeth",
   "seo": {
-    "title": "Dental Implants in Surprise & Avondale, AZ | West Valley Periodontics",
-    "description": "Dental implants placed by periodontists in Surprise and Avondale, Arizona: a permanent, natural-looking way to replace one tooth, several teeth or a full arch."
+    "title": "Dental Implants in Surprise & Avondale, AZ | Placed by Periodontists",
+    "description": "Single-tooth, multiple-tooth and full-arch dental implants placed by periodontists in Surprise and Avondale, AZ. Process, cost, candidacy and financing explained."
   },
   "hero": {
     "title": "Dental Implants",
-    "lead": "A permanent, natural-looking way to replace one tooth, several teeth or a full arch, placed by specialists in gums and bone.",
+    "lead": "A dental implant is a small titanium post placed in the jawbone that replaces a missing tooth’s root and supports a crown, bridge or full set of teeth. At West Valley Periodontics in Surprise and Avondale, AZ, implants are planned and placed by periodontists, specialists in the gum and bone that implants depend on. Dr. Clark Chen is trained in both periodontics and prosthodontics (the specialty focused on replacing teeth), so the same practice understands both the surgery and the final result.",
     "image": "implantsHero"
   },
   "detail": {
     "title": "Rediscover the confidence <em>in your smile</em>",
     "body": [
-      "Dental implants are titanium posts placed in the jawbone to act as artificial tooth roots. Once they bond with the bone, they support crowns, bridges or a full set of teeth that look, feel and function like your own.",
-      "Compared with bridges or dentures, implants are a more permanent and stable solution. They don’t rely on neighboring teeth for support, and they help preserve the jawbone where a tooth has been lost.",
-      "As periodontists, our doctors specialize in the gums and bone that implants depend on. We plan each implant precisely and work closely with your general dentist on the final restoration."
+      "Once an implant bonds with the bone, it supports crowns, bridges or a full set of teeth that look, feel and function like your own. Compared with bridges or dentures, implants are a more permanent and stable solution: they don’t rely on neighboring teeth for support, and they help preserve the jawbone where a tooth has been lost.",
+      "As periodontists, <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> and <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> specialize in the gums and bone that implants depend on. We plan each implant precisely and work closely with your general dentist on the final restoration.",
+      "If <a href=\"/loose-teeth\">loose teeth</a> or advanced <a href=\"/gum-disease\">gum disease</a> mean several teeth can’t be saved, a full arch can be replaced with <a href=\"/all-on-four-implant-surgery\">All-on-Four dental implants</a>. Implant consultations are available at our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
     ],
     "image": "xrayConsult"
   },
@@ -26,6 +27,96 @@
     "Help preserve the jawbone",
     "Planned and placed by specialists"
   ],
+  "blocks": [
+    {
+      "id": "process",
+      "title": "The dental implant process, step by step",
+      "steps": [
+        {
+          "title": "Consultation and imaging",
+          "body": "An exam and X-rays to measure the bone and plan where the implant will go."
+        },
+        {
+          "title": "Bone grafting, if needed",
+          "body": "If bone has been lost where the tooth was, it may need to be rebuilt before or during implant placement."
+        },
+        {
+          "title": "Implant placement",
+          "body": "Usually done under local anesthesia, so you shouldn’t feel pain during the procedure."
+        },
+        {
+          "title": "Healing",
+          "body": "The implant bonds with the bone. This usually takes a few months."
+        },
+        {
+          "title": "Final tooth",
+          "body": "A permanent crown, bridge or full set of teeth is attached. We work with your general dentist on the final restoration."
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "title": "How much do dental implants cost?",
+      "body": [
+        "The cost of a dental implant depends on how many teeth are being replaced, whether you need bone grafting, and the type of final restoration. Many dental plans cover part of the cost, and we offer CareCredit and Lending Club financing with monthly payments. We’ll give you an exact written estimate at your consultation. See <a href=\"/insurance\">insurance and financing</a> for more."
+      ]
+    },
+    {
+      "id": "implants-vs-bridges-vs-dentures",
+      "title": "Implants vs. bridges vs. dentures",
+      "table": {
+        "caption": "How dental implants compare with bridges and removable dentures",
+        "head": [
+          "",
+          "Dental implant",
+          "Bridge",
+          "Removable denture"
+        ],
+        "rows": [
+          [
+            "Fixed in place",
+            "Yes",
+            "Yes",
+            "No"
+          ],
+          [
+            "Affects neighboring teeth",
+            "No",
+            "Yes, they are filed down",
+            "Clasps can wear teeth"
+          ],
+          [
+            "Preserves jawbone",
+            "Yes",
+            "No",
+            "No"
+          ],
+          [
+            "Typical lifespan",
+            "Many decades with good care",
+            "Often 10–15 years",
+            "Usually relined or replaced over time"
+          ]
+        ]
+      }
+    }
+  ],
+  "relatedSymptoms": [
+    "loose-teeth"
+  ],
+  "relatedServices": [
+    "all-on-four-implant-surgery",
+    "gum-disease",
+    "tissue-grafting"
+  ],
+  "reviewer": "clark-chen",
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Dental implant placement",
+    "alternateName": [
+      "Dental implants"
+    ]
+  },
   "faqs": [
     {
       "q": "What are dental implants, and how do they compare with other options?",
@@ -37,7 +128,27 @@
     },
     {
       "q": "What if I need to replace all of my teeth?",
-      "a": "All-On-Four implant surgery restores a full arch of teeth on just four implants. See our All-On-Four page to learn more."
+      "a": "All-on-Four restores a full arch of teeth on four implants. See our All-on-Four page to learn more."
+    },
+    {
+      "q": "Am I a candidate for dental implants?",
+      "a": "Most healthy adults who are missing teeth can get implants. You need enough jawbone (or be able to have a bone graft) and healthy gums. Smoking and uncontrolled diabetes can affect healing, and we’ll review your health history at your consultation."
+    },
+    {
+      "q": "Do dental implants hurt?",
+      "a": "Implant placement is done with local anesthesia, so you shouldn’t feel pain during the procedure. Most patients describe the recovery as easier than having a tooth pulled."
+    },
+    {
+      "q": "How long do dental implants last?",
+      "a": "With good home care and regular checkups, an implant can last for decades. The crown on top may need replacing after 10–15 years from normal wear."
+    },
+    {
+      "q": "Can I get implants if I’ve lost bone?",
+      "a": "Often, yes. Bone grafting can rebuild bone so an implant can be placed. We’ll assess your bone at your consultation."
+    },
+    {
+      "q": "Does insurance cover dental implants?",
+      "a": "Coverage varies. Some plans cover part of the implant or crown; others cover none. We verify your benefits and offer financing."
     }
   ]
 }

@@ -1,0 +1,139 @@
+---
+/**
+ * Symptom and guide pages (src/content/articles/<id>.json, kind "symptom" | "guide").
+ * Each page file in src/pages/ just renders <ArticlePage id="…" />.
+ */
+import { getEntry, getEntries } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import SectionHeading from './SectionHeading.astro';
+import Faq from './Faq.astro';
+import CtaBand from './CtaBand.astro';
+import Blocks from './Blocks.astro';
+import LinkList from './LinkList.astro';
+import MedicalReview from './MedicalReview.astro';
+import Offices from './Offices.astro';
+import { breadcrumbs, medicalWebPage } from '../lib/schema';
+import { ogImageFor } from '../lib/og';
+import { site, symptomLinks } from '../data/site';
+
+interface Props {
+  id: string;
+}
+const entry = await getEntry('articles', Astro.props.id);
+if (!entry) throw new Error(`Missing src/content/articles/${Astro.props.id}.json`);
+const a = entry.data;
+const path = `/${entry.id}`;
+const isSymptom = a.kind === 'symptom';
+
+const services = (await getEntries(a.services.map((id) => ({ collection: 'services' as const, id })))).map((s, i) => {
+  if (!s) throw new Error(`Article "${entry.id}": unknown service "${a.services[i]}"`);
+  return { href: `/${s.id}`, title: s.data.name, summary: s.data.summary };
+});
+const otherSymptoms = isSymptom ? symptomLinks.filter((l) => l.href !== path).map((l) => ({ href: l.href, title: l.label })) : [];
+
+const og = await ogImageFor(a.hero.image);
+const { approved, defaultReviewer, lastUpdated } = site.medicalReview;
+const crumbLabel = isSymptom ? 'Symptoms' : undefined;
+const schema = [
+  medicalWebPage({
+    path,
+    name: a.hero.title.replace(/<[^>]+>/g, ''),
+    description: a.seo.description,
+    lastReviewed: lastUpdated,
+    reviewer: approved ? (a.reviewer ?? defaultReviewer) : null,
+    about: a.medical,
+    image: og.src,
+  }),
+  breadcrumbs(crumbLabel ? [{ name: crumbLabel, path: '/what-is-a-periodontist' }, { name: a.name }] : [{ name: a.name }]),
+];
+---
+<Base title={a.seo.title} description={a.seo.description} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
+  <PageHero
+    kicker={a.hero.kicker}
+    title={a.hero.title}
+    lead={a.hero.lead}
+    image={a.hero.image}
+    crumbs={crumbLabel ? [{ label: crumbLabel, href: '/what-is-a-periodontist' }, { label: a.name }] : [{ label: a.name }]}
+  >
+    {a.kind !== 'location' && <MedicalReview reviewer={a.reviewer} class="hero-in mt-8 !text-white/70 [&_a]:!text-sky" />}
+  </PageHero>
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="min-w-0 lg:col-span-8">
+        <Blocks blocks={a.blocks} />
+      </div>
+      <aside class="lg:col-span-4">
+        <div class="space-y-10 lg:sticky lg:top-32">
+          <div class="on-dark bg-navy p-7 text-white">
+            <p class="kicker">Book a visit</p>
+            <p class="mt-3 font-display text-[1.5rem] leading-snug !text-white">No referral needed. Call the office nearest you.</p>
+            <ul class="mt-5 space-y-3">
+              {
+                site.offices.map((o) => (
+                  <li>
+                    <a href={o.phoneHref} class="group flex items-baseline justify-between gap-4 border-t border-white/15 pt-3">
+                      <span class="text-[0.8125rem] font-semibold uppercase tracking-[0.16em] text-sky">{o.name}</span>
+                      <span class="whitespace-nowrap font-display text-[1.25rem] text-white group-hover:underline">{o.phone}</span>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+            <a href="/contact-us" class="btn-light mt-6 w-full">Request an appointment</a>
+          </div>
+          {
+            otherSymptoms.length > 0 && (
+              <nav aria-labelledby="other-symptoms" class="border-t-2 border-navy pt-6">
+                <h2 id="other-symptoms" class="!font-sans text-[0.75rem] font-semibold uppercase tracking-[0.2em] !text-steel">Other symptoms</h2>
+                <ul class="mt-4 divide-y divide-line">
+                  {otherSymptoms.map((l) => (
+                    <li>
+                      <a href={l.href} class="block py-3 text-[0.9875rem] text-navy transition hover:text-royal">{l.title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )
+          }
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  {
+    services.length > 0 && (
+      <section class="section !pt-0">
+        <div class="container-x">
+          <SectionHeading kicker={isSymptom ? 'How we treat it' : 'Related treatments'} title={isSymptom ? 'Treatments that <em>can help</em>' : 'Learn about <em>our treatments</em>'} />
+          <LinkList items={services} columns={services.length >= 3 ? 3 : 2} class="mt-10" />
+        </div>
+      </section>
+    )
+  }
+
+  {
+    a.faqs.length > 0 && (
+      <section class="section bg-paper">
+        <div class="container-x grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-4">
+            <SectionHeading kicker="Frequently asked questions" title="Your <em>questions</em>" />
+          </div>
+          <div class="lg:col-span-8">
+            <Faq faqs={a.faqs} />
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section">
+    <div class="container-x">
+      <SectionHeading kicker="Two West Valley offices" title="Close to home in <em>Surprise and Avondale</em>" />
+      <div class="mt-12"><Offices /></div>
+    </div>
+  </section>
+
+  <CtaBand title="Talk to a <em>periodontist</em>" lead="Book an exam at either office. No referral needed." />
+</Base>

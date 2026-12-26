@@ -40,13 +40,13 @@ const jump = [
     <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
       <div class="lg:col-span-7">
         <SectionHeading kicker={welcome.kicker} title={welcome.title} />
-        <div class="prose-wvp mt-7 text-lg">{welcome.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg">{welcome.body.map((p) => <p set:html={p} />)}</div>
       </div>
       <aside class="lg:col-span-5">
         <div class="on-dark bg-navy p-8 text-white sm:p-10 lg:sticky lg:top-32">
           <p class="kicker">{periodontist.kicker}</p>
           <h2 class="mt-4 font-display text-[2rem] font-light leading-tight !text-white" set:html={periodontist.title} />
-          <div class="prose-wvp mt-5 text-[0.9875rem]">{periodontist.body.map((p) => <p>{p}</p>)}</div>
+          <div class="prose-wvp mt-5 text-[0.9875rem] [&_a]:!text-white [&_a]:!decoration-white/50">{periodontist.body.map((p) => <p set:html={p} />)}</div>
         </div>
       </aside>
     </div>
@@ -79,7 +79,7 @@ const jump = [
     <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
       <div class="lg:col-span-6">
         <SectionHeading kicker={forms.kicker} title={forms.title} />
-        <div class="prose-wvp mt-7 text-lg">{forms.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg">{forms.body.map((p) => <p set:html={p} />)}</div>
         <div class="mt-10 flex flex-wrap gap-3">
           {forms.cta && (
             <a href={forms.cta.href} target="_blank" rel="noopener" class="btn-primary">

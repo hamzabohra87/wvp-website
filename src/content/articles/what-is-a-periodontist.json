@@ -1,0 +1,127 @@
+{
+  "kind": "guide",
+  "order": 1,
+  "name": "What is a periodontist?",
+  "summary": "What periodontists do, how they’re trained and when to see one instead of your general dentist.",
+  "seo": {
+    "title": "What Is a Periodontist? | Surprise & Avondale, AZ",
+    "description": "What a periodontist does, how they’re trained, how they differ from a general dentist or oral surgeon, and when to see one. No referral needed."
+  },
+  "hero": {
+    "kicker": "Patient guide",
+    "title": "What Is a Periodontist, and When Should You See One?",
+    "lead": "A periodontist is a dentist who specializes in the gums and the bone that support the teeth. After dental school, periodontists complete three additional years of specialty training in preventing, diagnosing and treating gum disease, treating receding gums and placing dental implants. You don’t need a referral to see one: at West Valley Periodontics in Surprise and Avondale, AZ, you can call either office directly.",
+    "image": "periodontistHero"
+  },
+  "blocks": [
+    {
+      "title": "What does a periodontist do?",
+      "body": [
+        "Periodontists focus on the foundation of your smile: the gums, the jawbone and the tissues that hold each tooth in place. They manage conditions such as gingivitis, periodontitis and gum recession, and they place and care for dental implants.",
+        "Periodontics is one of the dental specialties recognized by the American Dental Association. The <a href=\"https://www.perio.org/\">American Academy of Periodontology</a> is the specialty’s professional organization."
+      ],
+      "bullets": [
+        "Diagnose and treat <a href=\"/gum-disease\">gum disease</a>, from early gingivitis to advanced periodontitis",
+        "Perform deep cleanings (<a href=\"/scaling-and-root-planing\">scaling and root planing</a>) and <a href=\"/periodontal-maintenance\">periodontal maintenance</a>",
+        "Treat deep pockets with <a href=\"/laser-gum-surgery\">laser gum surgery</a> and other gum procedures",
+        "Restore <a href=\"/receding-gums\">receding gums</a> with <a href=\"/tissue-grafting\">gum grafting</a>",
+        "Place <a href=\"/dental-implants\">dental implants</a> and <a href=\"/all-on-four-implant-surgery\">full-arch implants</a>, and treat problems around existing implants"
+      ]
+    },
+    {
+      "title": "How periodontists are trained",
+      "body": [
+        "Every periodontist is first a dentist. After dental school, they complete a three-year residency focused on the gums, bone and implants, learning surgical and non-surgical treatment of periodontal disease and implant placement.",
+        "At West Valley Periodontics, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> is a periodontist, and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> is trained in both periodontics and prosthodontics, the specialty focused on replacing teeth."
+      ]
+    },
+    {
+      "title": "Periodontist vs. general dentist vs. oral surgeon",
+      "table": {
+        "caption": "How a periodontist compares with a general dentist and an oral surgeon",
+        "head": [
+          "",
+          "General dentist",
+          "Periodontist",
+          "Oral surgeon"
+        ],
+        "rows": [
+          [
+            "Main focus",
+            "Overall dental health: check-ups, cleanings, fillings, crowns",
+            "The gums, supporting bone and dental implants",
+            "Surgery of the mouth, jaw and face"
+          ],
+          [
+            "Training after dental school",
+            "None required",
+            "Three-year specialty residency",
+            "Four-to-six-year surgical residency"
+          ],
+          [
+            "Typical reasons to visit",
+            "Routine care, cavities, early gingivitis",
+            "Gum disease, receding gums, loose teeth, implants",
+            "Wisdom teeth, jaw surgery, facial injuries"
+          ],
+          [
+            "Referral needed at our office?",
+            "—",
+            "No",
+            "—"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "Signs you should see a periodontist",
+      "body": [
+        "Your general dentist can treat early gingivitis. It’s time to see a periodontist if you notice:"
+      ],
+      "bullets": [
+        "Gums that bleed when you brush or floss for more than a couple of weeks (<a href=\"/bleeding-gums\">bleeding gums</a>)",
+        "Gums pulling back or teeth looking longer (<a href=\"/receding-gums\">receding gums</a>)",
+        "Loose or shifting teeth, or a change in your bite (<a href=\"/loose-teeth\">loose teeth</a>)",
+        "Bad breath or a bad taste that doesn’t go away (<a href=\"/bad-breath\">bad breath</a>)",
+        "Swollen, tender or painful gums (<a href=\"/gum-pain-and-swelling\">gum pain and swelling</a>)",
+        "Your dentist has mentioned “deep pockets,” bone loss or periodontitis",
+        "A missing or failing tooth you’d like to replace",
+        "Diabetes, pregnancy or another health condition that can make gum disease harder to control"
+      ]
+    },
+    {
+      "title": "Do I need a referral?",
+      "body": [
+        "No. You can book with West Valley Periodontics directly by calling our <a href=\"/surprise-az-periodontist\">Surprise office</a> at (623) 556-1294 or our <a href=\"/avondale-az-periodontist\">Avondale office</a> at (623) 935-0004. Many patients are referred by their dentist, and we welcome that too; either way, we keep your general dentist updated on your care.",
+        "Your first visit is a comprehensive exam of about 60 minutes. See <a href=\"/patient-information\">new patient information</a> for what to expect and our forms in English and Spanish."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "dental-implants",
+    "tissue-grafting"
+  ],
+  "faqs": [
+    {
+      "q": "Is a periodontist a real dentist?",
+      "a": "Yes. Every periodontist is a dentist who has completed three additional years of specialty training in the gums, supporting bone and dental implants."
+    },
+    {
+      "q": "Will I stop seeing my regular dentist?",
+      "a": "No. Most patients keep seeing their general dentist for check-ups and fillings, and many alternate cleanings between our office and their dentist. See <a href=\"/periodontal-maintenance\">periodontal maintenance</a>."
+    },
+    {
+      "q": "Do periodontists place dental implants?",
+      "a": "Yes. Placing implants is part of a periodontist’s specialty training, since implants depend on healthy gums and bone. Learn more about <a href=\"/dental-implants\">dental implants</a>."
+    },
+    {
+      "q": "Does insurance cover a visit to a periodontist?",
+      "a": "Many dental plans cover periodontal exams and treatment. We accept a wide range of plans, including Delta Dental, MetLife, Cigna and Aetna, and we’ll verify your benefits; see <a href=\"/insurance\">insurance and financing</a>."
+    },
+    {
+      "q": "Do I need a referral to see a periodontist?",
+      "a": "Not at West Valley Periodontics. Call our Surprise or Avondale office directly."
+    }
+  ]
+}

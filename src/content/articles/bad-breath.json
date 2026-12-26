@@ -1,0 +1,100 @@
+{
+  "kind": "symptom",
+  "order": 4,
+  "name": "Bad breath",
+  "summary": "Bad breath that doesn’t go away with brushing can be a sign of gum disease below the gumline.",
+  "seo": {
+    "title": "Bad Breath That Won’t Go Away? | Surprise & Avondale, AZ",
+    "description": "Chronic bad breath can be a sign of gum disease. Causes, what helps at home and when to see a periodontist in Surprise or Avondale, AZ."
+  },
+  "hero": {
+    "kicker": "Symptoms",
+    "title": "Bad Breath That Won’t Go Away: Could It Be Gum Disease?",
+    "lead": "Bad breath that lasts even with good brushing and flossing is often caused by bacteria trapped below the gumline, a common sign of gum disease. Other causes include a coated tongue, dry mouth, certain foods, tobacco and some health conditions. A periodontist can check whether your gums are the source. West Valley Periodontics sees patients with chronic bad breath at our Surprise and Avondale offices, with no referral needed.",
+    "image": "badBreathHero"
+  },
+  "blocks": [
+    {
+      "title": "Common causes of bad breath",
+      "body": [
+        "Most persistent bad breath starts in the mouth. Common causes include:"
+      ],
+      "bullets": [
+        "<a href=\"/gum-disease\">Gum disease</a>: bacteria in pockets between the gums and teeth",
+        "Plaque and food left on the tongue and between the teeth",
+        "Dry mouth, often from medications, mouth breathing or not drinking enough water",
+        "Tobacco use",
+        "Strong foods such as garlic and onions (this passes)",
+        "Tooth decay, an infected tooth or a poorly fitting appliance",
+        "Less often, sinus, throat, stomach or other health conditions"
+      ]
+    },
+    {
+      "title": "What you can do at home",
+      "body": [
+        "Brush twice a day for two minutes and floss daily, then clean your tongue with a brush or scraper, especially toward the back. Drink water through the day, and rinse after meals if you can’t brush.",
+        "Clean dentures, aligners or night guards every day. Mints and mouthwash mask odor for a short time but don’t treat the cause; if you need them all day, it’s time for a check-up.",
+        "Chewing sugar-free gum after meals gets saliva flowing, which naturally rinses the mouth. Cutting back on sugary drinks and snacks reduces the bacteria that feed on them. If dry mouth is a side effect of a medication, keep taking it and ask your doctor or pharmacist what might help."
+      ]
+    },
+    {
+      "title": "When to see a periodontist",
+      "body": [
+        "See a periodontist if bad breath or a bad taste lasts more than a couple of weeks despite good home care, or if it comes with <a href=\"/bleeding-gums\">bleeding gums</a>, <a href=\"/gum-pain-and-swelling\">swollen or tender gums</a>, <a href=\"/receding-gums\">receding gums</a> or <a href=\"/loose-teeth\">loose teeth</a>. These point to gum disease, which brushing alone can’t reach.",
+        "If your gums are healthy, we’ll tell you, and your dentist or doctor can look for other causes."
+      ]
+    },
+    {
+      "title": "When it’s an emergency",
+      "body": [
+        "Bad breath alone isn’t an emergency. A foul taste with pus, a painful swollen area of gum or a fever can mean an infection (abscess) and should be seen promptly: call us right away. For facial swelling with a fever, or any trouble swallowing or breathing, go to an emergency room or call 911."
+      ],
+      "tone": "alert"
+    },
+    {
+      "title": "How we treat bad breath caused by gum disease",
+      "body": [
+        "We measure the pockets around your teeth and look for areas where bacteria collect. If gum disease is the source, the usual treatment is <a href=\"/scaling-and-root-planing\">scaling and root planing</a>, a deep cleaning that removes the plaque and tartar below the gumline where odor-causing bacteria live. The <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> lets us see those root surfaces magnified on a monitor.",
+        "Deeper pockets may need <a href=\"/laser-gum-surgery\">laser gum therapy</a>, and regular <a href=\"/periodontal-maintenance\">periodontal maintenance</a> visits help keep things fresh long term."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "scaling-and-root-planing"
+  ],
+  "medical": {
+    "type": "MedicalSignOrSymptom",
+    "name": "Halitosis",
+    "alternateName": [
+      "Bad breath",
+      "Chronic bad breath"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can gum disease cause bad breath?",
+      "a": "Yes. Bacteria that collect in the pockets between the gums and teeth produce strong-smelling compounds. Bad breath that doesn’t improve with brushing is a common sign of gum disease."
+    },
+    {
+      "q": "Why doesn’t mouthwash fix my bad breath?",
+      "a": "Mouthwash freshens the mouth for a short time, but it can’t reach bacteria and tartar below the gumline. If that’s the source, a professional deep cleaning is needed."
+    },
+    {
+      "q": "Will a deep cleaning get rid of bad breath?",
+      "a": "When gum disease is the cause, many patients notice fresher breath after <a href=\"/scaling-and-root-planing\">scaling and root planing</a> and good home care. If another cause is involved, we’ll let you know."
+    },
+    {
+      "q": "How do I know if my breath is bad?",
+      "a": "It can be hard to tell yourself. A lasting bad taste, a coated tongue or comments from people close to you are common clues."
+    },
+    {
+      "q": "Can bad breath come from somewhere other than my mouth?",
+      "a": "Sometimes. Sinus and throat problems, acid reflux and some other health conditions can affect breath. If your gums and teeth are healthy, we’ll suggest checking with your doctor."
+    },
+    {
+      "q": "Do I need a referral?",
+      "a": "No. You can call our Surprise or Avondale office directly."
+    }
+  ]
+}

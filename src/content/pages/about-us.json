@@ -1,41 +1,84 @@
 {
   "seo": {
-    "title": "About West Valley Periodontics | Surprise & Avondale, Arizona",
-    "description": "For more than 24 years West Valley Periodontics has provided specialist gum care and dental implants to patients in Surprise, Avondale and the West Valley."
+    "title": "About West Valley Periodontics | Periodontists in Surprise & Avondale",
+    "description": "For more than 24 years, West Valley Periodontics has provided specialist gum care and dental implants in Surprise and Avondale, AZ. Meet our team and technology."
   },
   "hero": {
-    "kicker": "About West Valley Periodontics",
-    "title": "Caring for <em>your smile</em>",
-    "lead": "Specialist periodontal care for Avondale, Surprise and the West Valley.",
+    "kicker": "About us",
+    "title": "About West Valley Periodontics",
+    "lead": "Specialist gum care and dental implants for Surprise, Avondale and the West Valley.",
     "image": "aboutHero"
   },
   "sections": {
     "story": {
       "kicker": "Our practice",
-      "title": "Trusted, time and <em>time again</em>",
+      "title": "Trusted for more than <em>24 years</em>",
       "body": [
-        "The team at West Valley Periodontics has been dedicated to exceptional periodontal care for many years, serving smiles in Avondale and Surprise, Arizona.",
-        "Our patients return to us time and again because they trust our commitment to top-quality care that puts their oral health, comfort and financial considerations first."
+        "West Valley Periodontics has cared for patients in Arizona’s West Valley for more than 24 years. Today our two periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at offices in <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a>, treating <a href=\"/gum-disease\">gum disease</a>, <a href=\"/receding-gums\">receding gums</a> and <a href=\"/dental-implants\">missing teeth</a> with technology including <a href=\"/laser-gum-surgery\">laser gum therapy</a> and the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>.",
+        "Our patients return to us because they trust our commitment to care that puts their oral health, comfort and financial considerations first."
       ],
-      "bullets": [
-        "Patient-focused care",
-        "Warm and friendly staff",
-        "Advanced technology",
-        "Conservative, non-surgical options",
-        "Convenient West Valley locations",
-        "Extensive experience and specializations",
-        "Accommodating scheduling"
-      ],
-      "image": "aboutOffice"
+      "bullets": [],
+      "image": "aboutOffice",
+      "items": []
+    },
+    "glance": {
+      "kicker": "Practice at a glance",
+      "title": "The facts, <em>in one place</em>",
+      "items": [
+        {
+          "title": "Practice",
+          "body": "West Valley Periodontics"
+        },
+        {
+          "title": "Specialty",
+          "body": "Periodontics and dental implants"
+        },
+        {
+          "title": "Experience",
+          "body": "Serving the West Valley for more than 24 years"
+        },
+        {
+          "title": "Periodontists",
+          "body": "<a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> · <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> (periodontics and prosthodontics)"
+        },
+        {
+          "title": "Offices",
+          "body": "<a href=\"/surprise-az-periodontist\">Surprise</a>: 18731 N Reems Rd, Suite F-620, Surprise, AZ 85374 · <a href=\"/avondale-az-periodontist\">Avondale</a>: 13065 W McDowell Rd, Suite A101, Avondale, AZ 85392"
+        },
+        {
+          "title": "Hours",
+          "body": "Monday–Friday, 8 AM–4 PM"
+        },
+        {
+          "title": "Referral needed?",
+          "body": "No"
+        },
+        {
+          "title": "Technology",
+          "body": "PerioView dental endoscope, dental lasers"
+        },
+        {
+          "title": "Insurance",
+          "body": "A wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna (<a href=\"/insurance\">details</a>)"
+        },
+        {
+          "title": "Financing",
+          "body": "CareCredit, Lending Club"
+        },
+        {
+          "title": "New-patient forms",
+          "body": "English and Spanish (<a href=\"/patient-information#forms\">download</a>)"
+        }
+      ]
     },
     "difference": {
       "kicker": "Why choose us",
       "title": "The West Valley <em>difference</em>",
       "body": [
-        "Choosing West Valley Periodontics means choosing excellence in periodontal care. Our practice stands out for its dedication to patient-centered care, where every treatment is tailored to your specific oral health needs and goals.",
-        "Our experienced, skilled periodontists offer advanced treatments using state-of-the-art technology for the best possible outcomes and your comfort. Whether you need preventive care, gum disease treatment or dental implants, we provide comprehensive services to improve your oral health and restore the beauty and function of your smile."
+        "Every treatment at West Valley Periodontics is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants. Dr. Chen is also trained in prosthodontics, the specialty focused on replacing teeth.",
+        "We start with the least invasive option that will work. The PerioView endoscope lets us see and clean root surfaces below the gumline without incisions, and laser therapy means less bleeding and swelling than traditional gum surgery for many patients."
       ],
-      "image": "aboutGroup"
+      "image": "painlessCare"
     },
     "video": {
       "kicker": "West Valley Periodontics",
@@ -45,7 +88,10 @@
     "cta": {
       "title": "Trust us with <em>your smile</em>",
       "lead": "For exceptional care and a healthier, happier smile, start with a visit.",
-      "cta": { "label": "Request an appointment", "href": "/contact-us" }
+      "cta": {
+        "label": "Request an appointment",
+        "href": "/contact-us"
+      }
     }
   }
 }

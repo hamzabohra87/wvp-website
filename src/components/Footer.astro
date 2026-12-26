@@ -7,9 +7,13 @@ const year = new Date().getFullYear();
 const practiceLinks = [
   { label: 'About Us', href: '/about-us' },
   { label: 'Our Team', href: '/team' },
+  { label: 'Dr. Aziz Bohra', href: '/team/dr-aziz-bohra' },
+  { label: 'Dr. Clark Chen', href: '/team/dr-clark-chen' },
+  { label: 'What Is a Periodontist?', href: '/what-is-a-periodontist' },
   { label: 'Patient Information', href: '/patient-information' },
   { label: 'Insurance & Financing', href: '/insurance' },
   { label: 'Scheduling', href: '/scheduling' },
+  { label: 'For Referring Dentists', href: '/referring-dentists' },
   { label: 'Contact', href: '/contact-us' },
 ];
 ---
@@ -69,7 +73,7 @@ const practiceLinks = [
         {
           site.offices.map((o) => (
             <div>
-              <h2 class="font-display text-2xl !text-white">{o.name} office</h2>
+              <h2 class="font-display text-2xl !text-white"><a href={o.page} class="hover:underline">{o.name} office</a></h2>
               <address class="mt-2 text-[0.9375rem] not-italic leading-relaxed">
                 {o.street}, {o.suite}
                 <br />
@@ -100,7 +104,13 @@ const practiceLinks = [
     </div>
 
     <div class="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-[0.8125rem] text-white/65 sm:flex-row sm:items-center sm:justify-between">
-      <p>© {year} West Valley Periodontics. All rights reserved.</p>
+      <div class="space-y-1">
+        <p>
+          Serving <a href="/surprise-az-periodontist" class="underline-offset-4 hover:text-white hover:underline">Surprise</a>,{' '}
+          <a href="/avondale-az-periodontist" class="underline-offset-4 hover:text-white hover:underline">Avondale</a> and communities across Arizona’s West Valley.
+        </p>
+        <p>© {year} West Valley Periodontics. All rights reserved.</p>
+      </div>
       <ul class="flex flex-wrap gap-x-6 gap-y-2">
         <li><a href="/privacy" class="hover:text-white">Privacy Policy</a></li>
         <li><a href="/terms" class="hover:text-white">Terms of Use</a></li>

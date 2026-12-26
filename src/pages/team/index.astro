@@ -1,11 +1,11 @@
 ---
-import Base from '../layouts/Base.astro';
-import PageHero from '../components/PageHero.astro';
-import SectionHeading from '../components/SectionHeading.astro';
-import DoctorCards from '../components/DoctorCards.astro';
-import VideoCard from '../components/VideoCard.astro';
-import CtaBand from '../components/CtaBand.astro';
-import { getPage, section } from '../lib/content';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import DoctorCards from '../../components/DoctorCards.astro';
+import VideoCard from '../../components/VideoCard.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { getPage, section } from '../../lib/content';
 
 const page = await getPage('team');
 const doctors = section(page, 'doctors');
@@ -27,7 +27,7 @@ const cta = section(page, 'cta');
     <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
       <div class="lg:col-span-5">
         <SectionHeading kicker={staff.kicker} title={staff.title} />
-        <div class="prose-wvp mt-7 text-lg">{staff.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg">{staff.body.map((p) => <p set:html={p} />)}</div>
       </div>
       <div class="lg:col-span-7">
         <VideoCard youtubeId={video.video!} title="Committed to a healthier smile" poster="homeHero" />

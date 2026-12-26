@@ -1,0 +1,87 @@
+{
+  "kind": "location",
+  "office": "avondale",
+  "order": 2,
+  "name": "Avondale office",
+  "summary": "Our Avondale office at 13065 W McDowell Rd, Suite A101, serving the southwest Valley.",
+  "seo": {
+    "title": "Periodontist in Avondale, AZ | West Valley Periodontics",
+    "description": "West Valley Periodontics’ Avondale office at 13065 W McDowell Rd treats gum disease and replaces missing teeth. Near Goodyear, Litchfield Park and Tolleson."
+  },
+  "hero": {
+    "kicker": "Our Avondale office",
+    "title": "Periodontist in Avondale, AZ",
+    "lead": "West Valley Periodontics’ Avondale office, at 13065 W McDowell Rd, Suite A101, is a specialist periodontal and dental implant practice close to Goodyear, Litchfield Park, Tolleson, Buckeye and west Phoenix. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. No referral is needed: call (623) 935-0004.",
+    "image": "avondaleHero"
+  },
+  "blocks": [
+    {
+      "title": "Replacing missing teeth in Avondale",
+      "body": [
+        "If you’re living with a gap, a failing tooth or dentures that don’t feel secure, a periodontist is a good place to start: implants depend on healthy gums and bone, which is exactly what periodontists are trained in. <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> is trained in both periodontics and prosthodontics, the specialty focused on replacing teeth, so our practice understands both the surgery and the final result.",
+        "We’ll check your gums and bone, explain whether an implant, several implants or a full arch is right for you, and give you a written estimate. Learn about <a href=\"/dental-implants\">dental implants</a> and <a href=\"/all-on-four-implant-surgery\">All-on-4 full-arch implants</a>."
+      ]
+    },
+    {
+      "title": "Gum care at our Avondale office",
+      "bullets": [
+        "<a href=\"/gum-disease\">Gum disease treatment</a> for <a href=\"/bleeding-gums\">bleeding</a>, <a href=\"/gum-pain-and-swelling\">swollen</a> or <a href=\"/receding-gums\">receding</a> gums",
+        "<a href=\"/scaling-and-root-planing\">Scaling and root planing (deep cleaning)</a>",
+        "<a href=\"/perioview-dental-endoscope\">PerioView endoscope-guided treatment</a> that lets us see below the gumline without incisions",
+        "<a href=\"/laser-gum-surgery\">Laser gum surgery</a> for pockets that don’t heal with deep cleaning alone",
+        "<a href=\"/tissue-grafting\">Gum grafting</a> to cover exposed roots",
+        "<a href=\"/periodontal-maintenance\">Periodontal maintenance</a> visits, which many patients alternate with their general dentist"
+      ]
+    },
+    {
+      "title": "What to expect when you visit",
+      "body": [
+        "Your first appointment is a comprehensive periodontal exam of about 60 minutes: a review of your health history, gum measurements, X-rays if needed and a clear explanation of what we find. Nothing is done without your agreement, and we’ll go over costs and insurance before treatment.",
+        "Save time by completing your new-patient forms in advance, online or as a printable form in English or Spanish, from <a href=\"/patient-information#forms\">patient information</a>. Nervous about treatment? Tell us, and read about our <a href=\"/painless-gum-surgery\">comfort-focused care</a>."
+      ]
+    },
+    {
+      "title": "Serving the southwest Valley",
+      "body": [
+        "The Avondale office is on W McDowell Rd in Avondale, close to Goodyear, Litchfield Park, Tolleson, Buckeye and west Phoenix. If you live or work in the northwest Valley, our <a href=\"/surprise-az-periodontist\">Surprise office</a> may be closer.",
+        "Use the Directions link on this page for turn-by-turn directions from your location."
+      ]
+    },
+    {
+      "title": "Insurance and financing",
+      "body": [
+        "We accept a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna, and we file your claims electronically. For costs not covered by insurance, CareCredit and Lending Club financing are available. <a href=\"/insurance\">See insurance and financing</a>."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "scaling-and-root-planing",
+    "laser-gum-surgery",
+    "perioview-dental-endoscope",
+    "dental-implants",
+    "tissue-grafting"
+  ],
+  "faqs": [
+    {
+      "q": "Is there a periodontist in Goodyear?",
+      "a": "Our Avondale office at 13065 W McDowell Rd, Suite A101, Avondale, AZ 85392 is close to Goodyear. Call (623) 935-0004; no referral is needed."
+    },
+    {
+      "q": "Is there a periodontist near Litchfield Park, Tolleson or Buckeye?",
+      "a": "Yes. West Valley Periodontics’ Avondale office is close to Litchfield Park, Tolleson and Buckeye. Call (623) 935-0004 to book."
+    },
+    {
+      "q": "Can I get dental implants at the Avondale office?",
+      "a": "Yes. Our periodontists plan and place dental implants, from a single tooth to a full arch. Start with a consultation; see <a href=\"/dental-implants\">dental implants</a>."
+    },
+    {
+      "q": "Can I choose which doctor I see?",
+      "a": "Yes. Our periodontists are Dr. Aziz Bohra and Dr. Clark Chen. Ask when you call (623) 935-0004 and we’ll find a time with the doctor you prefer."
+    },
+    {
+      "q": "What are the Avondale office hours?",
+      "a": "Monday through Friday, 8 AM to 4 PM. We’re closed on weekends."
+    }
+  ]
+}

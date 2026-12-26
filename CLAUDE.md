@@ -8,6 +8,7 @@ This file is read automatically by Claude Code. It explains how the website work
 - Built with **Astro 7 + Tailwind CSS 4**, hosted on **Cloudflare Workers** (free plan). Every page is static HTML; the only server code is the appointment form handler `POST /api/contact` (`src/pages/api/contact.ts`), which emails the practice through **Resend**.
 - There is **no CMS**. All text, lists and photos live in plain files in this repo (table below).
 - **Brand colors are fixed** (taken from the previous site and the logo). Do not rebrand: keep navy `#131A2D`, royal blue `#2E4392`, logo green `#4B7737`.
+- **Main goal: visibility to new patients** in Google and AI assistants (ChatGPT, Gemini, Claude, Perplexity). Every page leads with a plain, answer-first paragraph that names the practice, the cities and the doctors; one H1 per page containing its keyword; structured data (JSON-LD) from `src/lib/schema.ts`. **Never publish a guessed fact** (prices, founding year, laser brand, sedation types, which doctor works at which office…): AI tools repeat what the site says.
 - Page URLs are the **same as the old WordPress site** (e.g. `/laser-gum-surgery`, `/about-us`, `/contact-us`) so Google rankings carry over. Don't rename a page URL without adding a 301 in `public/_redirects`.
 
 ## How to make a change (always follow this)
@@ -26,10 +27,15 @@ This file is read automatically by Claude Code. It explains how the website work
 |---|---|
 | Phones, addresses, hours, **practice email**, social links, online-forms link, menus | `src/data/site.ts` |
 | Page text (SEO title/description, banner, every section, FAQs) | `src/content/pages/<page>.json`: home, services, about-us, team, patient-information, insurance, scheduling, contact-us |
-| Each service page (URL = file name) | `src/content/services/<url>.json` (8 files) |
+| Each service page (URL = file name) | `src/content/services/<url>.json` (9 files; `category` groups them on /services) |
+| Symptom pages, office (location) pages, guides | `src/content/articles/<url>.json` (`kind`: symptom / location / guide) + a 4-line page file in `src/pages/<url>.astro` |
+| Doctor profile pages `/team/dr-<id>` | `src/content/doctors.json` → `src/pages/team/[doctor].astro` |
+| Structured data (Google/AI) | `src/lib/schema.ts` (organization, both offices, pages, breadcrumbs); doctors' Person data in `doctors.json` → `schema` |
+| "Medically reviewed by" switch | `medicalReview` in `src/data/site.ts` |
+| robots.txt / llms.txt | `public/robots.txt` (AI search crawlers allowed) / `src/pages/llms.txt.ts` (generated) |
 | Doctors (name, credentials, bio, photo) | `src/content/doctors.json` |
 | Patient reviews | `src/content/testimonials.json` |
-| Animated numbers (24+ years, 2 offices) | `src/content/stats.json` |
+| Animated numbers (24+ years, 2 offices, no referral) | `src/content/stats.json` |
 | Insurance logos | `src/content/logos.json` + `public/images/logos/` |
 | **Every photo slot** (which image + alt text) | `src/data/images.ts` (see `IMAGES.md`) |
 | Photo files | `src/assets/images/` (optimized automatically at build) |
@@ -40,7 +46,7 @@ This file is read automatically by Claude Code. It explains how the website work
 | Colors and fonts | `src/styles/global.css` (`@theme` block) |
 | Privacy / Terms / Accessibility | `src/pages/privacy.astro`, `terms.astro`, `accessibility.astro` |
 
-Content JSON is validated by `src/content.config.ts`; a missing field or broken JSON fails the build with a clear message (and therefore never goes live). Headings may contain `<em>…</em>` for the italic blue accent words, and `<br>` for a line break.
+Content JSON is validated by `src/content.config.ts`; a missing field or broken JSON fails the build with a clear message (and therefore never goes live). Headings may contain `<em>…</em>` for the italic blue accent words, and `<br>` for a line break. Paragraphs, bullets and FAQ answers may contain internal links (`<a href="/gum-disease">gum disease</a>`): link related treatments, symptoms, doctors and both office pages, since internal links help search and AI tools understand the site.
 
 ## Common requests
 
@@ -54,15 +60,21 @@ Edit `src/data/site.ts` (`offices` / `hours`). The header bar, footer, office ca
 Edit `src/content/doctors.json` (`order` controls position). Add the portrait (portrait 2:3, ~1200 px tall, JPEG) to `src/assets/images/`, register a slot in `src/data/images.ts`, and set `"image"` to that slot. **When a doctor leaves**, also search the whole repo for their name (`grep -ri "<last name>" src`), e.g. patient-information text ("Dr. Bohra or Dr. Chen") and reviews that name them, and check photos that show them (`IMAGES.md`).
 
 ### Edit a service page / add a service
-Edit `src/content/services/<url>.json`. To add a service: copy an existing file with a new kebab-case name (that becomes the URL), set `order`, and add it to `serviceLinks` in `src/data/site.ts` (menus + footer).
+Edit `src/content/services/<url>.json`. `hero.title` + "in Surprise & Avondale, AZ" is the H1; `hero.lead` is the answer-first opening paragraph; `blocks` are extra H2 sections (text, bullets, steps or a comparison table); `relatedSymptoms`/`relatedServices` add links. To add a service: copy an existing file with a new kebab-case name (that becomes the URL), set `order` and `category`, and add it to `serviceLinks` in `src/data/site.ts` (menus, footer, schema).
+
+### Add a symptom, guide or office page
+Copy a file in `src/content/articles/` (new kebab-case name = URL), then copy a matching 4-line file in `src/pages/` (e.g. `bad-breath.astro`) and change the id. Add symptoms to `symptomLinks` in `site.ts`.
+
+### Turn on "Medically reviewed by"
+Only after Dr. Bohra/Dr. Chen have actually read the treatment and symptom pages: set `medicalReview.approved: true` in `src/data/site.ts` (implant pages name Dr. Chen via `reviewer`). Update `lastUpdated` when medical pages change.
 
 ### Add a review
-Add an entry to `src/content/testimonials.json`. The lowest `order` is shown large. Only use real reviews, with the patient's permission; first names or "Patient" only.
+Add an entry to `src/content/testimonials.json`. The lowest `order` is shown large. Only use real reviews, with the patient's permission; first name and last initial at most. Add `"mentions": ["aziz-bohra"]` to also show it on that doctor's page. Don't add star-rating schema for these reviews.
 
 ### Replace a photo
 1. Find the slot in `IMAGES.md` / `src/data/images.ts`.
 2. Prepare the file: fix rotation, JPEG quality ~84, long side **2400 px** for page banners (`*Hero`) or **1600 px** for others. Convert iPhone HEIC with `pillow-heif`.
-3. Save in `src/assets/images/` (kebab-case name), import it in `images.ts`, point the slot at it, write a real `alt` (banners keep `alt: ''`). Adjust `position` (CSS object-position) if the subject is cropped.
+3. Save in `src/assets/images/` (kebab-case name), import it in `images.ts`, point the slot at it, write a real, descriptive `alt` (banners too: it helps image search). Adjust `position` (CSS object-position) if the subject is cropped. Each treatment/symptom/doctor page's social-share image is generated from its banner automatically.
 4. **Real photos only**, no AI-generated images or graphics with baked-in text. Remove unused files. Update `IMAGES.md`.
 
 ### Change the appointment form
@@ -86,7 +98,10 @@ Fields are defined in `src/lib/contact.ts` (validation), `src/components/Contact
 - **Staff photo** (`team-bohra-staff.jpg`) is cropped to Dr. Bohra and three team members on purpose: a former team member was cropped out. Don't restore the wider original.
 - **Treatment-room photo** (`office-operatory.jpg`) is cropped to hide the gas tank and hoses on the left.
 - **Removed at the practice's request:** the "Proud members of" association logo banner, and the "2,500+ patients each month" stat.
-- **Dr. Bohra's bio** is the humorous one from the old site, kept on purpose at the practice's request.
-- **Placeholder photo:** `aboutGroup` (group photo of the current doctors, Dr. Bohra and Dr. Chen) on the About page.
+- **Dr. Bohra's bio:** his profile page leads with a factual intro (DDS, MS; periodontist; co-founder of PerioView, a confirmed fact from the PerioView site). The humorous old-site story is kept at the practice's request, but only as a collapsed "Just for fun: the legend of Dr. Bohra" section clearly labelled as not a biography. Still needed for a full factual bio: his dental school, specialty program and years.
+- **Visibility spec (Dec 2026) done**, except items needing practice confirmation: founding year, price ranges, laser brand/protocol (LANAP?), sedation options, 3D imaging, which doctor is at which office/days, Spanish-speaking staff, in-network vs out-of-network wording, Medicare/AHCCCS, office landmarks/parking, video transcripts, extra pages (bone grafting, extractions, crown lengthening, peri-implantitis, /es).
+- **"Medically reviewed by"** is switched **off** (`medicalReview.approved: false`) until the doctors have read the medical pages; pages show "Written by the periodontal team · Last updated" instead.
+- **Reviews:** the "open heart surgery" joke review was removed (an AI could read it literally). Reviewer names are shown as on the old site (Cristina A., Margaret).
+- **Group photo wanted:** `aboutGroup` slot (Dr. Bohra and Dr. Chen together) is not shown anywhere until a real photo arrives; the About page uses the team photo instead.
 - **Dental Implants page** text was rewritten from implant content elsewhere on the old site, because the old page was broken (redirect loop).
 - Cancellation notice standardized to **48 hours** (the old site said 24 in one place and 48 in another).

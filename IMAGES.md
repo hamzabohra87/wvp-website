@@ -20,7 +20,13 @@ All photos currently come from the old westvalleyperio.com. None show Dr. Katie 
 | `allOnFourHero` / `allOnFourModel` | All-On-Four | `all-on-four-model.jpg` | 940 px wide |
 | `graftingHero` / `healthyGums` | Tissue Grafting | `healthy-gums.jpg` | 940 px wide |
 | `aboutOffice` | About "Our practice", Home & About video posters, Laser page | `office-operatory.jpg` | Cropped to hide the gas tank and hoses |
-| **`aboutGroup`** | About "The West Valley difference" | **placeholder** | Wanted: group photo of Dr. Bohra and Dr. Chen (portrait 4:5) |
+| **`aboutGroup`** | Not shown yet | **placeholder** | Wanted: group photo of Dr. Bohra and Dr. Chen (portrait 4:5). When it arrives, set the About page `difference.image` to `aboutGroup` |
 | `drBohra` / `drChen` | Home + Team portraits | `dr-*.jpg` | 2:3 portraits |
 
 Logos: `public/images/logos/` (insurance: Delta Dental, MetLife, Cigna, Aetna). Brand artwork: `src/assets/brand/` (`wvp-mark.png` = the diamond used in the header/footer; `wvp-logo.png` = the original full logo, kept for reference).
+
+## Banners for symptom, office and guide pages
+
+`bleedingGumsHero`, `recedingGumsHero`, `looseTeethHero`, `badBreathHero`, `gumPainHero`, `periodontistHero`, `referringHero`, `surpriseHero`, `avondaleHero`, `maintenanceHero` reuse the photos above. Real photos of each office (outside, front desk, a treatment room) would make the Surprise and Avondale pages stronger: send them and point `surpriseHero` / `avondaleHero` at them.
+
+All banners now have descriptive alt text (it helps image search and AI tools), and each treatment, symptom, office and doctor page gets its own 1200×630 social-share image cut from its banner at build time.

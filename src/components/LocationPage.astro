@@ -1,0 +1,99 @@
+---
+/** Office (location) pages: src/content/articles/<id>.json with kind "location". */
+import { getEntry, getEntries } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import SectionHeading from './SectionHeading.astro';
+import Faq from './Faq.astro';
+import CtaBand from './CtaBand.astro';
+import Blocks from './Blocks.astro';
+import LinkList from './LinkList.astro';
+import Offices from './Offices.astro';
+import DoctorCards from './DoctorCards.astro';
+import { abs, breadcrumbs, ids } from '../lib/schema';
+import { ogImageFor } from '../lib/og';
+import { site } from '../data/site';
+
+interface Props {
+  id: string;
+}
+const entry = await getEntry('articles', Astro.props.id);
+if (!entry || entry.data.kind !== 'location' || !entry.data.office) throw new Error(`${Astro.props.id} must be a location article with an office`);
+const a = entry.data;
+const office = site.offices.find((o) => o.id === a.office)!;
+const other = site.offices.find((o) => o.id !== a.office)!;
+const path = `/${entry.id}`;
+
+const services = (await getEntries(a.services.map((id) => ({ collection: 'services' as const, id })))).map((s, i) => {
+  if (!s) throw new Error(`Location "${entry.id}": unknown service "${a.services[i]}"`);
+  return { href: `/${s.id}`, title: s.data.name, summary: s.data.summary };
+});
+const og = await ogImageFor(a.hero.image);
+const schema = [
+  {
+    '@type': 'WebPage',
+    '@id': ids.webpage(path),
+    url: abs(path),
+    name: a.seo.title,
+    description: a.seo.description,
+    about: { '@id': ids.location(office) },
+    publisher: { '@id': ids.org },
+  },
+  breadcrumbs([{ name: 'About Us', path: '/about-us' }, { name: a.name }]),
+];
+---
+<Base title={a.seo.title} description={a.seo.description} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
+  <PageHero kicker={a.hero.kicker} title={a.hero.title} lead={a.hero.lead} image={a.hero.image} crumbs={[{ label: 'About Us', href: '/about-us' }, { label: a.name }]} />
+
+  <section class="section">
+    <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
+      <div class="min-w-0 lg:col-span-7">
+        <Blocks blocks={a.blocks} />
+      </div>
+      <aside class="lg:col-span-5">
+        <div class="space-y-6 lg:sticky lg:top-32">
+          <Offices only={office.id} hidePageLink headingLevel="h2" />
+          <p class="prose-inline text-[0.9375rem] text-text">
+            Closer to {other.city}? Visit our <a href={other.page}>{other.name} office</a> at {other.street}, or call {other.phone}.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section bg-paper">
+    <div class="container-x">
+      <SectionHeading kicker="Our periodontists" title="Meet <em>our periodontists</em>" lead={`To book with a specific doctor, call ${office.phone} and ask which days they’re in ${office.city}.`} />
+      <div class="mt-14"><DoctorCards /></div>
+    </div>
+  </section>
+
+  {
+    services.length > 0 && (
+      <section class="section">
+        <div class="container-x">
+          <SectionHeading kicker="Treatments" title={`Care we provide in <em>${office.city}</em>`} />
+          <LinkList items={services} columns={3} class="mt-10" />
+          <a href="/services" class="link-arrow mt-8">All services</a>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    a.faqs.length > 0 && (
+      <section class="section bg-paper">
+        <div class="container-x grid gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-4">
+            <SectionHeading kicker="Frequently asked questions" title={`Our ${office.name} <em>office</em>`} />
+          </div>
+          <div class="lg:col-span-8">
+            <Faq faqs={a.faqs} />
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <CtaBand title={`See a periodontist in <em>${office.city}</em>`} lead={`Call ${office.phone} or send a request. No referral needed.`} />
+</Base>

@@ -1,0 +1,103 @@
+{
+  "kind": "location",
+  "office": "surprise",
+  "order": 1,
+  "name": "Surprise office",
+  "summary": "Our Surprise office at 18731 N Reems Rd, Suite F-620, serving the northwest Valley.",
+  "seo": {
+    "title": "Periodontist in Surprise, AZ | West Valley Periodontics",
+    "description": "West Valley Periodontics’ Surprise office at 18731 N Reems Rd treats gum disease, receding gums and missing teeth. Near Sun City, Sun City West and El Mirage."
+  },
+  "hero": {
+    "kicker": "Our Surprise office",
+    "title": "Periodontist in Surprise, AZ",
+    "lead": "West Valley Periodontics’ Surprise office, at 18731 N Reems Rd, Suite F-620, is a specialist periodontal and dental implant practice close to Sun City, Sun City West, El Mirage and Waddell. Our periodontists treat gum disease, receding gums and missing teeth here Monday through Friday, 8 AM to 4 PM. No referral is needed: call (623) 556-1294.",
+    "image": "surpriseHero"
+  },
+  "blocks": [
+    {
+      "title": "Gum and implant care in Surprise",
+      "body": [
+        "Our Surprise office offers the full range of care West Valley Periodontics provides, from a first check of <a href=\"/bleeding-gums\">bleeding gums</a> to complete implant treatment. Many patients come to us after their dentist mentions deep pockets or bone loss; others simply call because something doesn’t feel right."
+      ],
+      "bullets": [
+        "<a href=\"/gum-disease\">Gum disease treatment</a>, from early gingivitis to advanced periodontitis",
+        "<a href=\"/scaling-and-root-planing\">Deep cleaning (scaling and root planing)</a>, often guided by the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>",
+        "<a href=\"/laser-gum-surgery\">Laser gum surgery</a> and <a href=\"/painless-gum-surgery\">comfort-focused gum treatment</a>",
+        "<a href=\"/tissue-grafting\">Gum grafting</a> for <a href=\"/receding-gums\">receding gums</a>",
+        "<a href=\"/dental-implants\">Dental implants</a> and <a href=\"/all-on-four-implant-surgery\">All-on-4 full-arch implants</a>",
+        "<a href=\"/periodontal-maintenance\">Periodontal maintenance</a> to keep gum disease under control"
+      ]
+    },
+    {
+      "title": "Seeing the root, not guessing",
+      "body": [
+        "Treatment rooms at West Valley Periodontics are equipped with the PerioView dental endoscope, a tiny camera that shows the tooth root below the gumline magnified on a monitor. It helps our periodontists find tartar and bacteria that can’t be seen in a normal exam, clean more thoroughly and, in many cases, treat gum disease without traditional gum surgery. You can watch on the screen too. <a href=\"/perioview-dental-endoscope\">How PerioView works</a>."
+      ]
+    },
+    {
+      "title": "Your first visit",
+      "steps": [
+        {
+          "title": "Call or request a time",
+          "body": "Call (623) 556-1294 or <a href=\"/contact-us\">request an appointment online</a>. To see a specific doctor, just ask when you call."
+        },
+        {
+          "title": "Fill in your forms",
+          "body": "Complete your new-patient forms online or print them in English or Spanish from <a href=\"/patient-information#forms\">patient information</a>."
+        },
+        {
+          "title": "Comprehensive exam",
+          "body": "Allow about 60 minutes. We review your health history, measure your gums, take X-rays if needed and explain what we find."
+        },
+        {
+          "title": "A clear plan",
+          "body": "We talk through your options, verify your insurance benefits and give you a written estimate before any treatment."
+        }
+      ]
+    },
+    {
+      "title": "Close to home in the northwest Valley",
+      "body": [
+        "The Surprise office sits on N Reems Rd in Surprise, close to Sun City, Sun City West, El Mirage and Waddell. If the Avondale side of the Valley is easier for you, our <a href=\"/avondale-az-periodontist\">Avondale office</a> is on W McDowell Rd.",
+        "Use the Directions link on this page for turn-by-turn directions from wherever you are."
+      ]
+    },
+    {
+      "title": "Insurance and financing",
+      "body": [
+        "We accept a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna, and we file claims for you. CareCredit and Lending Club financing are also available. <a href=\"/insurance\">See insurance and financing</a>."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "scaling-and-root-planing",
+    "laser-gum-surgery",
+    "perioview-dental-endoscope",
+    "dental-implants",
+    "tissue-grafting"
+  ],
+  "faqs": [
+    {
+      "q": "Is there a periodontist near Sun City West?",
+      "a": "Yes. Our Surprise office at 18731 N Reems Rd, Suite F-620, Surprise, AZ 85374 is close to Sun City West. Call (623) 556-1294; no referral is needed."
+    },
+    {
+      "q": "Is there a periodontist near Sun City or El Mirage?",
+      "a": "Yes. West Valley Periodontics’ Surprise office is close to Sun City and El Mirage. Call (623) 556-1294 to book."
+    },
+    {
+      "q": "Which doctors see patients in Surprise?",
+      "a": "Our periodontists are <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and Dr. Clark Chen. If you’d like to see a specific doctor, ask when you call (623) 556-1294 and we’ll find a time."
+    },
+    {
+      "q": "What are the Surprise office hours?",
+      "a": "Monday through Friday, 8 AM to 4 PM. We’re closed on weekends."
+    },
+    {
+      "q": "Do I need a referral from my dentist?",
+      "a": "No. You can call our Surprise office directly at (623) 556-1294. We’ll keep your general dentist updated on your care."
+    }
+  ]
+}

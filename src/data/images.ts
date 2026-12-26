@@ -5,7 +5,7 @@
  * for that slot. Update the alt text so it describes the new photo. See IMAGES.md.
  *
  * Content files (src/content/**) refer to slots by their key, e.g. "homeHero".
- * Banner slots (*Hero) sit behind or beside page titles; their alt text is '' on purpose.
+ * Banner slots (*Hero) sit beside page titles. They have descriptive alt text (helps image search and AI tools).
  */
 import type { ImageMetadata } from 'astro';
 
@@ -39,22 +39,34 @@ export const images = {
   homeIntro: { src: assistantEndoscope, alt: 'A West Valley Periodontics team member treating a patient while watching the PerioView endoscope monitor' },
   homeTechnology: { src: operatoryPerioview, alt: 'A West Valley Periodontics treatment room with the PerioView dental endoscope beside the chair' },
 
-  // ---- Inner page banners (decorative)
-  aboutHero: { src: officeOperatory, alt: '', position: '60% center' },
-  teamHero: { src: teamBohraStaff, alt: '', position: '35% 30%' },
-  servicesHero: { src: toothModelTray, alt: '', position: '70% center' },
-  patientHero: { src: xrayConsult, alt: '', position: '70% center' },
-  insuranceHero: { src: officeOperatory, alt: '', position: '40% center' },
-  schedulingHero: { src: operatoryPerioview, alt: '', position: '60% center' },
-  contactHero: { src: assistantEndoscope, alt: '', position: '50% center' },
-  gumDiseaseHero: { src: gumExam, alt: '', position: '35% center' },
-  scalingHero: { src: scalingTreatment, alt: '', position: '50% 40%' },
-  laserHero: { src: assistantEndoscope, alt: '', position: '45% center' },
-  painlessHero: { src: teamBohraStaff, alt: '', position: '30% 30%' },
-  perioviewHero: { src: operatoryPerioview, alt: '', position: '50% center' },
-  implantsHero: { src: implantModel, alt: '', position: '40% center' },
-  allOnFourHero: { src: allOnFourModel, alt: '', position: '50% center' },
-  graftingHero: { src: healthyGums, alt: '', position: '50% 40%' },
+  // ---- Inner page banners
+  aboutHero: { src: officeOperatory, alt: 'A treatment room at West Valley Periodontics', position: '60% center' },
+  teamHero: { src: teamBohraStaff, alt: 'Dr. Aziz Bohra with the West Valley Periodontics team', position: '35% 30%' },
+  servicesHero: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit at West Valley Periodontics', position: '70% center' },
+  patientHero: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient', position: '70% center' },
+  insuranceHero: { src: officeOperatory, alt: 'A treatment room at West Valley Periodontics', position: '40% center' },
+  schedulingHero: { src: operatoryPerioview, alt: 'A West Valley Periodontics treatment room with the PerioView dental endoscope', position: '60% center' },
+  contactHero: { src: assistantEndoscope, alt: 'A West Valley Periodontics team member treating a patient', position: '50% center' },
+  gumDiseaseHero: { src: gumExam, alt: 'A periodontist examining a patient’s gums at West Valley Periodontics in Surprise, AZ', position: '35% center' },
+  scalingHero: { src: scalingTreatment, alt: 'A patient receiving a deep cleaning (scaling and root planing) below the gumline', position: '50% 40%' },
+  laserHero: { src: assistantEndoscope, alt: 'Gum treatment at West Valley Periodontics, guided by a magnified view on the monitor', position: '45% center' },
+  painlessHero: { src: teamBohraStaff, alt: 'Dr. Aziz Bohra and the West Valley Periodontics clinical team', position: '30% 30%' },
+  perioviewHero: { src: operatoryPerioview, alt: 'The PerioView dental endoscope in a West Valley Periodontics treatment room', position: '50% center' },
+  implantsHero: { src: implantModel, alt: 'A clinician holding a dental model with an implant-supported crown', position: '40% center' },
+  allOnFourHero: { src: allOnFourModel, alt: 'A model of a full-arch, implant-supported set of teeth', position: '50% center' },
+  graftingHero: { src: healthyGums, alt: 'A close-up of a healthy gumline and smile', position: '50% 40%' },
+  maintenanceHero: { src: scalingTreatment, alt: 'A patient receiving a periodontal maintenance cleaning', position: '50% 40%' },
+
+  // ---- Symptom, location and guide page banners
+  bleedingGumsHero: { src: gumExam, alt: 'A periodontist checking a patient’s gums for bleeding at West Valley Periodontics', position: '35% center' },
+  recedingGumsHero: { src: healthyGums, alt: 'A close-up of a smile showing the gumline', position: '50% 40%' },
+  looseTeethHero: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient to check the bone around the teeth', position: '70% center' },
+  badBreathHero: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit', position: '70% center' },
+  gumPainHero: { src: scalingTreatment, alt: 'A patient receiving gentle gum treatment', position: '50% 40%' },
+  periodontistHero: { src: assistantEndoscope, alt: 'A West Valley Periodontics team member treating a patient with the PerioView endoscope', position: '50% center' },
+  referringHero: { src: xrayConsult, alt: 'A periodontist reviewing X-rays', position: '60% center' },
+  surpriseHero: { src: teamBohraStaff, alt: 'Dr. Aziz Bohra with the West Valley Periodontics team', position: '30% 30%' },
+  avondaleHero: { src: officeOperatory, alt: 'A treatment room at West Valley Periodontics', position: '50% center' },
 
   // ---- Content photos
   aboutGroup: { src: placeholder, alt: 'Placeholder for a group photo of Dr. Bohra and Dr. Chen', placeholder: true },

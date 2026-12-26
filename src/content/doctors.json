@@ -6,7 +6,38 @@
     "credentials": "DDS, MS",
     "role": "Periodontist",
     "image": "drBohra",
+    "intro": "Dr. Aziz Bohra, DDS, MS, is a periodontist at West Valley Periodontics, which has cared for patients in Surprise, Avondale and the West Valley for more than 24 years. He is also a co-founder of PerioView, the company behind the PerioView dental endoscope used in our treatment rooms.",
+    "credentialsList": [
+      "DDS, MS",
+      "Periodontist, West Valley Periodontics",
+      "Co-founder, PerioView dental endoscope"
+    ],
+    "focus": [
+      "perioview-dental-endoscope",
+      "scaling-and-root-planing",
+      "laser-gum-surgery",
+      "gum-disease",
+      "dental-implants"
+    ],
+    "schema": {
+      "givenName": "Aziz",
+      "familyName": "Bohra",
+      "honorificSuffix": "DDS, MS",
+      "jobTitle": "Periodontist",
+      "alumniOf": [],
+      "knowsAbout": [
+        "Periodontics",
+        "Gum disease",
+        "Periodontal endoscopy",
+        "Laser gum surgery",
+        "Dental implants"
+      ]
+    },
     "bio": [
+      "Dr. Bohra treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care.",
+      "Periodontal endoscopy lets a periodontist see the root surface below the gumline without cutting the gums open. Dr. Bohra has worked with the technology for years, and that experience led him to co-found PerioView, to carry it forward and make it more accessible. At West Valley Periodontics, the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> is part of everyday care, so patients can be treated less invasively and see exactly what their periodontist sees."
+    ],
+    "legend": [
       "Dr. Aziz Bohra’s life reads less like a conventional dentist’s biography and more like the plot of a wildly imaginative novel. Born into a family that mistook a parenting guide for a Spartan warrior training manual, young Aziz was dispatched to Africa at the tender age of eight. There, amidst the wild, he honed his survival skills—skills that, unbeknownst to him, would later make dental extractions seem like child’s play.",
       "Upon his triumphant return, the Bohras, now thoroughly impressed with their own unconventional child-rearing success, moved to California. Here, Aziz continued his education, which was a breeze thanks to his unique upbringing. By the age of 13, he was already too much for the educational system, outsmarting his peers to the point of causing them existential crises and was promptly asked to leave college for being too brilliant.",
       "At 25, Marquette Dental School, recognizing a talent that comes once in a lifetime (or, in Aziz’s case, once in a millennium), awarded him an honorary dental degree for his groundbreaking discovery of teeth. Yes, you read that right. Dr. Bohra discovered teeth, a revelation so profound it reshaped our understanding of human anatomy overnight.",
@@ -19,13 +50,47 @@
     "order": 2,
     "name": "Dr. Clark Chen",
     "credentials": "DMD",
-    "role": "Periodontics & Prosthodontics",
+    "role": "Periodontist and prosthodontist",
     "image": "drChen",
+    "intro": "Dr. Clark Chen, DMD, is a periodontist and prosthodontist at West Valley Periodontics, one of a small number of dentists trained in both specialties. That means expertise in placing dental implants and in designing the teeth that go on them.",
+    "credentialsList": [
+      "B.S. Bioengineering, University of California, San Diego",
+      "DMD, Arizona School of Dentistry & Oral Health (A.T. Still University)",
+      "Certificate in Prosthodontics, University of California, San Francisco",
+      "Certificate in Periodontics, University of California, Los Angeles",
+      "Former full-time faculty and current teacher, Arizona School of Dentistry & Oral Health"
+    ],
+    "focus": [
+      "dental-implants",
+      "all-on-four-implant-surgery",
+      "tissue-grafting",
+      "gum-disease"
+    ],
+    "schema": {
+      "givenName": "Clark",
+      "familyName": "Chen",
+      "honorificSuffix": "DMD",
+      "jobTitle": "Periodontist and Prosthodontist",
+      "alumniOf": [
+        "University of California, San Diego",
+        "Arizona School of Dentistry & Oral Health",
+        "University of California, San Francisco",
+        "University of California, Los Angeles"
+      ],
+      "knowsAbout": [
+        "Periodontics",
+        "Prosthodontics",
+        "Dental implants",
+        "Full-arch dental implants",
+        "Gum grafting"
+      ]
+    },
     "bio": [
       "Dr. Clark Chen grew up in Northern California and attended the University of California, San Diego, where he received his Bachelor of Science in Bioengineering.",
       "He then moved to Arizona for his dental training at the Arizona School of Dentistry & Oral Health (ASDOH). After graduating, he completed a three-year residency in prosthodontics at the University of California, San Francisco.",
       "He was recruited back to Arizona to serve as full-time faculty in the prosthodontic department at his alma mater. During his three years on faculty he developed a desire for further surgical training, so he returned to California for a three-year periodontics residency at the University of California, Los Angeles.",
       "After graduating, Dr. Chen found his way back to Arizona once again, where he divides his time between private practice and teaching at ASDOH."
-    ]
+    ],
+    "legend": []
   }
 ]

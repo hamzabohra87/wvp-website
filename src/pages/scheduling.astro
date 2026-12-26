@@ -21,13 +21,13 @@ const cta = section(page, 'cta');
     <div class="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
       <div class="lg:col-span-6">
         <SectionHeading kicker={booking.kicker} title={booking.title} />
-        <div class="prose-wvp mt-7 text-lg">{booking.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-7 text-lg">{booking.body.map((p) => <p set:html={p} />)}</div>
         {booking.cta && <a href={booking.cta.href} class="btn-primary mt-10">{booking.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
       </div>
       <aside class="border-l-2 border-leaf bg-paper p-8 sm:p-10 lg:col-span-6">
         <p class="kicker">{policy.kicker}</p>
         <h2 class="mt-4 font-display text-[2rem] font-light leading-tight" set:html={policy.title} />
-        <div class="prose-wvp mt-5">{policy.body.map((p) => <p>{p}</p>)}</div>
+        <div class="prose-wvp mt-5">{policy.body.map((p) => <p set:html={p} />)}</div>
       </aside>
     </div>
   </section>

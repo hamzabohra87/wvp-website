@@ -6,16 +6,21 @@ import ServiceIndex from '../components/ServiceIndex.astro';
 import LogoRow from '../components/LogoRow.astro';
 import CtaBand from '../components/CtaBand.astro';
 import Icon from '../components/Icon.astro';
-import { getPage, section } from '../lib/content';
+import LinkList from '../components/LinkList.astro';
+import { getPage, section, getServices } from '../lib/content';
+import { symptomLinks } from '../data/site';
+import { breadcrumbs } from '../lib/schema';
 
 const page = await getPage('services');
 const intro = section(page, 'intro');
 const list = section(page, 'list');
+const symptoms = section(page, 'symptoms');
+const categories = [...new Set((await getServices()).map((s) => s.data.category))];
 const insurance = section(page, 'insurance');
 const cta = section(page, 'cta');
 ---
-<Base title={page.seo.title} description={page.seo.description}>
-  <PageHero {...page.hero} crumbs={[{ label: 'Services' }]} />
+<Base title={page.seo.title} description={page.seo.description} schema={[breadcrumbs([{ name: 'Services' }])]}>
+  <PageHero {...page.hero} place="in Surprise & Avondale, AZ" crumbs={[{ label: 'Services' }]} />
 
   <section class="section">
     <div class="container-x grid gap-14 lg:grid-cols-12">
@@ -23,11 +28,25 @@ const cta = section(page, 'cta');
         <SectionHeading kicker={list.kicker} title={list.title} />
       </div>
       <div class="prose-wvp text-lg lg:col-span-7 lg:col-start-6">
-        {intro.body.map((p) => <p>{p}</p>)}
+        {intro.body.map((p) => <p set:html={p} />)}
       </div>
     </div>
-    <div class="container-x mt-16">
-      <ServiceIndex images headingLevel="h2" />
+    <div class="container-x mt-16 space-y-14">
+      {
+        categories.map((c) => (
+          <div>
+            <h2 class="kicker mb-5 !text-[0.8125rem]">{c}</h2>
+            <ServiceIndex images headingLevel="h3" category={c} />
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section !pt-0">
+    <div class="container-x">
+      <SectionHeading kicker={symptoms.kicker} title={symptoms.title} lead={symptoms.lead} />
+      <LinkList items={symptomLinks.map((l) => ({ href: l.href, title: l.label }))} columns={3} class="mt-10" />
     </div>
   </section>
 
@@ -35,6 +54,7 @@ const cta = section(page, 'cta');
     <div class="container-x">
       <SectionHeading kicker={insurance.kicker} title={insurance.title} lead={insurance.lead} align="center" />
       <LogoRow group="insurance" class="mt-12" />
+      <p class="mt-6 text-center text-[0.9375rem] text-text">Delta Dental · MetLife · Cigna · Aetna · and many other plans</p>
       {
         insurance.cta && (
           <div class="mt-12 text-center">

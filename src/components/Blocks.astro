@@ -1,0 +1,95 @@
+---
+/**
+ * Renders content "blocks" (src/content.config.ts → block) as H2 sections:
+ * paragraphs, bullets, numbered steps, a comparison table, or a highlighted "alert" box.
+ * Text may contain simple HTML links written in the JSON content.
+ */
+import Icon from './Icon.astro';
+
+type Block = {
+  id?: string;
+  kicker?: string;
+  title: string;
+  body: string[];
+  bullets: string[];
+  steps: { title: string; body: string }[];
+  table?: { caption: string; head: string[]; rows: string[][] };
+  tone: 'default' | 'alert';
+};
+interface Props {
+  blocks: Block[];
+  class?: string;
+}
+const { blocks, class: className = '' } = Astro.props;
+const slug = (t: string) => t.replace(/<[^>]+>/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+<div class:list={['space-y-16', className]}>
+  {
+    blocks.map((b) => (
+      <section id={b.id ?? slug(b.title)} class:list={['scroll-mt-32', b.tone === 'alert' && 'border-l-4 border-royal bg-mist px-6 py-7 sm:px-8']}>
+        {b.kicker && <p class="kicker mb-4">{b.kicker}</p>}
+        <h2 class:list={[b.tone === 'alert' ? 'flex items-start gap-3 font-display text-[1.75rem] leading-tight text-navy' : 'h-section !text-[clamp(1.75rem,3vw,2.5rem)]']}>
+          {b.tone === 'alert' && <Icon name="phone" class="mt-1.5 h-5 w-5 shrink-0 text-royal" />}
+          <Fragment set:html={b.title} />
+        </h2>
+        {b.body.length > 0 && <div class="prose-wvp mt-6 text-lg">{b.body.map((p) => <p set:html={p} />)}</div>}
+        {
+          b.bullets.length > 0 && (
+            <ul class="mt-6 space-y-3">
+              {b.bullets.map((li) => (
+                <li class="flex items-start gap-3 text-[1.0625rem] text-text">
+                  <span aria-hidden="true" class="mt-[0.6rem] h-1.5 w-1.5 shrink-0 rotate-45 bg-leaf" />
+                  <span class="prose-inline" set:html={li} />
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        {
+          b.steps.length > 0 && (
+            <ol class="mt-8 border-t border-line">
+              {b.steps.map((st, i) => (
+                <li class="grid grid-cols-[3rem_1fr] gap-4 border-b border-line py-6">
+                  <span aria-hidden="true" class="font-display text-[2rem] font-light leading-none text-leaf">{String(i + 1).padStart(2, '0')}</span>
+                  <div>
+                    <h3 class="h-card">{st.title}</h3>
+                    <p class="prose-inline mt-2 text-text" set:html={st.body} />
+                  </div>
+                </li>
+              ))}
+            </ol>
+          )
+        }
+        {
+          b.table && (
+            <div class="mt-8 overflow-x-auto border border-line" tabindex="0" role="region" aria-label={b.table.caption}>
+              <table class="w-full min-w-[34rem] border-collapse text-left text-[0.9375rem]">
+                <caption class="sr-only">{b.table.caption}</caption>
+                <thead>
+                  <tr class="bg-navy text-white">
+                    {b.table.head.map((h, i) => (
+                      <th scope="col" class:list={['px-5 py-3.5 font-semibold', i === 0 && 'w-[28%]']}>{h || <span class="sr-only">Compared</span>}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {b.table.rows.map((row) => (
+                    <tr class="border-t border-line odd:bg-white even:bg-paper">
+                      {row.map((cell, i) =>
+                        i === 0 ? (
+                          <th scope="row" class="px-5 py-3.5 align-top font-semibold text-navy" set:html={cell} />
+                        ) : (
+                          <td class="px-5 py-3.5 align-top text-text" set:html={cell} />
+                        ),
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )
+        }
+      </section>
+    ))
+  }
+</div>

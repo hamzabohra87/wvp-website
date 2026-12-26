@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "Patient Information & Forms | West Valley Periodontics",
-    "description": "New patient forms, what to expect at your first visit, our financial policy and answers to common questions about periodontal care at West Valley Periodontics."
+    "title": "New Patient Information & Forms | West Valley Periodontics",
+    "description": "What to expect at your first periodontal visit in Surprise or Avondale, AZ: new patient forms (English and Spanish), first-visit steps, financial policy and FAQs."
   },
   "hero": {
     "kicker": "Patient information",
-    "title": "Your first visit, <em>made easy</em>",
+    "title": "New Patient <em>Information</em>",
     "lead": "Forms, what to expect, and how we handle payment, all in one place.",
     "image": "patientHero"
   },
@@ -15,7 +15,7 @@
       "title": "Why choose <em>our practice?</em>",
       "body": [
         "We’re delighted you’ve taken the first step toward better periodontal health. Our team puts your smile and overall well-being first, and we hope this site helps you understand your treatment options and answers your questions about periodontal care.",
-        "Our specialists, Dr. Bohra and Dr. Chen, are experts in periodontics and implant dentistry. We offer everything from conservative and surgical treatment of gum disease, to cosmetic procedures that enhance your smile, to dental implants that replace single or multiple missing teeth.",
+        "Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Chen</a>, specialize in periodontics and implant dentistry. We offer everything from conservative and surgical <a href=\"/gum-disease\">treatment of gum disease</a>, to procedures that enhance your smile, to <a href=\"/dental-implants\">dental implants</a> that replace single or multiple missing teeth. New-patient forms are available in English and Spanish.",
         "We know medical and dental visits can be stressful. Our goal is to make every visit as comfortable and pleasant as possible, because your comfort is a vital part of quality care.",
         "We work closely with your dentist, but a referral is not necessary to visit our office. We also welcome referrals from existing patients and friends of the practice.",
         "Our practice is supported by an extraordinary staff of caring, dedicated professionals who take care of your surgical and administrative needs efficiently and seamlessly. We’re here to listen, answer your questions and find effective solutions. Please contact us with any questions about your care."
@@ -25,9 +25,8 @@
       "kicker": "Good to know",
       "title": "What is a <em>periodontist?</em>",
       "body": [
-        "A periodontist is a dentist who specializes in preventing, diagnosing and treating periodontal (gum) disease, and in placing and caring for dental implants. Periodontists are experts in managing conditions such as gingivitis, periodontitis and gum recession.",
-        "Periodontics is one of the nine dental specialties recognized by the American Dental Association. Periodontists complete three additional years of specialty training after dental school.",
-        "Choosing a periodontal specialist means access to the latest treatments, tailored to your needs and delivered with your comfort in mind, including cosmetic periodontal procedures to help you get the smile you’ve always wanted."
+        "A periodontist is a dentist who specializes in preventing, diagnosing and treating gum disease, and in placing and caring for dental implants. Periodontics is one of the dental specialties recognized by the American Dental Association, and periodontists complete three additional years of specialty training after dental school.",
+        "<a href=\"/what-is-a-periodontist\">Read more: what a periodontist does, and when to see one</a>."
       ]
     },
     "firstVisit": {
@@ -35,14 +34,38 @@
       "title": "What to <em>expect</em>",
       "lead": "Your first visit is an important step toward excellent periodontal health. Please allow about 60 minutes for your initial comprehensive exam.",
       "items": [
-        { "title": "Comprehensive evaluation", "body": "A thorough examination of your mouth, gums and teeth, including a review of your medical and dental history to understand anything that might affect your periodontal health." },
-        { "title": "X-rays and imaging", "body": "We may take X-rays or use other imaging for a detailed view of your oral structures, so we can accurately diagnose any underlying issues and plan treatment." },
-        { "title": "Periodontal assessment", "body": "Your periodontist checks the health of your gums for signs of inflammation, pocket depth, gum disease or recession." },
-        { "title": "Discussion of findings", "body": "Dr. Bohra or Dr. Chen will explain what they found and recommend treatment options tailored to your needs." },
-        { "title": "Treatment planning", "body": "Together we create a personalized plan, which may include non-surgical treatment, surgical procedures or cosmetic periodontal procedures." },
-        { "title": "Questions and concerns", "body": "Ask us anything. We want you to fully understand your condition and the proposed treatment." },
-        { "title": "Comfort and care", "body": "Our friendly, professional staff guide you through each step so you feel at ease and well-informed." },
-        { "title": "Next steps", "body": "If treatment is needed, we schedule your follow-up appointments and give you clear instructions to prepare and to care for your oral health at home." }
+        {
+          "title": "Comprehensive evaluation",
+          "body": "A thorough examination of your mouth, gums and teeth, including a review of your medical and dental history to understand anything that might affect your periodontal health."
+        },
+        {
+          "title": "X-rays and imaging",
+          "body": "We may take X-rays or use other imaging for a detailed view of your oral structures, so we can accurately diagnose any underlying issues and plan treatment."
+        },
+        {
+          "title": "Periodontal assessment",
+          "body": "Your periodontist checks the health of your gums for signs of inflammation, pocket depth, gum disease or recession."
+        },
+        {
+          "title": "Discussion of findings",
+          "body": "Dr. Bohra or Dr. Chen will explain what they found and recommend treatment options tailored to your needs."
+        },
+        {
+          "title": "Treatment planning",
+          "body": "Together we create a personalized plan, which may include non-surgical treatment, surgical procedures or cosmetic periodontal procedures."
+        },
+        {
+          "title": "Questions and concerns",
+          "body": "Ask us anything. We want you to fully understand your condition and the proposed treatment."
+        },
+        {
+          "title": "Comfort and care",
+          "body": "Our friendly, professional staff guide you through each step so you feel at ease and well-informed."
+        },
+        {
+          "title": "Next steps",
+          "body": "If treatment is needed, we schedule your follow-up appointments and give you clear instructions to prepare and to care for your oral health at home."
+        }
       ]
     },
     "forms": {
@@ -51,33 +74,78 @@
       "body": [
         "Completing your patient information ahead of time helps us prepare for your visit and gives you more time with your doctor. Use our secure online forms, or download and print the paperwork and bring it with you."
       ],
-      "cta": { "label": "Complete forms online", "href": "https://forms.mydentistlink.com/fab6417f-9e7e-4a9f-b90d-9f1233f0f12c" }
+      "cta": {
+        "label": "Complete forms online",
+        "href": "https://forms.mydentistlink.com/fab6417f-9e7e-4a9f-b90d-9f1233f0f12c"
+      }
     },
     "financial": {
       "kicker": "Financial policy",
       "title": "Clear and <em>transparent</em>",
       "lead": "Understanding your financial responsibilities is an essential part of your treatment. Please review our policy below.",
       "items": [
-        { "title": "Payment options", "body": "We accept cash, checks, major credit cards and debit cards. Payment is due at the time of service unless other arrangements have been made in advance." },
-        { "title": "Insurance", "body": "As a courtesy, we file your dental insurance claims for you. Please provide your current insurance information. Your policy is a contract between you and your insurer, and you are responsible for any portion of the cost not covered." },
-        { "title": "Financing", "body": "For extensive treatment, we offer flexible financing through third-party providers, including CareCredit and Lending Club, with manageable monthly payments. Ask our financial coordinator for details." },
-        { "title": "Payment plans", "body": "Depending on the nature and length of your treatment, we may offer in-house payment plans. These must be arranged in advance and require a signed agreement." },
-        { "title": "Estimates and fees", "body": "Before treatment begins, we provide an estimate of fees. Actual costs may vary based on individual treatment needs and circumstances." },
-        { "title": "Missed appointments", "body": "Your appointment time is reserved just for you. Please give at least 48 hours’ notice to cancel or reschedule. Missed appointments or late cancellations may result in a fee." },
-        { "title": "Outstanding balances", "body": "Any outstanding balance must be paid before further appointments can be scheduled. Unpaid accounts may be referred to a collection agency, and additional fees may apply." },
-        { "title": "Questions", "body": "Dental care can be a significant investment. We’re happy to answer any questions about our financial policy, so you get the care you need without undue financial stress." }
+        {
+          "title": "Payment options",
+          "body": "We accept cash, checks, major credit cards and debit cards. Payment is due at the time of service unless other arrangements have been made in advance."
+        },
+        {
+          "title": "Insurance",
+          "body": "As a courtesy, we file your dental insurance claims for you. Please provide your current insurance information. Your policy is a contract between you and your insurer, and you are responsible for any portion of the cost not covered."
+        },
+        {
+          "title": "Financing",
+          "body": "For extensive treatment, we offer flexible financing through third-party providers, including CareCredit and Lending Club, with manageable monthly payments. Ask our financial coordinator for details."
+        },
+        {
+          "title": "Payment plans",
+          "body": "Depending on the nature and length of your treatment, we may offer in-house payment plans. These must be arranged in advance and require a signed agreement."
+        },
+        {
+          "title": "Estimates and fees",
+          "body": "Before treatment begins, we provide an estimate of fees. Actual costs may vary based on individual treatment needs and circumstances."
+        },
+        {
+          "title": "Missed appointments",
+          "body": "Your appointment time is reserved just for you. Please give at least 48 hours’ notice to cancel or reschedule. Missed appointments or late cancellations may result in a fee."
+        },
+        {
+          "title": "Outstanding balances",
+          "body": "Any outstanding balance must be paid before further appointments can be scheduled. Unpaid accounts may be referred to a collection agency, and additional fees may apply."
+        },
+        {
+          "title": "Questions",
+          "body": "Dental care can be a significant investment. We’re happy to answer any questions about our financial policy, so you get the care you need without undue financial stress."
+        }
       ]
     },
     "faq": {
       "kicker": "Frequently asked questions",
       "title": "Our most commonly asked <em>questions</em>",
       "faqs": [
-        { "q": "What is periodontal disease, and what are its symptoms?", "a": "Periodontal disease, commonly known as gum disease, is an infection of the gums and surrounding tissues caused by plaque buildup. Symptoms include red, swollen gums, bleeding during brushing or flossing, persistent bad breath, and loose teeth." },
-        { "q": "How is periodontal disease diagnosed and treated?", "a": "It is diagnosed through a comprehensive periodontal exam, which includes measuring the depth of gum pockets, X-rays to detect bone loss, and checking for gum recession. Treatment may include scaling and root planing, antibiotic therapy and, in severe cases, gum surgery." },
-        { "q": "What are the benefits of laser gum surgery over traditional methods?", "a": "Laser gum surgery offers less discomfort, reduced bleeding, faster healing and minimal damage to surrounding tissue compared with traditional gum surgery." },
-        { "q": "What are dental implants, and how do they compare to other tooth replacement options?", "a": "Dental implants are titanium posts placed in the jawbone to serve as artificial tooth roots. They are a permanent, stable way to replace missing teeth, and look and function more like natural teeth than bridges or dentures." },
-        { "q": "What is recovery like after gum surgery or dental implant placement?", "a": "It varies with the procedure and the patient. Generally, expect some mild discomfort and swelling, which can be managed with pain medication and ice packs. Following your periodontist’s post-operative instructions helps ensure a smooth recovery." },
-        { "q": "How can I prevent periodontal disease at home?", "a": "Brush twice a day, floss daily and see your periodontist regularly for professional cleanings and check-ups. Avoiding tobacco, eating a balanced diet and managing conditions like diabetes also help keep your gums healthy." }
+        {
+          "q": "What is periodontal disease, and what are its symptoms?",
+          "a": "Periodontal disease, commonly known as gum disease, is an infection of the gums and surrounding tissues caused by plaque buildup. Symptoms include red, swollen gums, bleeding during brushing or flossing, persistent bad breath, and loose teeth."
+        },
+        {
+          "q": "How is periodontal disease diagnosed and treated?",
+          "a": "It is diagnosed through a comprehensive periodontal exam, which includes measuring the depth of gum pockets, X-rays to detect bone loss, and checking for gum recession. Treatment may include scaling and root planing, antibiotic therapy and, in severe cases, gum surgery."
+        },
+        {
+          "q": "What are the benefits of laser gum surgery over traditional methods?",
+          "a": "Laser gum surgery offers less discomfort, reduced bleeding, faster healing and minimal damage to surrounding tissue compared with traditional gum surgery."
+        },
+        {
+          "q": "What are dental implants, and how do they compare to other tooth replacement options?",
+          "a": "Dental implants are titanium posts placed in the jawbone to serve as artificial tooth roots. They are a permanent, stable way to replace missing teeth, and look and function more like natural teeth than bridges or dentures."
+        },
+        {
+          "q": "What is recovery like after gum surgery or dental implant placement?",
+          "a": "It varies with the procedure and the patient. Generally, expect some mild discomfort and swelling, which can be managed with pain medication and ice packs. Following your periodontist’s post-operative instructions helps ensure a smooth recovery."
+        },
+        {
+          "q": "How can I prevent periodontal disease at home?",
+          "a": "Brush twice a day, floss daily and see your periodontist regularly for professional cleanings and check-ups. Avoiding tobacco, eating a balanced diet and managing conditions like diabetes also help keep your gums healthy."
+        }
       ]
     }
   }

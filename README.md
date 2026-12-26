@@ -5,6 +5,7 @@ The new westvalleyperio.com: Astro 7 + Tailwind CSS 4, hosted on Cloudflare Work
 - **Maintaining it:** open this repo in Claude Code and ask for the change in plain English. `CLAUDE.md` tells Claude how everything works.
 - **Launch & accounts:** see `HANDOFF.md`.
 - **Photos:** see `IMAGES.md`.
+- **Built for visibility** in Google and AI assistants: answer-first copy, symptom pages, office pages, doctor profile pages, JSON-LD structured data (`src/lib/schema.ts`), `robots.txt` that welcomes AI search crawlers, and a generated `/llms.txt`.
 
 ## Commands
 

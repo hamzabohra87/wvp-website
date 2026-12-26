@@ -11,10 +11,16 @@ interface Props {
   title: string;
   lead?: string;
   image: string;
+  /** Second, smaller line inside the H1, e.g. "in Surprise & Avondale, AZ" (keeps the keyword in the heading) */
+  place?: string;
   crumbs?: { label: string; href?: string }[];
 }
-const { kicker, title, lead, image, crumbs = [] } = Astro.props;
+/* Default slot: extra content under the lead (e.g. the "Medically reviewed" line). */
+const { kicker, title, lead, image, place, crumbs = [] } = Astro.props;
 const photo = img(image);
+const plainLength = title.replace(/<[^>]+>/g, '').length;
+const titleSize =
+  plainLength > 48 ? 'text-[clamp(2rem,3.6vw,3.125rem)]' : plainLength > 30 ? 'text-[clamp(2.25rem,4.2vw,3.625rem)]' : 'text-[clamp(2.5rem,5vw,4.25rem)]';
 ---
 <section class="on-dark relative overflow-hidden bg-navy text-white">
   <!-- Decorative diamond outlines -->
@@ -40,8 +46,12 @@ const photo = img(image);
             )
           }
           {kicker && <p class="kicker hero-in">{kicker}</p>}
-          <h1 class="hero-in mt-5 font-display text-[clamp(2.5rem,5vw,4.25rem)] font-light leading-[1.02] tracking-[-0.02em] !text-white" style="--d:80ms" set:html={title} />
-          {lead && <p class="hero-in mt-6 max-w-xl text-lg leading-relaxed text-white/80" style="--d:160ms">{lead}</p>}
+          <h1 class:list={['hero-in mt-5 font-display font-light leading-[1.05] tracking-[-0.02em] !text-white', titleSize]} style="--d:80ms">
+            <Fragment set:html={title} />
+            {place && <span class="mt-4 block font-sans text-[0.875rem] font-semibold uppercase leading-snug tracking-[0.2em] text-sky sm:text-[0.9375rem]"> {place}</span>}
+          </h1>
+          {lead && <p class="hero-in mt-6 max-w-xl text-lg leading-relaxed text-white/80" style="--d:160ms" set:html={lead} />}
+          <slot />
         </div>
       </div>
     </div>

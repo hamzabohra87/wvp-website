@@ -1,0 +1,94 @@
+{
+  "kind": "symptom",
+  "order": 5,
+  "name": "Gum pain and swelling",
+  "summary": "Swollen, sore or painful gums usually mean inflammation or infection and are worth having checked.",
+  "seo": {
+    "title": "Swollen, Sore or Painful Gums | Surprise & Avondale, AZ",
+    "description": "Causes of swollen, sore or painful gums, what helps at home, when it’s an emergency and when to see a periodontist in Surprise or Avondale, AZ."
+  },
+  "hero": {
+    "kicker": "Symptoms",
+    "title": "Swollen, Sore or Painful Gums: Causes and When to Get Help",
+    "lead": "Swollen, sore or painful gums are most often caused by gum inflammation from plaque (gingivitis or periodontitis). A painful, swollen spot can also be a gum abscess, food trapped below the gumline or irritation from brushing, and hormones and some medications can play a part. If it lasts more than a few days or keeps coming back, a periodontist can find the cause. West Valley Periodontics treats gum pain and swelling at our Surprise and Avondale offices, with no referral needed.",
+    "image": "gumPainHero"
+  },
+  "blocks": [
+    {
+      "title": "Common causes of gum pain and swelling",
+      "bullets": [
+        "Gingivitis or periodontitis (<a href=\"/gum-disease\">gum disease</a>)",
+        "A gum abscess: a pocket of infection, often with a bad taste or pus",
+        "Food, such as a popcorn hull, stuck below the gumline",
+        "Brushing too hard or flossing roughly",
+        "Hormonal changes, including pregnancy",
+        "Some medications, which can cause the gums to swell or overgrow",
+        "Infection around a partly erupted wisdom tooth or around a <a href=\"/dental-implants\">dental implant</a>"
+      ]
+    },
+    {
+      "title": "What you can do at home",
+      "body": [
+        "Rinse with warm salt water (half a teaspoon of salt in a cup of warm water) a few times a day. Brush gently with a soft-bristled brush and floss carefully around the sore area to remove anything trapped there.",
+        "Over-the-counter pain relievers can help in the short term if they’re safe for you. A cold compress on the outside of the cheek can ease swelling. Avoid tobacco and very hot, spicy or sharp foods until it settles. If it isn’t clearly better in a few days, call us."
+      ]
+    },
+    {
+      "title": "When to see a periodontist",
+      "body": [
+        "Book a visit if gum pain or swelling lasts more than a few days, keeps coming back in the same spot, or comes with <a href=\"/bleeding-gums\">bleeding</a>, <a href=\"/bad-breath\">bad breath</a>, <a href=\"/receding-gums\">receding gums</a> or a <a href=\"/loose-teeth\">loose tooth</a>. These can be signs of gum disease below the gumline.",
+        "Pain or swelling around a dental implant should always be checked, as it can be an early sign of infection around the implant."
+      ]
+    },
+    {
+      "title": "When it’s an emergency",
+      "body": [
+        "A painful swelling with pus, a bad taste, fever or swelling that spreads into your face or jaw can be a spreading infection and needs prompt care. Call us right away, or go to urgent care if we’re closed. For facial swelling with a fever, or any trouble swallowing or breathing, go to an emergency room or call 911."
+      ],
+      "tone": "alert"
+    },
+    {
+      "title": "How we treat gum pain and swelling",
+      "body": [
+        "We examine the area, measure the gum pockets and take X-rays if needed to find the cause. An abscess or trapped debris is cleaned and drained to relieve pressure, and we’ll advise whether you need medication.",
+        "If gum disease is the underlying cause, treatment usually starts with <a href=\"/scaling-and-root-planing\">scaling and root planing</a>. Areas that don’t heal may be treated with <a href=\"/laser-gum-surgery\">laser gum surgery</a>, which typically means less bleeding and swelling than traditional surgery. If you’re anxious about treatment, read about our <a href=\"/painless-gum-surgery\">comfort-focused care</a>."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "laser-gum-surgery",
+    "scaling-and-root-planing"
+  ],
+  "medical": {
+    "type": "MedicalSignOrSymptom",
+    "name": "Swollen gums",
+    "alternateName": [
+      "Gum pain",
+      "Sore gums",
+      "Gum swelling"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why is one spot of my gum swollen and painful?",
+      "a": "A single sore, swollen spot is often trapped food or a gum abscess, an infection in the gum pocket. An abscess won’t heal on its own, so call us if it doesn’t settle within a day or two."
+    },
+    {
+      "q": "Can swollen gums go away on their own?",
+      "a": "Mild swelling from irritation or gingivitis often improves within a week or two of gentle, thorough brushing and flossing. Swelling that lasts or keeps coming back needs professional care."
+    },
+    {
+      "q": "Is a gum abscess an emergency?",
+      "a": "It needs prompt care, usually within a day or two. If swelling spreads to your face or you have a fever, or trouble swallowing or breathing, go to an emergency room or call 911."
+    },
+    {
+      "q": "What can I take for gum pain?",
+      "a": "Over-the-counter pain relievers can help in the short term if they’re safe for you; follow the label and ask your doctor if unsure. They ease the pain but don’t treat the cause."
+    },
+    {
+      "q": "Do I need a referral?",
+      "a": "No. Call our Surprise or Avondale office directly and we’ll find a time to see you."
+    }
+  ]
+}

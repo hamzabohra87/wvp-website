@@ -1,0 +1,106 @@
+{
+  "kind": "symptom",
+  "order": 2,
+  "name": "Receding gums",
+  "summary": "Gums pulling back from the teeth expose the roots and are treated by addressing the cause and, often, gum grafting.",
+  "seo": {
+    "title": "Receding Gums: Causes & Treatment | Surprise & Avondale, AZ",
+    "description": "Why gums recede, whether receding gums grow back, and how gum grafting helps. Periodontists in Surprise and Avondale, AZ. No referral needed."
+  },
+  "hero": {
+    "kicker": "Symptoms",
+    "title": "Receding Gums: Causes and Treatment in Surprise & Avondale, AZ",
+    "lead": "Receding gums happen when the gum tissue pulls back from the teeth and exposes the roots. The most common causes are gum disease, brushing too hard and naturally thin gum tissue. Receding gums don’t grow back on their own, but the cause can be treated and lost coverage can often be restored with gum grafting. West Valley Periodontics treats receding gums at our Surprise and Avondale offices, with no referral needed.",
+    "image": "recedingGumsHero"
+  },
+  "blocks": [
+    {
+      "title": "Signs your gums are receding",
+      "bullets": [
+        "Teeth that look longer than they used to",
+        "Sensitivity to cold, heat or sweets near the gumline",
+        "A notch or ridge you can feel where the gum meets the tooth",
+        "Darker or yellower root surface showing near the gumline",
+        "Spaces opening between the teeth near the gums"
+      ]
+    },
+    {
+      "title": "Common causes of receding gums",
+      "body": [
+        "Recession usually builds slowly, so many people don’t notice it until a tooth becomes sensitive. Common causes include:"
+      ],
+      "bullets": [
+        "<a href=\"/gum-disease\">Gum disease</a>, which destroys the tissue and bone that hold the gums in place",
+        "Brushing too hard or with a hard-bristled brush",
+        "Thin gum tissue, which often runs in families",
+        "Clenching or grinding the teeth",
+        "Tobacco use",
+        "Tooth movement during orthodontic treatment, or teeth that sit outside the jawbone",
+        "Lip or tongue piercings that rub against the gums"
+      ]
+    },
+    {
+      "title": "What you can do at home",
+      "body": [
+        "Switch to a soft-bristled brush and use gentle, short strokes angled toward the gumline. An electric toothbrush with a pressure sensor can help if you tend to scrub. Keep flossing daily.",
+        "A toothpaste for sensitive teeth can ease discomfort from exposed roots. If you grind your teeth at night, ask your dentist about a night guard. These steps help slow recession, but they won’t replace tissue that has already been lost."
+      ]
+    },
+    {
+      "title": "When to see a periodontist",
+      "body": [
+        "See a periodontist if you notice a tooth looking longer, new sensitivity at the gumline, or recession that seems to be getting worse. It’s also worth a visit if your dentist has mentioned recession, or if receding gums come with <a href=\"/bleeding-gums\">bleeding</a>, swelling or <a href=\"/loose-teeth\">loose teeth</a>, which can point to gum disease.",
+        "Treating recession early usually means a smaller, more predictable procedure and protects the roots from decay and further sensitivity."
+      ]
+    },
+    {
+      "title": "When it’s an emergency",
+      "body": [
+        "Receding gums on their own are not an emergency. A painful, swollen area of gum, a bad taste with pus, or a tooth that suddenly becomes very loose can mean infection and should be seen promptly: call us right away. For facial swelling with a fever, or any trouble swallowing or breathing, go to an emergency room or call 911."
+      ],
+      "tone": "alert"
+    },
+    {
+      "title": "How we treat receding gums",
+      "body": [
+        "First we find and treat the cause. If gum disease is involved, that may mean a deep cleaning (<a href=\"/scaling-and-root-planing\">scaling and root planing</a>) before anything else.",
+        "To restore coverage over exposed roots, the main treatment is <a href=\"/tissue-grafting\">gum grafting</a>: placing new tissue over the exposed area so it heals into a stronger, more natural-looking gumline. A graft reduces sensitivity, protects the root from decay and helps stop further recession.",
+        "We’ll measure the recession, explain your options and give you an estimate before treatment begins."
+      ]
+    }
+  ],
+  "services": [
+    "tissue-grafting",
+    "gum-disease"
+  ],
+  "medical": {
+    "type": "MedicalSignOrSymptom",
+    "name": "Gum recession",
+    "alternateName": [
+      "Receding gums",
+      "Gingival recession"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can receding gums grow back?",
+      "a": "No. Gum tissue that has receded doesn’t grow back on its own. Gum grafting is the main treatment that restores coverage over exposed roots, and treating the cause helps prevent more recession."
+    },
+    {
+      "q": "Is gum recession the same as gum disease?",
+      "a": "Not always. Gum disease is a common cause of recession, but recession can also come from brushing too hard, thin gum tissue or grinding. A periodontal exam tells us which applies to you."
+    },
+    {
+      "q": "Why are my teeth sensitive near the gumline?",
+      "a": "When the gum pulls back, it exposes the root surface, which isn’t protected by enamel. That often makes teeth sensitive to cold, heat or sweets. A sensitivity toothpaste can help, and a graft can cover the root."
+    },
+    {
+      "q": "Does insurance cover treatment for receding gums?",
+      "a": "Many plans cover gum grafting when it’s needed to treat recession or protect a tooth. We’ll verify your benefits first; see <a href=\"/insurance\">insurance and financing</a>."
+    },
+    {
+      "q": "Do I need a referral?",
+      "a": "No. You can call our Surprise or Avondale office directly to book a consultation."
+    }
+  ]
+}

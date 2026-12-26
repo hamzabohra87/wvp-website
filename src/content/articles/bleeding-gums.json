@@ -1,0 +1,97 @@
+{
+  "kind": "symptom",
+  "order": 1,
+  "name": "Bleeding gums",
+  "summary": "Gums that bleed when you brush or floss are most often an early sign of gum disease.",
+  "seo": {
+    "title": "Bleeding Gums: Causes & Treatment | Surprise & Avondale, AZ",
+    "description": "Why gums bleed when you brush or floss, what you can do at home, and when to see a periodontist. West Valley Periodontics in Surprise and Avondale, AZ."
+  },
+  "hero": {
+    "kicker": "Symptoms",
+    "title": "Bleeding Gums: Causes, Treatment and When to See a Periodontist",
+    "lead": "Gums that bleed when you brush or floss are most often a sign of gingivitis, the earliest stage of gum disease, which is reversible with treatment. Bleeding can also come from brushing too hard, a new flossing routine, pregnancy or certain medications. If your gums bleed regularly for more than a week or two, a periodontist can find the cause. West Valley Periodontics sees patients with bleeding gums at our Surprise and Avondale offices, with no referral needed.",
+    "image": "bleedingGumsHero"
+  },
+  "blocks": [
+    {
+      "title": "Common causes of bleeding gums",
+      "body": [
+        "Healthy gums don’t bleed with normal brushing and flossing. When they do, it usually means the tissue is inflamed. The most common reasons are:"
+      ],
+      "bullets": [
+        "Gingivitis or periodontitis (<a href=\"/gum-disease\">gum disease</a>)",
+        "Brushing too hard or using a hard-bristled brush",
+        "Starting to floss after a long break (usually settles within a week or two)",
+        "Hormonal changes, including pregnancy",
+        "Blood-thinning medications",
+        "Less commonly, vitamin deficiencies or blood disorders"
+      ]
+    },
+    {
+      "title": "What you can do at home",
+      "body": [
+        "Keep brushing twice a day with a soft-bristled brush, using gentle circles along the gumline rather than hard scrubbing. Floss once a day, sliding the floss gently below the gumline on both sides of each tooth. If bleeding comes from a new flossing habit, it usually eases within a week or two as the gums firm up.",
+        "Don’t stop brushing or flossing because your gums bleed. That lets plaque build up and makes the inflammation worse. Avoiding tobacco and keeping conditions like diabetes well managed also helps your gums heal.",
+        "If you take a blood thinner, keep taking it as prescribed and mention the bleeding to your doctor and to us. Never stop a medication on your own."
+      ]
+    },
+    {
+      "title": "When to see a periodontist",
+      "body": [
+        "Book a visit if your gums bleed most days for more than two weeks, if bleeding comes with swelling, bad breath, <a href=\"/receding-gums\">receding gums</a> or <a href=\"/loose-teeth\">loose teeth</a>, or if you have diabetes or are pregnant. These can be signs that gum disease has moved below the gumline, where brushing and flossing can’t reach.",
+        "Your general dentist can treat early gingivitis. A periodontist is a dentist with three additional years of specialty training in the gums and the bone that supports the teeth. <a href=\"/what-is-a-periodontist\">Learn when to see a periodontist</a>."
+      ]
+    },
+    {
+      "title": "When it’s an emergency",
+      "body": [
+        "Bleeding that won’t stop after 15–20 minutes of firm pressure, or bleeding with facial swelling and fever, needs prompt medical care. Call us right away, or go to urgent care or an emergency room if we’re closed. For facial swelling with a fever, or any trouble swallowing or breathing, go to an emergency room or call 911."
+      ],
+      "tone": "alert"
+    },
+    {
+      "title": "How we treat bleeding gums",
+      "body": [
+        "Your first visit starts with a gentle, thorough exam. We measure the pocket around each tooth, take X-rays if needed and review your health history to find out why your gums are bleeding.",
+        "If the cause is gingivitis, a professional cleaning and a few changes at home are often enough. If gum disease has reached below the gumline, the usual first step is <a href=\"/scaling-and-root-planing\">scaling and root planing</a>, a deep cleaning that removes plaque and tartar from the root surfaces. Our team often uses the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a> to see the roots magnified on a monitor and confirm they’re clean.",
+        "Afterward, <a href=\"/periodontal-maintenance\">periodontal maintenance</a> visits help keep the disease under control. Read more about <a href=\"/gum-disease\">gum disease treatment</a>."
+      ]
+    }
+  ],
+  "services": [
+    "gum-disease",
+    "scaling-and-root-planing",
+    "periodontal-maintenance"
+  ],
+  "medical": {
+    "type": "MedicalSignOrSymptom",
+    "name": "Bleeding gums",
+    "alternateName": [
+      "Gum bleeding",
+      "Bleeding when brushing"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is it normal for gums to bleed when flossing?",
+      "a": "A little bleeding when you first start flossing is common and usually stops within a week or two of flossing daily. Bleeding that continues beyond that is a sign of inflammation and worth having checked."
+    },
+    {
+      "q": "Can bleeding gums go away on their own?",
+      "a": "If the cause is gingivitis, better brushing and flossing plus a professional cleaning often stops the bleeding within a few weeks. If it’s periodontitis, professional treatment is needed."
+    },
+    {
+      "q": "Should I stop brushing if my gums bleed?",
+      "a": "No. Keep brushing gently twice a day with a soft-bristled brush and keep flossing. Stopping lets plaque build up and makes inflammation worse."
+    },
+    {
+      "q": "Are bleeding gums a sign of something serious?",
+      "a": "Usually they point to gum inflammation, which is very treatable. Gum disease is also associated with conditions such as heart disease and diabetes, so it’s worth having persistent bleeding checked by a periodontist."
+    },
+    {
+      "q": "Do I need a referral to see a periodontist for bleeding gums?",
+      "a": "No. You can call our Surprise or Avondale office directly, and we’ll keep your general dentist updated on your care."
+    }
+  ]
+}

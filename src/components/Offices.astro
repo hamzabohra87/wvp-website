@@ -5,13 +5,18 @@ import { site } from '../data/site';
 
 interface Props {
   headingLevel?: 'h2' | 'h3';
+  /** Show only this office (location pages) */
+  only?: 'surprise' | 'avondale';
+  /** Hide the "About our … office" link (on the office's own page) */
+  hidePageLink?: boolean;
 }
-const { headingLevel = 'h3' } = Astro.props;
+const { headingLevel = 'h3', only, hidePageLink = false } = Astro.props;
 const H = headingLevel;
+const offices = only ? site.offices.filter((o) => o.id === only) : site.offices;
 ---
-<div class="grid gap-6 md:grid-cols-2">
+<div class:list={['grid gap-6', !only && 'md:grid-cols-2']}>
   {
-    site.offices.map((o, i) => (
+    offices.map((o, i) => (
       <article class="relative border border-line bg-white p-8 sm:p-10">
         <span aria-hidden="true" class="absolute right-8 top-8 font-display text-6xl font-light leading-none text-mist sm:right-10 sm:top-10" data-text={`0${i + 1}`} />
         <p class="kicker">Office</p>
@@ -40,6 +45,12 @@ const H = headingLevel;
             <span class="sr-only">to the {o.name} office (opens Google Maps in a new tab)</span>
           </a>
         </div>
+        {!hidePageLink && (
+          <a href={o.page} class="link-arrow mt-7">
+            About our {o.name} office
+            <Icon name="arrow" class="h-4 w-4" />
+          </a>
+        )}
       </article>
     ))
   }

@@ -1,29 +1,34 @@
 {
   "seo": {
-    "title": "Periodontal Services in Surprise & Avondale, AZ | West Valley Perio",
-    "description": "Gum disease treatment, scaling and root planing, laser and painless gum surgery, PerioView endoscopy, dental implants, All-On-Four and tissue grafting."
+    "title": "Periodontal & Dental Implant Services | Surprise & Avondale, AZ",
+    "description": "Gum disease treatment, deep cleaning, laser gum surgery, PerioView endoscopy, gum grafting, dental implants and All-on-Four from periodontists in Surprise & Avondale, AZ."
   },
   "hero": {
-    "kicker": "Periodontal services · Arizona",
-    "title": "Patient-focused <em>periodontists</em>",
-    "lead": "From a routine exam and cleaning to a full-mouth reconstruction, every treatment is planned around you.",
+    "kicker": "Periodontal services · Surprise & Avondale, AZ",
+    "title": "Periodontal and Dental Implant Services",
+    "lead": "West Valley Periodontics offers the full range of periodontal care, from non-surgical deep cleaning for gum disease to laser gum therapy, gum grafts and dental implants, at our offices in Surprise and Avondale, Arizona. Not sure what you need? Start with your symptoms below, or book a consultation and we’ll tell you.",
     "image": "servicesHero"
   },
   "sections": {
     "intro": {
       "body": [
-        "Integrity, empathy and patient-centered care are the foundation of West Valley Periodontics, serving patients in Avondale and Surprise, Arizona. Our team brings a high level of expertise to every service we provide, whether it’s a routine preventive treatment or a comprehensive full-mouth reconstruction.",
-        "Most importantly, we put our patients’ needs first and work to earn your trust from your very first visit, and keep it for years to come."
+        "Every treatment is planned and performed by a periodontist: <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> or <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>. We start with a thorough exam, explain what we find, and give you a written estimate before treatment begins.",
+        "You don’t need a referral. Call our <a href=\"/surprise-az-periodontist\">Surprise</a> or <a href=\"/avondale-az-periodontist\">Avondale</a> office to book."
       ]
     },
     "list": {
       "kicker": "Our services",
       "title": "Find the right <em>treatment</em>"
     },
+    "symptoms": {
+      "kicker": "Start with your symptoms",
+      "title": "Not sure what you need?",
+      "lead": "Pick what you’re noticing and we’ll explain the likely causes and how we treat them."
+    },
     "insurance": {
       "kicker": "Insurance",
-      "title": "Insurance accepted",
-      "lead": "We file claims for you as a courtesy and accept a wide range of dental plans, including:",
+      "title": "Insurance <em>accepted</em>",
+      "lead": "We accept a wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna, and file claims for you as a courtesy.",
       "cta": { "label": "Insurance & financing", "href": "/insurance" }
     },
     "cta": {

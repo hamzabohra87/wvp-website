@@ -1,51 +1,75 @@
 {
   "order": 4,
   "name": "Painless Gum Surgery",
-  "summary": "Gentle, modern gum surgery techniques for minimal discomfort and a swift recovery.",
+  "summary": "Gum treatment planned around your comfort: thorough numbing, minimally invasive techniques and extra care for anxious patients.",
+  "category": "Treating gum disease",
   "seo": {
-    "title": "Painless Gum Surgery in Surprise & Avondale, AZ | West Valley Perio",
-    "description": "Gentle gum surgery using laser technology and the PerioView dental endoscope to treat gum disease with minimal discomfort and faster recovery."
+    "title": "Painless Gum Surgery & Comfort Care | Surprise & Avondale, AZ",
+    "description": "Gentle, minimally invasive gum treatment for anxious patients in Surprise and Avondale, AZ: thorough local anesthesia, laser therapy and endoscope-guided care."
   },
   "hero": {
-    "title": "Painless Gum Surgery",
-    "lead": "Modern techniques, laser technology and a magnified view below the gumline make gum treatment far gentler than most people expect.",
+    "title": "Painless, Comfortable Gum Surgery",
+    "lead": "Many people put off gum treatment because they’re worried it will hurt. At West Valley Periodontics in Surprise and Avondale, we design every procedure around your comfort: thorough local anesthesia and minimally invasive techniques such as laser therapy and PerioView endoscope-guided cleaning that mean fewer incisions and an easier recovery. Most patients tell us treatment was far easier than they expected.",
     "image": "painlessHero"
   },
   "detail": {
-    "title": "Gentle solutions for <em>healthy smiles</em>",
+    "title": "Comfort comes <em>first</em>",
     "body": [
-      "Your gums protect the roots of your teeth from bacteria and food debris. When bacteria get into the gum tissue, the result can be irritation, infection and gum pockets that threaten your teeth.",
-      "Dr. Bohra and our periodontists specialize in gentle yet effective treatment of gum disease. Using laser technology and the PerioView dental endoscope, we precisely target infected tissue, minimizing discomfort and improving outcomes.",
-      "With a tailored treatment plan and clear aftercare guidance, you can keep your gums healthy and enjoy a confident smile, without the fear of pain or complications."
+      "Feeling nervous about gum treatment is normal, and it’s one of the most common reasons people wait too long. Waiting usually makes <a href=\"/gum-disease\">gum disease</a> harder to treat, so our first goal is to make treatment something you don’t dread.",
+      "Before anything begins, the area is fully numbed. Where it fits your diagnosis, we use gentler approaches such as <a href=\"/laser-gum-surgery\">laser gum surgery</a> and the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, which can reduce the need for incisions and stitches.",
+      "You’ll get a clear plan, honest answers and aftercare instructions to keep you comfortable at home. Ask for <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> or <a href=\"/team/dr-clark-chen\">Dr. Chen</a> at either our <a href=\"/surprise-az-periodontist\">Surprise</a> or <a href=\"/avondale-az-periodontist\">Avondale</a> office."
     ],
     "image": "laserTreatment"
   },
   "highlights": [
-    "Laser-assisted",
-    "Guided by the PerioView endoscope",
-    "Less bleeding and swelling",
-    "Faster healing"
+    "Thorough local anesthesia",
+    "Minimally invasive techniques",
+    "Every step explained first",
+    "Extra time for anxious patients"
   ],
+  "blocks": [
+    {
+      "id": "comfort-options",
+      "title": "Your comfort options",
+      "bullets": [
+        "<strong>Local anesthesia:</strong> the area is fully numbed before we begin.",
+        "<strong>Options to help you relax:</strong> ask us at your consultation which option fits your procedure and health history.",
+        "<strong>Minimally invasive techniques:</strong> laser therapy and endoscope-guided treatment reduce the need for incisions and stitches."
+      ]
+    },
+    {
+      "id": "anxiety-and-special-needs",
+      "title": "Patients with dental anxiety or special needs",
+      "body": [
+        "If you’re nervous, tell us. We’ll explain each step before we do it, agree on a signal to pause, and go at your pace. We care for patients with special needs and their families, and we’re happy to plan extra time for your visit."
+      ]
+    }
+  ],
+  "relatedSymptoms": [
+    "gum-pain-and-swelling"
+  ],
+  "relatedServices": [
+    "laser-gum-surgery",
+    "perioview-dental-endoscope",
+    "gum-disease"
+  ],
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Gum surgery",
+    "alternateName": []
+  },
   "faqs": [
     {
-      "q": "What is painless gum surgery?",
-      "a": "Painless gum surgery refers to modern procedures, such as laser treatment, that minimize discomfort during gum care. They treat gum disease effectively while keeping you comfortable."
+      "q": "Is gum surgery painful?",
+      "a": "With modern anesthesia, most patients feel pressure but not pain during gum surgery. Afterward, discomfort is usually mild and managed with over-the-counter pain relievers. Laser techniques typically mean less soreness than traditional surgery."
     },
     {
-      "q": "How is it different from traditional treatment?",
-      "a": "It is minimally invasive. Traditional gum surgery may involve larger incisions and sutures, while laser techniques typically mean less bleeding, less swelling and faster healing."
+      "q": "Do you offer sedation for gum surgery?",
+      "a": "Ask us at your consultation about options to help you relax. We’ll recommend what fits your procedure and health history."
     },
     {
-      "q": "Is painless gum surgery suitable for all gum conditions?",
-      "a": "It is effective for a wide range of conditions, including gum disease, gingivitis and gum recession. Whether it is right for you depends on your diagnosis and your periodontist’s recommendation."
-    },
-    {
-      "q": "What can I expect during the procedure?",
-      "a": "Your periodontist uses specialized laser technology to remove infected gum tissue while minimizing damage to healthy tissue. Most patients experience little to no pain during and after the procedure."
-    },
-    {
-      "q": "What are the benefits?",
-      "a": "Less discomfort during and after treatment, faster recovery, minimal bleeding and swelling, and better gum health. The precision of the laser also preserves healthy tissue."
+      "q": "Can I drive home after treatment?",
+      "a": "After local anesthesia alone, usually yes. If you have sedation of any kind, you’ll need someone to drive you home."
     }
   ]
 }

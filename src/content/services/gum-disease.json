@@ -1,22 +1,23 @@
 {
   "order": 1,
   "name": "Gum Disease",
-  "summary": "Comprehensive treatment plans that stop gum disease and protect your oral health and overall well-being.",
+  "summary": "Diagnosis and treatment of gingivitis and periodontitis at every stage, from deep cleaning to laser therapy.",
+  "category": "Treating gum disease",
   "seo": {
-    "title": "Gum Disease Treatment in Surprise & Avondale, AZ | West Valley Perio",
-    "description": "Diagnosis and treatment of gingivitis and periodontitis by periodontists in Surprise and Avondale, Arizona. Learn the symptoms, risks and treatment options."
+    "title": "Gum Disease Treatment in Surprise & Avondale, AZ | Periodontist",
+    "description": "Periodontists in Surprise and Avondale, AZ treating gingivitis and periodontitis. Signs of gum disease, stages, and treatment options from deep cleaning to laser therapy."
   },
   "hero": {
     "title": "Gum Disease Treatment",
-    "lead": "Gum disease starts quietly with plaque along the gumline. Caught early, it can be reversed. Left alone, it can cost you bone and teeth.",
+    "lead": "Gum disease (periodontal disease) is a bacterial infection of the gums and the bone that holds your teeth in place. It’s the leading cause of tooth loss in adults, and the CDC estimates nearly half of U.S. adults 30 and older have some form of it. At West Valley Periodontics in Surprise and Avondale, AZ, our periodontists diagnose and treat every stage, from early gingivitis to advanced periodontitis, using deep cleaning, PerioView-guided treatment, laser therapy and, when needed, gum surgery.",
     "image": "gumDiseaseHero"
   },
   "detail": {
     "title": "The battle against <em>gum disease</em>",
     "body": [
-      "Gum disease, also known as periodontal disease, is a common condition that affects the gums and the structures that support your teeth. It typically begins with bacterial plaque building up along the gumline, which inflames the gums (gingivitis). If left untreated, gingivitis can progress to periodontitis, where the infection spreads deeper and can cause bone and tissue loss around the teeth.",
-      "Symptoms include red, swollen or tender gums, bleeding when brushing or flossing, persistent bad breath, receding gums, and loose or shifting teeth. Risk factors include poor oral hygiene, smoking, genetics, hormonal changes, certain medications, and health conditions such as diabetes.",
-      "Prevention and early detection are crucial. Good daily hygiene and professional cleanings remove plaque and prevent inflammation. If you are diagnosed with gum disease, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, gum surgery or other care, depending on how advanced it is."
+      "Gum disease typically begins with bacterial plaque building up along the gumline, which inflames the gums (gingivitis). If it isn’t treated, the infection can spread below the gumline (periodontitis), where it breaks down the gum attachment and the bone around the teeth.",
+      "Risk factors include poor oral hygiene, smoking, genetics, hormonal changes, certain medications and health conditions such as diabetes. Gum disease is also associated with heart disease, diabetes and other conditions, so healthy gums are part of your overall health.",
+      "Prevention and early detection matter most. Good daily hygiene and professional cleanings remove plaque and prevent inflammation. If you have gum disease, treatment usually starts with <a href=\"/scaling-and-root-planing\">scaling and root planing</a> and may include <a href=\"/laser-gum-surgery\">laser gum surgery</a> for areas that need more care. Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
     ],
     "image": "xrayConsult"
   },
@@ -26,6 +27,89 @@
     "Receding gums",
     "Loose or shifting teeth"
   ],
+  "blocks": [
+    {
+      "id": "signs",
+      "title": "Signs of gum disease",
+      "body": [
+        "Gum disease is often painless in its early stages, so many people don’t know they have it. Common signs include:"
+      ],
+      "bullets": [
+        "Gums that bleed when you brush or floss (see <a href=\"/bleeding-gums\">bleeding gums</a>)",
+        "Red, swollen or tender gums",
+        "Bad breath or a bad taste that doesn’t go away (see <a href=\"/bad-breath\">bad breath</a>)",
+        "Gums pulling away from the teeth (see <a href=\"/receding-gums\">receding gums</a>)",
+        "Loose or shifting teeth, or a change in your bite (see <a href=\"/loose-teeth\">loose teeth</a>)",
+        "Pus between the teeth and gums"
+      ]
+    },
+    {
+      "id": "stages",
+      "title": "The stages of gum disease",
+      "steps": [
+        {
+          "title": "Gingivitis",
+          "body": "Plaque inflames the gums, which may bleed. There’s no bone loss yet, and it’s reversible with a professional cleaning and good home care."
+        },
+        {
+          "title": "Periodontitis",
+          "body": "Infection spreads below the gumline, forming pockets between the gums and teeth, and the supporting bone begins to break down. Treatment can stop it, but lost bone doesn’t grow back on its own."
+        },
+        {
+          "title": "Advanced periodontitis",
+          "body": "Deep pockets and significant bone loss can make teeth loose. Treatment focuses on saving teeth where possible and replacing those that can’t be saved."
+        }
+      ]
+    },
+    {
+      "id": "treatment",
+      "title": "How we treat gum disease at West Valley Periodontics",
+      "steps": [
+        {
+          "title": "Comprehensive exam",
+          "body": "We measure the pocket around every tooth, take X-rays and review your health history."
+        },
+        {
+          "title": "Scaling and root planing (deep cleaning)",
+          "body": "Often guided by the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a>, so we can see the root surface."
+        },
+        {
+          "title": "Laser gum therapy or gum surgery",
+          "body": "For pockets that don’t heal with deep cleaning alone."
+        },
+        {
+          "title": "Periodontal maintenance",
+          "body": "Regular <a href=\"/periodontal-maintenance\">periodontal maintenance</a> cleanings, usually every few months, to keep the disease under control."
+        }
+      ]
+    },
+    {
+      "id": "when-to-see-a-periodontist",
+      "title": "When should you see a periodontist instead of your dentist?",
+      "body": [
+        "Your general dentist can treat early gingivitis. It’s time to see a <a href=\"/what-is-a-periodontist\">periodontist</a> if you have deep gum pockets, bone loss on X-rays, gum recession, loose teeth, gum disease that keeps coming back, or a health condition such as diabetes that makes gum disease harder to control. You can book with us directly; no referral is needed."
+      ]
+    }
+  ],
+  "relatedSymptoms": [
+    "bleeding-gums",
+    "receding-gums",
+    "loose-teeth"
+  ],
+  "relatedServices": [
+    "scaling-and-root-planing",
+    "laser-gum-surgery",
+    "periodontal-maintenance"
+  ],
+  "medical": {
+    "type": "MedicalCondition",
+    "name": "Periodontal disease",
+    "alternateName": [
+      "Gum disease",
+      "Periodontitis",
+      "Gingivitis"
+    ]
+  },
   "faqs": [
     {
       "q": "What is gum disease, and what causes it?",
@@ -37,15 +121,31 @@
     },
     {
       "q": "How can gum disease be prevented?",
-      "a": "Gum disease can be prevented through good oral hygiene: brushing at least twice a day, flossing daily to remove plaque between teeth, using an antiseptic mouthwash, and scheduling regular dental check-ups and cleanings."
+      "a": "Gum disease can be prevented through good oral hygiene: brushing at least twice a day, flossing daily to remove plaque between teeth, and scheduling regular dental check-ups and cleanings."
     },
     {
       "q": "What are the treatment options for gum disease?",
-      "a": "Treatment depends on the severity of the condition. Early stages like gingivitis can often be reversed with professional cleanings and improved hygiene at home. For more advanced periodontitis, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, gum surgery and other interventions recommended by your periodontist."
+      "a": "Treatment depends on the severity of the condition. Early stages like gingivitis can often be reversed with professional cleanings and improved hygiene at home. For more advanced periodontitis, treatment may include scaling and root planing (deep cleaning), antibiotic therapy, laser gum therapy or gum surgery, as recommended by your periodontist."
     },
     {
       "q": "Can gum disease affect overall health?",
-      "a": "Yes. Gum disease has been linked to heart disease, diabetes, respiratory infections and adverse pregnancy outcomes. The inflammation and bacteria associated with gum disease can enter the bloodstream and affect other parts of the body, which is why healthy gums matter for your overall well-being."
+      "a": "Research has linked gum disease with heart disease, diabetes, respiratory infections and pregnancy complications. Gum disease is associated with these conditions, which is one more reason healthy gums matter for your overall well-being."
+    },
+    {
+      "q": "Can gum disease be cured?",
+      "a": "Gingivitis can be fully reversed. Periodontitis can’t be “cured” in the sense of regrowing lost bone on its own, but it can be stopped and kept under control with treatment and regular periodontal maintenance, and many patients keep their natural teeth for life."
+    },
+    {
+      "q": "Is gum disease contagious?",
+      "a": "The bacteria involved can be passed through saliva, but whether someone develops gum disease depends mostly on their own risk factors, such as oral hygiene, smoking, genetics and conditions like diabetes."
+    },
+    {
+      "q": "How much does gum disease treatment cost?",
+      "a": "It depends on how advanced the disease is and how many areas need treatment. Most dental insurance plans cover part of deep cleaning and periodontal surgery. We give you a written estimate before treatment begins, and CareCredit and Lending Club financing are available."
+    },
+    {
+      "q": "Do I need a referral to treat gum disease?",
+      "a": "No. You can call our Surprise or Avondale office directly. We’ll keep your general dentist updated on your care."
     }
   ]
 }

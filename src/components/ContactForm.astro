@@ -33,7 +33,7 @@ const callUs = `call Surprise ${site.offices[0].phone} or Avondale ${site.office
     <div>
       <label for="cf-date" class="text-sm font-semibold text-navy">Preferred date <span class="text-royal" aria-hidden="true">*</span></label>
       <input id="cf-date" name="date" type="date" required aria-required="true" min={todayInArizona()} class={input} aria-describedby="cf-date-hint cf-date-error" data-min-today />
-      <p id="cf-date-hint" class="mt-1.5 text-[0.8125rem] text-text">We’re open {site.hours[0].days.toLowerCase()}. We’ll call to confirm a time.</p>
+      <p id="cf-date-hint" class="mt-1.5 text-[0.8125rem] text-text">We’re open {site.hours[0].days.replace(' – ', '–')}. We’ll call to confirm a time.</p>
       <p id="cf-date-error" class="field-error" data-error-for="date"></p>
     </div>
     <div>

@@ -3,10 +3,11 @@
  * West Valley Periodontics logo: the original diamond mark + a typeset wordmark in the site's own fonts
  * ("West Valley" in Newsreader, "PERIODONTICS" in Hanken Grotesk), so the logo matches the rest of the site.
  * variant "light" = white/light-green text for dark backgrounds.
- * The visible text ("West Valley Periodontics") is the link's accessible name; the tagline is hidden from screen readers.
+ * The visible text is the link's accessible name.
  */
 import { Image } from 'astro:assets';
 import mark from '../assets/brand/wvp-mark.png';
+import { site } from '../data/site';
 
 interface Props {
   variant?: 'color' | 'light';
@@ -40,8 +41,8 @@ const light = variant === 'light';
     </span>
     {
       withTagline && (
-        <span aria-hidden="true" class:list={['mt-3 font-display text-[0.9375rem] font-light italic leading-snug', light ? 'text-white/75' : 'text-steel']}>
-          Your ultimate team for modern periodontics
+        <span class:list={['mt-3 max-w-[17rem] font-display text-[0.9375rem] font-light italic leading-snug', light ? 'text-white/75' : 'text-steel']}>
+          {site.tagline}
         </span>
       )
     }

@@ -1,5 +1,5 @@
 ---
-/** Accessible FAQ accordion built on <details>, plus FAQPage structured data. */
+/** Accessible FAQ accordion built on <details>, plus FAQPage structured data. Answers may contain simple HTML links. */
 interface Props {
   faqs: { q: string; a: string }[];
   schema?: boolean;
@@ -8,7 +8,7 @@ const { faqs, schema = true } = Astro.props;
 const data = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } })),
 };
 ---
 <div class="border-t border-line">
@@ -22,7 +22,7 @@ const data = {
             <span class="absolute left-1/2 top-0 h-4 w-[1.5px] -translate-x-1/2 bg-royal transition-transform duration-300 group-open:scale-y-0" />
           </span>
         </summary>
-        <p class="max-w-3xl pb-7 pr-10 text-text">{f.a}</p>
+        <p class="prose-inline max-w-3xl pb-7 pr-10 text-text" set:html={f.a} />
       </details>
     ))
   }
