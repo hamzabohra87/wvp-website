@@ -17,6 +17,7 @@ import drBohra from '../assets/images/dr-aziz-bohra.jpg';
 import drChen from '../assets/images/dr-clark-chen.jpg';
 import implantModel from '../assets/images/implant-model.jpg';
 import toothModelTray from '../assets/images/tooth-model-tray.jpg';
+import perioviewExplorerCloseup from '../assets/images/perioview-explorer-closeup.jpg';
 import xrayConsult from '../assets/images/xray-consult.jpg';
 import gumExam from '../assets/images/gum-exam.jpg';
 import scalingTreatment from '../assets/images/scaling-treatment.jpg';
@@ -80,6 +81,7 @@ export const images = {
   allOnFourModel: { src: allOnFourModel, alt: 'A model of a full-arch, implant-supported set of teeth' },
   healthyGums: { src: healthyGums, alt: 'A close-up of healthy pink gums and a bright smile' },
   xrayConsult: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient' },
+  perioviewExplorer: { src: perioviewExplorerCloseup, alt: 'The PerioView explorer, a thin endoscope probe, held at the gumline during a deep cleaning', position: '40% center' },
   toothModel: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit' },
 
   // ---- Doctors (portraits, 2:3)

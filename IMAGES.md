@@ -10,7 +10,8 @@ All photos currently come from the old westvalleyperio.com. None show Dr. Katie 
 | `homeTechnology` | Home "Technology" | `operatory-perioview.jpg` | |
 | `aboutHero` / `insuranceHero` | About / Insurance banners | `office-operatory.jpg` | |
 | `teamHero` / `painlessHero` / `painlessCare` | Team / Painless Gum Surgery | `team-bohra-staff.jpg` | |
-| `servicesHero` / `toothModel` | Services banner, SRP page | `tooth-model-tray.jpg` | |
+| `servicesHero` / `toothModel` | Services banner, Bad Breath banner | `tooth-model-tray.jpg` | |
+| `perioviewExplorer` | Scaling and Root Planing page (section photo) | `perioview-explorer-closeup.jpg` | PerioView explorer at the gumline; photo from the PerioView company site |
 | `patientHero` / `xrayConsult` | Patient Info banner & forms; Gum Disease & Implants pages | `xray-consult.jpg` | stock photo from old site |
 | `schedulingHero` / `perioviewHero` / `perioviewRoom` | Scheduling banner, PerioView page | `operatory-perioview.jpg` | |
 | `contactHero` / `laserHero` / `laserTreatment` | Contact, Laser, Painless, PerioView pages | `assistant-endoscope.jpg` | |
