@@ -9,15 +9,15 @@
   },
   "hero": {
     "title": "Gum Disease Treatment",
-    "lead": "Gum disease (periodontal disease) is a bacterial infection of the gums and the bone that holds your teeth in place. It’s the leading cause of tooth loss in adults, and the CDC estimates nearly half of U.S. adults 30 and older have some form of it. Our periodontists diagnose and treat every stage, from early gingivitis to advanced periodontitis, using deep cleaning, PerioView-guided treatment, laser therapy and, when needed, gum surgery.",
+    "lead": "Gum disease (periodontal disease) is a bacterial infection of the gums and the bone that holds your teeth in place. It’s the leading cause of tooth loss in adults, and the CDC estimates nearly half of U.S. adults 30 and older have some form of it. Our periodontists diagnose and treat every stage, from early gingivitis to advanced periodontitis, using deep cleaning, PerioView-guided treatment, laser therapy and gum surgery when needed.",
     "image": "gumDiseaseHero"
   },
   "detail": {
     "title": "The battle against <em>gum disease</em>",
     "body": [
       "Gum disease typically begins with bacterial plaque building up along the gumline, which inflames the gums (gingivitis). If it isn’t treated, the infection can spread below the gumline (periodontitis), where it breaks down the gum attachment and the bone around the teeth.",
-      "Risk factors include poor oral hygiene, smoking, genetics, hormonal changes, certain medications and health conditions such as diabetes. Gum disease is also associated with heart disease, diabetes and other conditions, so healthy gums are part of your overall health.",
-      "Prevention and early detection matter most. Good daily hygiene and professional cleanings remove plaque and prevent inflammation. If you have gum disease, treatment usually starts with <a href=\"/scaling-and-root-planing\">scaling and root planing</a> and may include <a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a> for areas that need more care. Our periodontists, <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> lead your care from the first exam on."
+      "Risk factors include poor oral hygiene, smoking, genetics, hormonal changes, certain medications and health conditions such as diabetes. Gum disease also increases the risk of heart disease, diabetes, Alzheimer’s disease, premature birth and low birth weight, and other conditions, so healthy gums are part of your overall health.",
+      "Prevention and early detection matter most. Good daily hygiene and professional cleanings remove plaque and prevent inflammation. If you have gum disease, treatment usually starts with <a href=\"/scaling-and-root-planing\">scaling and root planing</a> and may include <a href=\"/laser-gum-surgery\">LANAP laser gum surgery</a> and bone grafting for areas that need more care."
     ],
     "image": "xrayConsult"
   },
@@ -129,7 +129,7 @@
     },
     {
       "q": "Can gum disease affect overall health?",
-      "a": "Research has linked gum disease with heart disease, diabetes, Alzheimer’s disease, respiratory infections and pregnancy complications. Gum disease is associated with these conditions, which is one more reason healthy gums matter for your overall well-being."
+      "a": "Yes. Gum disease increases the risk of heart disease, diabetes, Alzheimer’s disease, premature birth and low birth weight, and other conditions, which is one more reason healthy gums matter for your overall well-being."
     },
     {
       "q": "Can gum disease be cured?",
