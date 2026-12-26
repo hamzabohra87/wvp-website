@@ -112,7 +112,7 @@ export const serviceLinks: NavChild[] = [
   { label: 'Periodontal Maintenance', href: '/periodontal-maintenance' },
   { label: 'PerioView Dental Endoscope', href: '/perioview-dental-endoscope' },
   { label: 'Dental Implants', href: '/dental-implants' },
-  { label: 'All-on-Four Dental Implants', href: '/all-on-four-implant-surgery' },
+  { label: 'All-on-X Dental Implants', href: '/all-on-four-implant-surgery' },
   { label: 'Gum Grafting', href: '/tissue-grafting' },
 ];
 

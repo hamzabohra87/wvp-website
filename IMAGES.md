@@ -17,8 +17,8 @@ All photos currently come from the old westvalleyperio.com. None show Dr. Katie 
 | `contactHero` / `laserHero` / `laserTreatment` | Contact, Laser, Painless, PerioView pages | `assistant-endoscope.jpg` | |
 | `gumDiseaseHero` / `gumExam` | Gum Disease banner, Tissue Grafting page | `gum-exam.jpg` | stock photo from old site |
 | `scalingHero` / `scalingTreatment` | Scaling & Root Planing | `scaling-treatment.jpg` | stock, only 940 px wide; replace with a larger photo if available |
-| `implantsHero` / `implantModel` | Dental Implants, All-On-Four | `implant-model.jpg` | stock photo from old site |
-| `allOnFourHero` / `allOnFourModel` | All-On-Four | `all-on-four-model.jpg` | 940 px wide |
+| `implantsHero` / `implantModel` | Dental Implants, All-on-X | `implant-model.jpg` | stock photo from old site |
+| `allOnFourHero` / `allOnFourModel` | All-on-X | `all-on-four-model.jpg` | 940 px wide |
 | `graftingHero` / `healthyGums` | Tissue Grafting | `healthy-gums.jpg` | 940 px wide |
 | `aboutOffice` | About "Our practice", Home & About video posters, Laser page | `office-operatory.jpg` | Cropped to hide the gas tank and hoses |
 | **`aboutGroup`** | Not shown yet | **placeholder** | Wanted: group photo of Dr. Bohra and Dr. Chen (portrait 4:5). When it arrives, set the About page `difference.image` to `aboutGroup` |
