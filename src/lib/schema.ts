@@ -110,8 +110,12 @@ export function medicalWebPage(opts: {
     description: opts.description,
     inLanguage: 'en-US',
     publisher: { '@id': ids.org },
+    // Machine-readable byline (not shown on the page): written by the practice, last updated.
+    author: { '@id': ids.org },
+    ...(opts.lastReviewed ? { dateModified: opts.lastReviewed } : {}),
     ...(opts.image ? { primaryImageOfPage: abs(opts.image) } : {}),
-    ...(opts.lastReviewed ? { lastReviewed: opts.lastReviewed } : {}),
+    // "lastReviewed" only once a doctor has actually reviewed the page.
+    ...(opts.lastReviewed && opts.reviewer ? { lastReviewed: opts.lastReviewed } : {}),
     ...(opts.reviewer ? { reviewedBy: { '@id': ids.person(opts.reviewer) } } : {}),
     ...(opts.about
       ? {
