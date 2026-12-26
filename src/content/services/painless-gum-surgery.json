@@ -9,7 +9,7 @@
   },
   "hero": {
     "title": "Painless, Comfortable Gum Surgery",
-    "lead": "Many people put off gum treatment because they’re worried it will hurt. We design every procedure around your comfort, with local anesthesia, sedation options and minimally invasive techniques. That means fewer incisions and an easier recovery. Most patients tell us treatment was far easier than they expected.",
+    "lead": "Many people put off gum treatment because they’re worried it will hurt. We design every procedure around your comfort, with local anesthesia, sedation options and minimally invasive techniques. In most cases, no incisions or sutures are needed. Patients often tell us treatment was far easier than they expected.",
     "image": "painlessHero"
   },
   "detail": {
@@ -62,7 +62,7 @@
   "faqs": [
     {
       "q": "Is gum surgery painful?",
-      "a": "With modern anesthesia, most patients feel pressure but not pain during gum surgery. Afterward, discomfort is usually mild and managed with over-the-counter pain relievers."
+      "a": "With modern anesthesia and minimally invasive techniques, most patients feel pressure but not pain during gum surgery. Afterward, discomfort is usually mild and managed with over-the-counter pain relievers."
     },
     {
       "q": "Do you offer sedation for gum surgery?",
@@ -70,7 +70,7 @@
     },
     {
       "q": "Can I drive home after treatment?",
-      "a": "After local anesthesia alone, usually yes. If you have oral or IV sedation, you’ll need someone to drive you home."
+      "a": "Yes, after local anesthesia or nitrous oxide (laughing gas). If you have oral or IV sedation, you’ll need someone to drive you home."
     }
   ]
 }
