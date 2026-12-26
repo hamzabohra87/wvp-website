@@ -153,8 +153,8 @@ export const nav: NavItem[] = [
       { label: 'Patient Information', href: '/patient-information' },
       { label: 'Patient Forms', href: '/patient-information#forms' },
       { label: 'Scheduling', href: '/scheduling' },
-      { label: 'For Referring Dentists', href: '/referring-dentists' },
     ],
   },
+  { label: 'Referring Dentists', href: '/referring-dentists' },
   { label: 'Contact', href: '/contact-us' },
 ];
