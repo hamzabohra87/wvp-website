@@ -9,22 +9,22 @@
   },
   "hero": {
     "title": "PerioView Dental Endoscope",
-    "lead": "The PerioView dental endoscope is a tiny camera on a thin, flexible fiber that lets our periodontists see the tooth root below the gumline, magnified on a chairside monitor, without cutting the gums. We use it to find hidden tartar and bacteria, confirm roots are truly clean during deep cleanings, and in many cases treat gum disease without traditional flap surgery.",
+    "lead": "The PerioView dental endoscope is a tiny camera that lets our periodontists see the tooth root below the gumline, magnified on a chairside monitor, without cutting the gums. We use it to find hidden tartar and bacteria, confirm roots are truly clean during deep cleanings, and in many cases treat gum disease without traditional flap surgery.",
     "image": "perioviewHero"
   },
   "detail": {
     "title": "See below the gumline <em>without incisions</em>",
     "body": [
-      "In a normal exam, the root surface below the gumline can’t be seen, so tartar and bacteria in deep pockets can be missed. The PerioView endoscope lets our periodontists see and diagnose <a href=\"/gum-disease\">gum disease</a> below the gumline in clear, magnified detail.",
-      "Because PerioView shows the root surface without the need for incisions, treatment such as <a href=\"/scaling-and-root-planing\">scaling and root planing</a> can be more thorough and less invasive. That can mean less discomfort after treatment and a faster recovery.",
-      "Patients can watch on the monitor too. Seeing exactly what we see helps answer questions before treatment begins. Ask <a href=\"/team/dr-aziz-bohra\">Dr. Bohra</a> about PerioView at your next visit."
+      "In a normal exam, the root surface below the gumline can’t be seen, so tartar and bacteria in deep pockets can be missed. The PerioView endoscope lets our periodontal therapists see and treat <a href=\"/gum-disease\">gum disease</a> below the gumline in clear, magnified detail.",
+      "Because PerioView shows the root surface without the need for incisions, treatment such as osseous (gum) surgery can be more thorough and less invasive. That can mean less discomfort after treatment and a faster recovery.",
+      "Patients can watch on the monitor too. Seeing exactly what we see helps answer questions before treatment begins. Ask <a href=\"/team\">our doctors</a> about PerioView at your next visit."
     ],
     "image": "laserTreatment"
   },
   "highlights": [
     "No incisions needed to see the root",
     "Finds hidden plaque and tartar",
-    "More thorough deep cleaning",
+    "Finds vertical root fractures and abnormalities",
     "You can see what we see"
   ],
   "blocks": [
@@ -59,11 +59,11 @@
   "faqs": [
     {
       "q": "What is a PerioView endoscope, and how is it used?",
-      "a": "It is a specialized dental instrument that lets us see the gum tissue and tooth roots beneath the gumline without surgery. A very small camera on a flexible fiber lets us examine areas that can’t be seen during a routine exam."
+      "a": "It is a specialized dental instrument that lets us see the gum tissue and tooth roots beneath the gumline without surgery. A very small camera lets us examine areas that can’t be seen during a routine exam."
     },
     {
       "q": "What are the benefits?",
-      "a": "A clearer view of periodontal pockets, earlier detection of gum disease, more accurate diagnosis and targeted treatment planning. It also lets us confirm that the roots are thoroughly cleaned during procedures such as scaling and root planing, and monitor healing over time."
+      "a": "A clearer view of periodontal pockets, more accurate diagnosis and targeted treatment planning. It also lets us confirm that the roots are thoroughly cleaned during procedures such as scaling and root planing combined with LANAP, and guided tissue regeneration with biologics (bone grafting), and monitor healing over time."
     },
     {
       "q": "Is it painful or uncomfortable?",
@@ -75,15 +75,11 @@
     },
     {
       "q": "How does it lead to better results?",
-      "a": "It allows more precise, thorough cleaning of periodontal pockets, which improves gum health and lowers the risk of gum disease getting worse. Finding problems early means treatment can start sooner and be tailored to you, helping you keep your natural teeth."
+      "a": "It allows more precise, thorough cleaning of periodontal pockets, which improves gum health and lowers the risk of gum disease getting worse. Treatment can be tailored to you, helping you keep your natural teeth."
     },
     {
       "q": "Is PerioView an alternative to gum surgery?",
       "a": "For some patients, yes. Because the endoscope lets us see and clean the root surface without opening the gums, some patients who would otherwise need flap surgery can be treated non-surgically. Whether it’s right for you depends on your pocket depths and bone levels."
-    },
-    {
-      "q": "Does insurance cover endoscope-assisted cleaning?",
-      "a": "The deep cleaning itself is usually covered as scaling and root planing under many plans. We’ll check your benefits and give you an estimate before treatment."
     }
   ]
 }
