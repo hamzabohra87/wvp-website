@@ -9,14 +9,14 @@
   },
   "hero": {
     "title": "Dental Implants",
-    "lead": "A dental implant is a small titanium post that replaces the root of a missing tooth. Once it bonds with the jawbone, it holds a crown, a bridge or a full set of teeth. Our implants are planned and placed by periodontists, the specialists in the gums and bone that every implant relies on. <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> is also trained in prosthodontics (replacing teeth), so one team plans both the surgery and how your new teeth will look.",
+    "lead": "A dental implant is a small titanium post that replaces the root of a missing tooth. Once it bonds with the jawbone, it holds a crown, a bridge or a full set of teeth.",
     "image": "implantsHero"
   },
   "detail": {
     "title": "Rediscover the confidence <em>in your smile</em>",
     "body": [
       "An implant looks, feels and works like a natural tooth. Unlike a removable denture, it is fixed in place: there is nothing to take out at night and no adhesive. Unlike a bridge, it doesn’t rely on the teeth next to it for support. And because it acts like a root, it helps keep the jawbone from shrinking where a tooth was lost.",
-      "Our periodontists, <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> and <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a>, plan each implant with a 3D (CBCT) scan and work with your general dentist on the final crown or bridge.",
+      "We plan each implant with X-rays (CBCT) along with a 3D scan, and work with your general dentist on the final crown or bridge.",
       "If <a href=\"/loose-teeth\">loose teeth</a> or advanced <a href=\"/gum-disease\">gum disease</a> mean several teeth can’t be saved, a full arch can be replaced with <a href=\"/all-on-four-implant-surgery\">All-on-X dental implants</a>."
     ],
     "image": "xrayConsult"
@@ -34,7 +34,7 @@
       "steps": [
         {
           "title": "Consultation and imaging",
-          "body": "An exam, X-rays and a 3D scan (CBCT) to measure the bone and plan exactly where the implant will go."
+          "body": "An exam, X-rays (CBCT) and a 3D scan to measure the bone and plan exactly where the implant will go."
         },
         {
           "title": "Bone grafting, if needed",
@@ -148,7 +148,7 @@
     },
     {
       "q": "Does insurance cover dental implants?",
-      "a": "Coverage varies. Some plans cover part of the implant or crown; others cover none. We verify your benefits and offer financing."
+      "a": "Coverage varies. Some plans cover part of the implant or crown. We verify your benefits and offer financing."
     }
   ]
 }
