@@ -17,7 +17,7 @@ This file is read automatically by Claude Code. It explains how the website work
 2. Run `npm install` once if `node_modules/` is missing (Node 22.23+).
 3. Run **`npm run build`** and **`npm run check`**. Both must finish with 0 errors.
 4. If the change affects how a page **looks** (photos, layout, new sections, long text), run `npm run dev` and look at the page at desktop (1440 px) and phone (390 px) widths; Playwright screenshots work well. Plain text or number edits only need the build and check.
-5. **Tell the user what you changed, then ask before publishing.** Publishing = pushing to the `main` branch: Cloudflare rebuilds and publishes in about 1–2 minutes. A failed build does **not** publish (the live site keeps the last good version).
+5. **Publish straight to `main`** (the site owner asked for this in Dec 2026: don't ask first), then tell the user what changed and where to see it. Only publish after the build and check pass. Publishing = pushing to the `main` branch: Cloudflare rebuilds and publishes in about 1–2 minutes. A failed build does **not** publish (the live site keeps the last good version).
 6. Keep `README.md`, `IMAGES.md` and **this file** accurate if you change how something works or the Status list below.
 7. If something is left unfinished (e.g. "photo coming later"), say so clearly in your summary.
 
