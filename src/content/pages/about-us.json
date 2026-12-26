@@ -6,15 +6,14 @@
   "hero": {
     "kicker": "About us",
     "title": "About West Valley Periodontics",
-    "lead": "Specialist gum care and dental implants for Surprise, Avondale and the West Valley.",
     "image": "aboutHero"
   },
   "sections": {
     "story": {
       "kicker": "Our practice",
-      "title": "Caring for the West Valley <em>since 2002</em>",
+      "title": "Saving smiles <em>since 2002</em>",
       "body": [
-        "West Valley Periodontics was founded in 2002 by periodontist <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and has cared for patients in Arizona’s West Valley ever since. Today our two periodontists, Dr. Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at offices in <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a>, treating <a href=\"/gum-disease\">gum disease</a>, <a href=\"/receding-gums\">receding gums</a> and <a href=\"/dental-implants\">missing teeth</a> with technology including <a href=\"/laser-gum-surgery\">LANAP laser gum therapy</a>, 3D scans and the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>.",
+        "West Valley Periodontics was founded in 2002 by <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a> and has cared for patients in Arizona ever since. Today our two periodontists, Dr. Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, see patients at offices in <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a>, treating <a href=\"/gum-disease\">gum disease</a>, <a href=\"/receding-gums\">receding gums</a> and <a href=\"/dental-implants\">missing teeth</a> with the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>, the latest <a href=\"/tissue-grafting\">gum grafting</a> techniques and <a href=\"/dental-implants\">implant therapy</a>.",
         "Our patients return to us because they trust our commitment to care that puts their oral health, comfort and financial considerations first."
       ],
       "bullets": [],
@@ -39,7 +38,7 @@
         },
         {
           "title": "Periodontists",
-          "body": "<a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> (founder) · <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a> (periodontics and prosthodontics)"
+          "body": "<a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra, DDS, MS</a> · <a href=\"/team/dr-clark-chen\">Dr. Clark Chen, DMD</a>"
         },
         {
           "title": "Offices",
@@ -51,15 +50,11 @@
         },
         {
           "title": "Technology",
-          "body": "PerioView dental endoscope, LANAP® laser gum therapy, 3D (CBCT) scans"
-        },
-        {
-          "title": "Insurance",
-          "body": "A wide range of dental insurance plans, including Delta Dental, MetLife, Cigna and Aetna (<a href=\"/insurance\">details</a>)"
+          "body": "PerioView dental endoscope, LANAP® laser gum therapy, 3D scanner and CBCT"
         },
         {
           "title": "Financing",
-          "body": "CareCredit, Lending Club"
+          "body": "Cherry"
         },
         {
           "title": "New-patient forms",
@@ -67,7 +62,7 @@
         },
         {
           "title": "Languages",
-          "body": "English and Spanish (se habla español); new-patient forms in both"
+          "body": "English, Spanish (se habla español) and Gujarati"
         }
       ]
     },
@@ -76,7 +71,7 @@
       "title": "The West Valley <em>difference</em>",
       "body": [
         "Every treatment at West Valley Periodontics is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants. Dr. Chen is also trained in prosthodontics, the specialty focused on replacing teeth.",
-        "We start with the least invasive option that will work. The PerioView endoscope lets us see and clean root surfaces below the gumline without incisions, and laser therapy means less bleeding and swelling than traditional gum surgery for many patients."
+        "We start with the least invasive option that will work. The PerioView endoscope lets us see and clean root surfaces below the gumline without incisions."
       ],
       "image": "painlessCare"
     },
@@ -91,6 +86,14 @@
       "cta": {
         "label": "Request an appointment",
         "href": "/contact-us"
+      }
+    },
+    "reviews": {
+      "kicker": "Patient reviews",
+      "title": "Hear it from <em>our patients</em>",
+      "cta": {
+        "label": "Read our Google reviews",
+        "href": "https://maps.app.goo.gl/1EoaKHmd1jC624617"
       }
     }
   }

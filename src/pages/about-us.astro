@@ -7,6 +7,7 @@ import Stats from '../components/Stats.astro';
 import VideoCard from '../components/VideoCard.astro';
 import CtaBand from '../components/CtaBand.astro';
 import Icon from '../components/Icon.astro';
+import Testimonials from '../components/Testimonials.astro';
 import { getPage, section } from '../lib/content';
 import { breadcrumbs } from '../lib/schema';
 
@@ -15,6 +16,7 @@ const story = section(page, 'story');
 const glance = section(page, 'glance');
 const difference = section(page, 'difference');
 const video = section(page, 'video');
+const reviews = section(page, 'reviews');
 const cta = section(page, 'cta');
 ---
 <Base title={page.seo.title} description={page.seo.description} schema={[breadcrumbs([{ name: 'About Us' }])]}>
@@ -68,6 +70,25 @@ const cta = section(page, 'cta');
       <div class="lg:col-span-5 lg:col-start-8">
         <Photo slot={difference.image!} class="cut-tr aspect-[4/5] [--cut:4rem]" />
       </div>
+    </div>
+  </section>
+
+  <!-- PATIENT REVIEWS (linked from the About menu as /about-us#reviews) -->
+  <section id="reviews" class="section scroll-mt-28 bg-paper">
+    <div class="container-x">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <SectionHeading kicker={reviews.kicker} title={reviews.title} />
+        {
+          reviews.cta && (
+            <a href={reviews.cta.href} target="_blank" rel="noopener" class="link-arrow shrink-0">
+              {reviews.cta.label}
+              <Icon name="arrow-up-right" class="h-4 w-4" />
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          )
+        }
+      </div>
+      <div class="mt-14"><Testimonials /></div>
     </div>
   </section>
 

@@ -26,7 +26,7 @@ export const site = {
   tagline: 'Periodontists serving Surprise, Avondale and the West Valley since 2002',
   foundingYear: 2002,
   /** Languages spoken by the team */
-  languages: ['English', 'Spanish'],
+  languages: ['English', 'Spanish', 'Gujarati'],
   defaultDescription:
     'Periodontists in Surprise and Avondale, Arizona. Gum disease treatment, deep cleaning, LANAP laser gum surgery, gum grafting and dental implants since 2002. No referral needed.',
 
@@ -143,7 +143,7 @@ export const nav: NavItem[] = [
     children: [
       { label: 'About Us', href: '/about-us' },
       { label: 'Our Team', href: '/team' },
-      ...locationLinks,
+      { label: 'Patient Reviews', href: '/about-us#reviews' },
     ],
   },
   {

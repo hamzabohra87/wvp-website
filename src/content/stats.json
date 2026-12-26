@@ -1,5 +1,5 @@
 [
-  { "id": "years", "order": 1, "value": "24+", "label": "Years caring for West Valley smiles" },
+  { "id": "years", "order": 1, "value": "24+", "label": "Years caring for patients" },
   { "id": "offices", "order": 2, "value": "2", "label": "Offices: Surprise & Avondale" },
   { "id": "referral", "order": 3, "value": "No", "label": "Referral needed: call either office" }
 ]

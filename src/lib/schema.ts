@@ -48,7 +48,7 @@ function location(o: Office) {
     ],
     isAcceptingNewPatients: true,
     availableLanguage: site.languages.map((name) => ({ '@type': 'Language', name })),
-    paymentAccepted: 'Dental insurance, CareCredit, Lending Club',
+    paymentAccepted: 'Dental insurance, Cherry financing',
     currenciesAccepted: 'USD',
     employee: doctorIds.map((d) => ({ '@id': ids.person(d) })),
     availableService: serviceLinks.map((s) => ({ '@type': 'MedicalProcedure', name: s.label, url: abs(s.href) })),
