@@ -20,5 +20,17 @@
     ],
     "name": "Margaret",
     "source": "Google review"
+  },
+  {
+    "id": "top-notch-team",
+    "order": 3,
+    "quote": [
+      "Top notch team. Kind and welcoming. Very clear cut and explanatory in their methods. […] Dr. Bohra and his support staff are excellent."
+    ],
+    "name": "Arthur",
+    "source": "Google review",
+    "mentions": [
+      "aziz-bohra"
+    ]
   }
 ]
