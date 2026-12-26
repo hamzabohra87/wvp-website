@@ -153,7 +153,6 @@ const doctors = defineCollection({
     }),
     bio: z.array(z.string()),
     /** Optional light-hearted story, shown separately and clearly labelled as humor */
-    legend: z.array(z.string()).default([]),
   }),
 });
 

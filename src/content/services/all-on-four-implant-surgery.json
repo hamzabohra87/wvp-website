@@ -1,15 +1,15 @@
 {
   "order": 8,
   "name": "All-on-Four Dental Implants",
-  "summary": "A full arch of fixed teeth on four implants: a permanent alternative to dentures.",
+  "summary": "A full arch of fixed teeth on four implants: a fixed alternative to removable dentures.",
   "category": "Replacing teeth",
   "seo": {
     "title": "All-on-4 Full-Arch Dental Implants | Surprise & Avondale, AZ",
-    "description": "Replace a full arch of teeth with All-on-4 implants in Surprise and Avondale, AZ: a fixed, permanent alternative to dentures, planned by a periodontist-prosthodontist."
+    "description": "Replace a full arch of teeth with All-on-4 implants in Surprise and Avondale, AZ: a fixed alternative to removable dentures, planned by a periodontist-prosthodontist."
   },
   "hero": {
     "title": "All-on-Four Full-Arch Dental Implants",
-    "lead": "All-on-Four replaces a full upper or lower arch of teeth with a fixed bridge supported by four dental implants. It’s a permanent alternative to dentures: the teeth don’t come out, don’t need adhesive and let you eat normally again. At West Valley Periodontics, full-arch cases are planned by our periodontists, including Dr. Clark Chen, who is trained in both implant surgery and prosthodontics.",
+    "lead": "All-on-Four replaces a full upper or lower arch of teeth with a fixed bridge supported by four dental implants. It’s a fixed alternative to removable dentures: the teeth don’t come out, don’t need adhesive and let you eat normally again. At West Valley Periodontics, full-arch cases are planned by our periodontists, including Dr. Clark Chen, who is trained in both implant surgery and prosthodontics.",
     "image": "allOnFourHero"
   },
   "detail": {
@@ -17,7 +17,7 @@
     "body": [
       "All-on-Four (also called full-arch implants, permanent dentures or implant-supported dentures) restores a full arch of missing teeth using four strategically placed <a href=\"/dental-implants\">dental implants</a>. They provide a stable foundation for a complete set of fixed teeth.",
       "Unlike traditional dentures, the teeth are anchored in the jawbone, so they are more stable, more comfortable and work more like natural teeth. Angled implant placement can often make use of the bone you have, which may reduce the need for bone grafting.",
-      "The implants are placed in surgery, and the final teeth are attached after the implants have healed and bonded with the bone. Full-arch cases are planned with <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> using a 3D scan of your jaw, and consultations are available at our <a href=\"/surprise-az-periodontist\">Surprise</a> and <a href=\"/avondale-az-periodontist\">Avondale</a> offices."
+      "The implants are placed in surgery, and the final teeth are attached after the implants have healed and bonded with the bone. Full-arch cases are planned with <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a> using a 3D (CBCT) scan of your jaw."
     ],
     "image": "implantModel"
   },
@@ -52,7 +52,7 @@
     },
     {
       "q": "Who is a good candidate?",
-      "a": "People with many missing teeth or severe tooth loss in a full arch who want a permanent, stable replacement. Candidates should have good overall health and enough jawbone to support the implants."
+      "a": "People with many missing teeth or severe tooth loss in a full arch who want a fixed, stable replacement. Candidates should have good overall health and enough jawbone to support the implants."
     },
     {
       "q": "What are the benefits over traditional dentures?",

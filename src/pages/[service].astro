@@ -74,7 +74,7 @@ const schema = [
             <ul class="mt-10 grid gap-px bg-line sm:grid-cols-2">
               {s.highlights.map((h) => (
                 <li class="flex items-start gap-3 bg-white py-4 pr-4 text-navy">
-                  <Icon name="check" class="mt-1 h-4 w-4 shrink-0 text-leaf" />
+                  <span aria-hidden="true" class="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-leaf"></span>
                   {h}
                 </li>
               ))}
@@ -92,7 +92,7 @@ const schema = [
                   {i < relatedServices.length - 1 ? ' · ' : ''}
                 </>
               ))}
-              . Book at our <a href="/surprise-az-periodontist">Surprise</a> or <a href="/avondale-az-periodontist">Avondale</a> office; no referral needed.
+              . No referral needed.
             </p>
           )
         }

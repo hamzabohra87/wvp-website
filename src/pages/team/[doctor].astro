@@ -84,20 +84,6 @@ const schema = [
           }
         </ul>
         <div class="prose-wvp mt-10 text-lg">{d.bio.map((p) => <p set:html={p} />)}</div>
-        {
-          d.legend.length > 0 && (
-            <details class="group mt-10 border-t border-line pt-6">
-              <summary class="link-arrow cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                Just for fun: the legend of Dr. {shortName}
-                <Icon name="chevron" class="h-4 w-4 transition-transform group-open:rotate-180" />
-              </summary>
-              <div class="mt-5 border-l-2 border-leaf bg-paper p-6">
-                <p class="text-[0.875rem] font-semibold uppercase tracking-[0.14em] text-steel">A tongue-in-cheek story, not a biography</p>
-                <div class="prose-wvp mt-4 italic">{d.legend.map((p) => <p>{p}</p>)}</div>
-              </div>
-            </details>
-          )
-        }
       </div>
     </div>
   </section>

@@ -5,7 +5,7 @@
   },
   "hero": {
     "kicker": "Periodontists in Surprise & Avondale, Arizona · Since 2002",
-    "title": "Healthy gums.<br><em>A confident smile.</em>",
+    "title": "We save <em>smiles.</em>",
     "lead": "West Valley Periodontics is a periodontal and dental implant practice with offices in Surprise and Avondale, Arizona. Since 2002, our periodontists have treated gum disease, receding gums, loose teeth and missing teeth for patients across the West Valley. No referral is needed: call the office nearest you. Se habla español.",
     "image": "homeHero"
   },
@@ -64,7 +64,7 @@
       ],
       "bullets": [
         "Two periodontists, including one trained in both periodontics and prosthodontics",
-        "PerioView dental endoscope, LANAP laser therapy and 3D scans",
+        "World-leading technology: the PerioView dental endoscope, LANAP laser therapy and 3D scans",
         "Offices in Surprise and Avondale, open Monday–Friday",
         "No referral needed · Se habla español · CareCredit and Lending Club"
       ],
@@ -87,7 +87,7 @@
       "kicker": "Why it matters",
       "title": "Because your health <em>matters most</em>",
       "body": [
-        "Gum disease doesn’t stay in your mouth. Research has linked periodontitis with heart disease, diabetes, respiratory infections and pregnancy complications, and the <a href=\"https://www.cdc.gov/oral-health/\" target=\"_blank\" rel=\"noopener\">CDC</a> estimates that nearly half of U.S. adults age 30 and older have some form of periodontitis. Treating gum disease is part of protecting your overall health.",
+        "Gum disease doesn’t stay in your mouth. Research has linked periodontitis with heart disease, diabetes, Alzheimer’s disease and pregnancy complications, and the <a href=\"https://www.cdc.gov/oral-health/\" target=\"_blank\" rel=\"noopener\">CDC</a> estimates that nearly half of U.S. adults age 30 and older have some form of periodontitis. Treating gum disease is part of protecting your overall health.",
         "Learn more from the <a href=\"https://www.perio.org/\" target=\"_blank\" rel=\"noopener\">American Academy of Periodontology</a>."
       ],
       "items": [
@@ -100,8 +100,8 @@
           "body": "Gum disease is associated with poorer blood sugar control."
         },
         {
-          "title": "Lungs",
-          "body": "Gum disease is associated with respiratory infections."
+          "title": "Memory",
+          "body": "Gum disease has been linked with memory loss and Alzheimer’s disease."
         },
         {
           "title": "Pregnancy",
