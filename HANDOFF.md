@@ -11,7 +11,7 @@
 
 1. Sign up at resend.com, **ideally with the inbox that should receive requests** (until the domain is verified, Resend's test sender only delivers to the account owner's address).
 2. Create an API key.
-3. In Cloudflare → wvp-website → **Settings → Variables and Secrets**, add:
+3. In Cloudflare → wvp-website → **Settings → Runtime variables and secrets** (not the Builds section), click **Add variable**, choose type **Secret**, and add:
    - `RESEND_API_KEY` = the key (type: Secret)
    - `CONTACT_TO_EMAIL` = the receiving inbox (several allowed, comma-separated)
 4. Redeploy, then send one real test request from `/contact-us`.
