@@ -1,0 +1,110 @@
+{
+  "order": 10,
+  "name": "Extractions & Bone Grafting",
+  "summary": "Gentle tooth removal with a bone graft placed in the socket to preserve the jawbone for a future implant.",
+  "category": "Bone grafting",
+  "seo": {
+    "title": "Tooth Extraction & Bone Grafting | Surprise & Avondale, AZ",
+    "description": "Gentle tooth extractions with socket bone grafting by periodontists in Surprise and Avondale, AZ, preserving the jawbone for a future dental implant."
+  },
+  "hero": {
+    "title": "Tooth Extraction and Bone Grafting",
+    "lead": "When a tooth can’t be saved, we remove it gently and place a bone graft in the empty socket. The graft helps keep the jawbone from shrinking as the area heals, so there is enough bone for a dental implant later.",
+    "image": "extractionHero"
+  },
+  "detail": {
+    "title": "Protecting your bone <em>for the future</em>",
+    "body": [
+      "Saving natural teeth always comes first. Sometimes, though, a tooth is too damaged, cracked or loose from advanced <a href=\"/gum-disease\">gum disease</a> to keep, and removing it is the healthiest choice.",
+      "After a tooth is removed, the bone around the empty socket begins to shrink, most of all in the first months. Placing bone graft material in the socket at the time of the extraction, often called socket preservation, helps keep the bone’s height and width.",
+      "That preserved bone makes a future implant simpler and more predictable, and helps the gumline keep its natural shape. If an implant can go in right away, it can sometimes be placed at the same visit as the extraction."
+    ],
+    "image": "gumExam"
+  },
+  "highlights": [
+    "Gentle removal that protects the surrounding bone",
+    "Bone graft placed at the same visit",
+    "Prepares the site for a future implant",
+    "Local anesthesia and sedation options"
+  ],
+  "blocks": [
+    {
+      "id": "process",
+      "title": "What to expect",
+      "steps": [
+        {
+          "title": "Exam and X-rays",
+          "body": "We examine the tooth and the bone around it and explain your options, including whether the tooth can be saved."
+        },
+        {
+          "title": "Gentle extraction",
+          "body": "With the area fully numbed, the tooth is removed carefully to protect the surrounding bone and gums. <a href=\"/painless-gum-surgery\">Sedation options</a> are available."
+        },
+        {
+          "title": "Socket bone graft",
+          "body": "Bone graft material is placed in the empty socket and the gum is closed over or around it to protect it while it heals."
+        },
+        {
+          "title": "Healing and next steps",
+          "body": "The graft becomes part of your own bone over the next few months. Once the site has healed, it’s ready for a <a href=\"/dental-implants\">dental implant</a>."
+        }
+      ]
+    },
+    {
+      "id": "aftercare",
+      "title": "Caring for the area after an extraction",
+      "bullets": [
+        "Bite gently on gauze to control bleeding for the first hour",
+        "Avoid using a straw, spitting forcefully and smoking for the first few days, so the healing clot stays in place",
+        "Eat soft foods and chew on the other side",
+        "Use ice packs on your cheek to reduce swelling for the first day",
+        "Follow the specific instructions we give you, and call us if bleeding, pain or swelling gets worse instead of better"
+      ]
+    }
+  ],
+  "relatedSymptoms": [
+    "loose-teeth"
+  ],
+  "relatedServices": [
+    "dental-implants",
+    "ridge-augmentation",
+    "painless-gum-surgery"
+  ],
+  "reviewer": "clark-chen",
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Tooth extraction with socket preservation bone graft",
+    "alternateName": [
+      "Tooth extraction",
+      "Socket preservation",
+      "Socket graft",
+      "Extraction site bone graft"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why put a bone graft in after an extraction?",
+      "a": "After a tooth is removed, the bone around the socket shrinks, most of all in the first months. A bone graft placed at the time of the extraction helps preserve the bone, so a dental implant can be placed later and the gumline keeps its shape."
+    },
+    {
+      "q": "Do I need a bone graft if I’m not getting an implant right away?",
+      "a": "If you may want an implant in the future, preserving the bone now usually makes that easier. We’ll talk through your plans and recommend what makes sense for you."
+    },
+    {
+      "q": "Does a tooth extraction hurt?",
+      "a": "The area is fully numbed, so you should feel pressure but not pain. Sedation options, including nitrous oxide, oral sedation and IV sedation, are available for anxious patients."
+    },
+    {
+      "q": "What is recovery like?",
+      "a": "Most people feel better within a few days. Expect some swelling and tenderness at first. Eat soft foods, avoid straws, spitting and smoking for the first few days, and follow your aftercare instructions."
+    },
+    {
+      "q": "Can an implant be placed the same day?",
+      "a": "Sometimes. When the bone and gums are healthy enough, an implant can be placed right after the extraction. Otherwise the graft heals first, usually over a few months."
+    },
+    {
+      "q": "Is extraction and bone grafting covered by insurance?",
+      "a": "Many plans cover extractions, and some cover part of the bone graft. We verify your benefits before treatment, and Cherry financing is available."
+    }
+  ]
+}

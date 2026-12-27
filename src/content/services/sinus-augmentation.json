@@ -1,0 +1,96 @@
+{
+  "order": 12,
+  "name": "Sinus Augmentation",
+  "summary": "A sinus lift adds bone to the upper back jaw so dental implants can replace missing upper molars and premolars.",
+  "category": "Bone grafting",
+  "seo": {
+    "title": "Sinus Lift (Sinus Augmentation) | Surprise & Avondale, AZ",
+    "description": "Sinus augmentation (sinus lift) by periodontists in Surprise and Avondale, AZ: adding bone to the upper back jaw so dental implants can replace missing upper back teeth."
+  },
+  "hero": {
+    "title": "Sinus Augmentation (Sinus Lift)",
+    "lead": "A sinus augmentation, or sinus lift, adds bone to the upper jaw in the area of the back teeth. The floor of the sinus is gently raised and bone graft material is placed beneath it, so there is enough bone to hold a dental implant.",
+    "image": "sinusHero"
+  },
+  "detail": {
+    "title": "Making room for <em>implants in the upper jaw</em>",
+    "body": [
+      "The roots of the upper back teeth sit just below the maxillary sinuses, the air spaces behind your cheeks. After those teeth are lost, the bone underneath slowly shrinks, and the sinus can expand into the space. Often there isn’t enough height of bone left to hold an implant securely.",
+      "A sinus lift solves this. We lift the thin membrane that lines the floor of the sinus and place bone graft material underneath it. Over the following months the graft becomes part of your own bone, giving an implant a solid foundation.",
+      "We plan every sinus lift with X-rays (CBCT) along with a 3D scan, which show exactly how much bone you have and where the sinus sits. When there is already enough bone to stabilize it, the implant can sometimes be placed at the same visit."
+    ],
+    "image": "xrayConsult"
+  },
+  "highlights": [
+    "Rebuilds bone in the upper back jaw",
+    "Makes implants possible where bone is thin",
+    "Planned with X-rays (CBCT) and a 3D scan",
+    "Comfortable care with local anesthesia and sedation options"
+  ],
+  "blocks": [
+    {
+      "id": "process",
+      "title": "What to expect",
+      "steps": [
+        {
+          "title": "Consultation and imaging",
+          "body": "An exam, X-rays (CBCT) and a 3D scan to measure the bone height and see the shape of your sinus."
+        },
+        {
+          "title": "The sinus lift",
+          "body": "With the area numbed, the sinus floor is gently raised and bone graft material is placed beneath it. <a href=\"/painless-gum-surgery\">Sedation options</a> are available if you’d like them."
+        },
+        {
+          "title": "Healing",
+          "body": "The graft fuses with your own bone over several months. We check your healing at follow-up visits."
+        },
+        {
+          "title": "Implant placement",
+          "body": "Once the new bone is ready, the <a href=\"/dental-implants\">dental implant</a> is placed. In some cases this happens at the same visit as the sinus lift."
+        }
+      ]
+    }
+  ],
+  "relatedSymptoms": [],
+  "relatedServices": [
+    "dental-implants",
+    "ridge-augmentation",
+    "extraction-and-bone-grafting"
+  ],
+  "reviewer": "clark-chen",
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Sinus augmentation",
+    "alternateName": [
+      "Sinus lift",
+      "Sinus floor elevation",
+      "Sinus graft"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is a sinus lift?",
+      "a": "A sinus lift (sinus augmentation) adds bone to the upper jaw near the molars and premolars by gently raising the sinus floor and placing bone graft material beneath it. It creates enough bone to hold a dental implant."
+    },
+    {
+      "q": "Why would I need one?",
+      "a": "After upper back teeth are lost, the bone there shrinks and the sinus can expand into the space. If there isn’t enough bone height left for an implant, a sinus lift rebuilds it."
+    },
+    {
+      "q": "Does a sinus lift hurt?",
+      "a": "The area is fully numbed, so you should feel pressure but not pain during the procedure. Sedation is also available. Afterward, some swelling and mild discomfort for a few days is normal."
+    },
+    {
+      "q": "What is recovery like?",
+      "a": "Most people return to normal activities within a few days. To protect the graft while it heals, avoid blowing your nose forcefully, sneeze with your mouth open, and follow the aftercare instructions we give you."
+    },
+    {
+      "q": "How long before I can get my implant?",
+      "a": "It depends on how much bone was added. The graft usually needs several months to mature before the implant is placed. When enough bone is already present, the implant can sometimes be placed at the same time as the sinus lift."
+    },
+    {
+      "q": "Is a sinus lift covered by insurance?",
+      "a": "Coverage varies by plan. We verify your benefits before treatment, and Cherry financing is available."
+    }
+  ]
+}

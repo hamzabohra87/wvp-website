@@ -56,6 +56,10 @@ export const images = {
   implantsHero: { src: implantModel, alt: 'A clinician holding a dental model with an implant-supported crown', position: '40% center' },
   allOnFourHero: { src: allOnFourModel, alt: 'A model of a full-arch, implant-supported set of teeth', position: '50% center' },
   graftingHero: { src: healthyGums, alt: 'A close-up of a healthy gumline and smile', position: '50% 40%' },
+  extractionHero: { src: gumExam, alt: 'A periodontist examining a patient’s teeth and gums before treatment', position: '35% center' },
+  ridgeHero: { src: implantModel, alt: 'A clinician holding a dental model with an implant-supported crown', position: '40% center' },
+  sinusHero: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient to plan treatment', position: '70% center' },
+  nightGuardHero: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit at West Valley Periodontics', position: '70% center' },
   maintenanceHero: { src: scalingTreatment, alt: 'A patient receiving a periodontal maintenance cleaning', position: '50% 40%' },
 
   // ---- Symptom, location and guide page banners

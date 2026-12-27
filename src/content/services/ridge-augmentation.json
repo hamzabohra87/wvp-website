@@ -1,0 +1,98 @@
+{
+  "order": 11,
+  "name": "Ridge Augmentation",
+  "summary": "Rebuilding the width and height of the jawbone where teeth are missing, for implants or a natural-looking bridge.",
+  "category": "Bone grafting",
+  "seo": {
+    "title": "Ridge Augmentation (Bone Grafting) | Surprise & Avondale, AZ",
+    "description": "Ridge augmentation by periodontists in Surprise and Avondale, AZ: rebuilding jawbone lost after missing teeth so dental implants can be placed."
+  },
+  "hero": {
+    "title": "Ridge Augmentation",
+    "lead": "Ridge augmentation rebuilds the jawbone where teeth are missing. When the bone has become too thin or too short after tooth loss, bone graft material is added to restore its shape, so a dental implant can be placed or a bridge can look natural.",
+    "image": "ridgeHero"
+  },
+  "detail": {
+    "title": "Restoring the bone <em>after tooth loss</em>",
+    "body": [
+      "The alveolar ridge is the part of the jawbone that holds the teeth. Once a tooth is gone, the bone it supported no longer gets the stimulation it needs and gradually shrinks in width and height. <a href=\"/gum-disease\">Gum disease</a>, injury and wearing a denture can add to this bone loss.",
+      "A ridge that has narrowed may not be able to hold an implant, and a collapsed area can leave a visible dip in the gumline under a bridge. Ridge augmentation adds bone graft material, usually covered with a protective membrane, to rebuild the ridge to the right shape.",
+      "We plan each case with X-rays (CBCT) along with a 3D scan. Depending on how much bone is needed, the graft is placed before the implant or at the same time."
+    ],
+    "image": "implantModel"
+  },
+  "highlights": [
+    "Rebuilds bone lost after missing teeth",
+    "Makes room for dental implants",
+    "Restores a natural gumline under bridges",
+    "Planned with X-rays (CBCT) and a 3D scan"
+  ],
+  "blocks": [
+    {
+      "id": "process",
+      "title": "What to expect",
+      "steps": [
+        {
+          "title": "Consultation and imaging",
+          "body": "An exam, X-rays (CBCT) and a 3D scan to measure the ridge and plan how much bone to rebuild."
+        },
+        {
+          "title": "Bone grafting",
+          "body": "With the area numbed, bone graft material is placed along the ridge and protected so it can heal. <a href=\"/painless-gum-surgery\">Sedation options</a> are available."
+        },
+        {
+          "title": "Healing",
+          "body": "Over several months the graft becomes part of your own bone. We see you for follow-up visits along the way."
+        },
+        {
+          "title": "Implant or restoration",
+          "body": "Once the ridge has healed, the <a href=\"/dental-implants\">implant</a> is placed, or your dentist completes the bridge."
+        }
+      ]
+    }
+  ],
+  "relatedSymptoms": [
+    "loose-teeth"
+  ],
+  "relatedServices": [
+    "dental-implants",
+    "extraction-and-bone-grafting",
+    "sinus-augmentation"
+  ],
+  "reviewer": "clark-chen",
+  "medical": {
+    "type": "SurgicalProcedure",
+    "name": "Alveolar ridge augmentation",
+    "alternateName": [
+      "Ridge augmentation",
+      "Bone grafting for dental implants",
+      "Guided bone regeneration"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is ridge augmentation?",
+      "a": "Ridge augmentation is a bone graft that rebuilds the width or height of the jawbone where teeth are missing, so implants can be placed or a bridge can look natural."
+    },
+    {
+      "q": "Why does the jawbone shrink after a tooth is lost?",
+      "a": "Tooth roots stimulate the bone around them. Without a root, the bone gradually shrinks, most of all in the first months after the tooth is lost. Gum disease and wearing a denture can add to the loss."
+    },
+    {
+      "q": "Do I need ridge augmentation before an implant?",
+      "a": "Only if there isn’t enough bone to hold the implant securely. Your X-rays (CBCT) and 3D scan show us exactly how much bone you have, and we’ll tell you whether grafting is needed."
+    },
+    {
+      "q": "Is it painful?",
+      "a": "The area is fully numbed during the procedure, and sedation is available. Some swelling and soreness for a few days afterward is normal and usually managed with over-the-counter pain relievers."
+    },
+    {
+      "q": "How long does healing take?",
+      "a": "The graft usually needs several months to mature before an implant is placed. Smaller grafts can sometimes be done at the same visit as the implant."
+    },
+    {
+      "q": "Is ridge augmentation covered by insurance?",
+      "a": "Coverage varies by plan. We verify your benefits before treatment, and Cherry financing is available."
+    }
+  ]
+}

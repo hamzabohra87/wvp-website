@@ -114,6 +114,10 @@ export const serviceLinks: NavChild[] = [
   { label: 'Dental Implants', href: '/dental-implants' },
   { label: 'All-on-X Dental Implants', href: '/all-on-four-implant-surgery' },
   { label: 'Gum Grafting', href: '/tissue-grafting' },
+  { label: 'Extractions & Bone Grafting', href: '/extraction-and-bone-grafting' },
+  { label: 'Ridge Augmentation', href: '/ridge-augmentation' },
+  { label: 'Sinus Augmentation', href: '/sinus-augmentation' },
+  { label: 'Night Guards', href: '/night-guards' },
 ];
 
 /** Symptom pages (src/content/articles/, kind "symptom") */

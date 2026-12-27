@@ -1,0 +1,98 @@
+{
+  "order": 13,
+  "name": "Night Guards",
+  "summary": "Custom-made night guards that protect your teeth, gums, implants and dental work from clenching and grinding.",
+  "category": "Protecting your teeth",
+  "seo": {
+    "title": "Custom Night Guards for Teeth Grinding | Surprise & Avondale, AZ",
+    "description": "Custom night guards for teeth grinding and clenching from periodontists in Surprise and Avondale, AZ. Protect your teeth, gums, implants and dental work."
+  },
+  "hero": {
+    "title": "Custom Night Guards",
+    "lead": "A night guard is a thin, custom-made appliance you wear over your teeth while you sleep. It cushions the force of clenching and grinding (bruxism), protecting your teeth, the bone and gums that support them, and any crowns or implants.",
+    "image": "nightGuardHero"
+  },
+  "detail": {
+    "title": "Protection from <em>grinding and clenching</em>",
+    "body": [
+      "Many people clench or grind their teeth at night without knowing it. Over time the extra force can wear down and chip teeth, make them sensitive, and leave your jaw sore in the morning.",
+      "Grinding also strains the bone and gums around each tooth. When <a href=\"/gum-disease\">gum disease</a> has already weakened that support, heavy forces can make <a href=\"/loose-teeth\">loose teeth</a> worse, and they can contribute to <a href=\"/receding-gums\">receding gums</a>. A night guard spreads those forces out and takes the pressure off.",
+      "Your guard is made to fit your teeth exactly, so it stays in place, feels comfortable and lasts. Store-bought, boil-and-bite guards are bulkier and fit less precisely."
+    ],
+    "image": "toothModel"
+  },
+  "highlights": [
+    "Custom-fitted for comfort",
+    "Protects teeth from wear and chipping",
+    "Takes pressure off the bone and gums",
+    "Protects crowns, bridges and implants"
+  ],
+  "blocks": [
+    {
+      "id": "signs",
+      "title": "Signs you may be grinding your teeth",
+      "bullets": [
+        "Sore jaw muscles or a tired jaw when you wake up",
+        "Morning headaches, often around the temples",
+        "Teeth that look flat, worn, chipped or cracked",
+        "Teeth that are sensitive or feel loose",
+        "A partner who hears you grinding at night"
+      ]
+    },
+    {
+      "id": "care",
+      "title": "Caring for your night guard",
+      "bullets": [
+        "Rinse it after each use and brush it gently with cool water",
+        "Let it dry, then keep it in its case",
+        "Keep it away from heat, which can warp it, and out of reach of pets",
+        "Bring it to your checkups so we can make sure it still fits well"
+      ]
+    }
+  ],
+  "relatedSymptoms": [
+    "loose-teeth",
+    "receding-gums"
+  ],
+  "relatedServices": [
+    "periodontal-maintenance",
+    "dental-implants",
+    "gum-disease"
+  ],
+  "medical": {
+    "type": "TherapeuticProcedure",
+    "name": "Occlusal guard for bruxism",
+    "alternateName": [
+      "Night guard",
+      "Occlusal guard",
+      "Bite guard",
+      "Mouth guard for teeth grinding"
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is a night guard?",
+      "a": "A night guard (occlusal guard) is a thin, custom-made appliance worn over the teeth during sleep. It cushions the force of clenching and grinding to protect your teeth, gums, bone and dental work."
+    },
+    {
+      "q": "How do I know if I grind my teeth?",
+      "a": "Common signs are a sore jaw or headaches in the morning, worn, flat or chipped teeth, sensitive teeth, and a partner hearing you grind. We also look for signs of grinding at your exam."
+    },
+    {
+      "q": "Why would a periodontist recommend a night guard?",
+      "a": "Grinding puts heavy force on the bone and gums that hold your teeth. If gum disease has already weakened that support, the extra force can make teeth looser. A night guard also protects implants, crowns and bridges."
+    },
+    {
+      "q": "Is a custom night guard better than a store-bought one?",
+      "a": "A custom guard is made to fit your teeth exactly, so it is thinner, more comfortable, stays in place and lasts longer. Store-bought guards fit loosely and can be bulky."
+    },
+    {
+      "q": "How long does a night guard last?",
+      "a": "It depends on how hard you grind. Bring it to your checkups so we can check the fit and let you know when it needs replacing."
+    },
+    {
+      "q": "Is a night guard covered by insurance?",
+      "a": "Coverage varies by plan. We verify your benefits before we make your guard, and Cherry financing is available."
+    }
+  ]
+}

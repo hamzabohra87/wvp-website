@@ -86,7 +86,7 @@ const services = defineCollection({
     summary: z.string(),
     seo,
     /** Group on the Services page */
-    category: z.enum(['Treating gum disease', 'Diagnosis', 'Replacing teeth', 'Restoring the gumline']),
+    category: z.enum(['Treating gum disease', 'Diagnosis', 'Replacing teeth', 'Restoring the gumline', 'Bone grafting', 'Protecting your teeth']),
     /** hero.title + " in Surprise & Avondale, AZ" is the page's H1. hero.lead is the answer-first opening paragraph. */
     hero: z.object({ title: z.string(), lead: z.string(), image: z.string() }),
     detail: z.object({ title: z.string(), body: z.array(z.string()), image: z.string() }),

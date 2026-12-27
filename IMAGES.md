@@ -28,6 +28,6 @@ Logos: `public/images/logos/` (insurance: Delta Dental, MetLife, Cigna, Aetna). 
 
 ## Banners for symptom, office and guide pages
 
-`bleedingGumsHero`, `recedingGumsHero`, `looseTeethHero`, `badBreathHero`, `gumPainHero`, `periodontistHero`, `referringHero`, `surpriseHero`, `avondaleHero`, `maintenanceHero` reuse the photos above. Real photos of each office (outside, front desk, a treatment room) would make the Surprise and Avondale pages stronger: send them and point `surpriseHero` / `avondaleHero` at them.
+`bleedingGumsHero`, `recedingGumsHero`, `looseTeethHero`, `badBreathHero`, `gumPainHero`, `periodontistHero`, `referringHero`, `surpriseHero`, `avondaleHero`, `maintenanceHero`, `extractionHero`, `ridgeHero`, `sinusHero`, `nightGuardHero` reuse the photos above (real photos of a night guard, or of extraction/bone-graft and sinus-lift cases, would be better: send them and point those slots at them). Real photos of each office (outside, front desk, a treatment room) would make the Surprise and Avondale pages stronger: send them and point `surpriseHero` / `avondaleHero` at them.
 
 All banners now have descriptive alt text (it helps image search and AI tools), and each treatment, symptom, office and doctor page gets its own 1200×630 social-share image cut from its banner at build time.
