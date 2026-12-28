@@ -25,7 +25,20 @@ const shortName = d.name.replace('Dr. ', '').split(' ').pop();
 const reviews = (await getTestimonials()).filter((t) => t.mentions.includes(doctor.id));
 const og = await ogImageFor(d.image);
 const title = `${d.name}, ${d.credentials} | Periodontist in Surprise & Avondale, AZ`;
-const description = `${d.intro.split('. ')[0]}.`.slice(0, 165);
+// Meta description: the doctor's own `description` if set, otherwise the intro,
+// trimmed to whole sentences (never cut mid-word) under ~155 characters.
+const fitSentences = (text: string, max = 155) => {
+  if (text.length <= max) return text;
+  const sentences = text.match(/[^.!?]+(?:[.!?](?=\s|$))+(?:\s+|$)/g) ?? [text];
+  let out = '';
+  for (const s of sentences) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  out = out.trim();
+  return out.length >= 50 ? out : text.slice(0, max).replace(/\s+\S*$/, '') + '…';
+};
+const description = d.description ?? fitSentences(d.intro);
 
 const person = {
   '@type': 'Person',
@@ -50,7 +63,7 @@ const schema = [
   breadcrumbs([{ name: 'Our Team', path: '/team' }, { name: d.name }]),
 ];
 ---
-<Base title={title.length > 70 ? `${d.name}, ${d.credentials} | West Valley Periodontics` : title} description={description.length >= 50 ? description : d.intro.slice(0, 160)} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
+<Base title={title.length > 70 ? `${d.name}, ${d.credentials} | West Valley Periodontics` : title} description={description} ogImage={og.src} ogImageAlt={og.alt} schema={schema}>
   <PageHero
     kicker={d.credentials}
     title={`${d.name}, ${d.credentials}`}

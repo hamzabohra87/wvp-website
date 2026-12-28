@@ -138,6 +138,8 @@ const doctors = defineCollection({
     image: z.string(),
     /** Factual one-paragraph introduction (first thing on the doctor's page) */
     intro: z.string(),
+    /** Optional meta description for search results (keep under ~155 characters) */
+    description: z.string().max(160).optional(),
     /** "Credentials at a glance" list */
     credentialsList: z.array(z.string()).default([]),
     /** For schema.org Person */
