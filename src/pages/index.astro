@@ -84,9 +84,9 @@ const hero = img(page.hero.image);
   <section class="section bg-paper">
     <div class="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
       <div class="lg:col-span-4">
+        {need.cta && <a href={need.cta.href} class="link-arrow mb-8">{need.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
         <SectionHeading kicker={need.kicker} title={need.title} />
         <div class="prose-wvp mt-6 text-lg">{need.body.map((p) => <p set:html={p} />)}</div>
-        {need.cta && <a href={need.cta.href} class="link-arrow mt-8">{need.cta.label}<Icon name="arrow" class="h-4 w-4" /></a>}
       </div>
       <div class="lg:col-span-8">
         <LinkList items={need.items.map((it) => ({ href: it.body!, title: it.title }))} />

@@ -57,9 +57,9 @@
     },
     "intro": {
       "kicker": "About us",
-      "title": "Specialists in the gums <em>and bone</em>",
+      "title": "Specializing in gum disease <em>and dental implants</em>",
       "body": [
-        "Founded in 2002 by periodontist <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a>, West Valley Periodontics treats the gums and bone that hold your teeth in place. Our two periodontists, Dr. Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, offer everything from non-surgical <a href=\"/scaling-and-root-planing\">deep cleaning</a> to <a href=\"/laser-gum-surgery\">LANAP laser gum therapy</a>, <a href=\"/tissue-grafting\">gum grafts</a> and <a href=\"/dental-implants\">dental implants</a>.",
+        "Founded in 2002 by periodontist <a href=\"/team/dr-aziz-bohra\">Dr. Aziz Bohra</a>, West Valley Periodontics treats the gums and bone that hold your teeth in place. Our two periodontists, Dr. Aziz Bohra and <a href=\"/team/dr-clark-chen\">Dr. Clark Chen</a>, offer non-surgical <a href=\"/scaling-and-root-planing\">deep cleaning</a>, <a href=\"/laser-gum-surgery\">LANAP laser gum therapy</a>, <a href=\"/tissue-grafting\">gum grafts</a> and <a href=\"/dental-implants\">dental implants</a>.",
         "Our treatment rooms are equipped with the <a href=\"/perioview-dental-endoscope\">PerioView dental endoscope</a>, which lets us see below the gumline without incisions. Dr. Bohra is a co-founder of PerioView."
       ],
       "bullets": [
@@ -77,7 +77,7 @@
     "services": {
       "kicker": "What we treat",
       "title": "Specialist care for your <em>gums and smile</em>",
-      "lead": "Every treatment we provide is planned and performed by a periodontist, a dentist with three additional years of specialty training in the gums, the bone and dental implants.",
+      "lead": "Every treatment we provide is planned and performed by a periodontist (a dentist with three additional years of specialty training).",
       "cta": {
         "label": "All services",
         "href": "/services"
@@ -140,7 +140,7 @@
         },
         {
           "title": "Patient care & comfort",
-          "body": "Your satisfaction and comfort are fundamental to our approach. Our goal is to improve your oral health while keeping you at ease throughout treatment."
+          "body": "Your satisfaction and comfort are fundamental to our approach. Our goal is to improve your oral health while keeping you at ease throughout your treatment."
         },
         {
           "title": "Personalized care",
