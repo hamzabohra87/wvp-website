@@ -23,6 +23,12 @@ import gumExam from '../assets/images/gum-exam.jpg';
 import scalingTreatment from '../assets/images/scaling-treatment.jpg';
 import allOnFourModel from '../assets/images/all-on-four-model.jpg';
 import healthyGums from '../assets/images/healthy-gums.jpg';
+import teachingPittPeriodontics from '../assets/images/teaching-pitt-periodontics.jpg';
+import teachingPittResidents from '../assets/images/teaching-pitt-residents.jpg';
+import teachingLecture from '../assets/images/teaching-lecture.jpg';
+import teachingResidentsPerioview from '../assets/images/teaching-residents-perioview.jpg';
+import teachingEndoscopyLecture from '../assets/images/teaching-endoscopy-lecture.jpg';
+import teachingHandsOn from '../assets/images/teaching-hands-on-training.jpg';
 import placeholder from '../assets/images/placeholder.jpg';
 
 export type ImageSlot = {
@@ -85,6 +91,13 @@ export const images = {
   allOnFourModel: { src: allOnFourModel, alt: 'A model of a full-arch, implant-supported set of teeth' },
   healthyGums: { src: healthyGums, alt: 'A close-up of healthy pink gums and a bright smile' },
   xrayConsult: { src: xrayConsult, alt: 'A periodontist reviewing a dental X-ray with a patient' },
+  // ---- Dr. Bohra teaching and lecturing (his profile page)
+  teachPittPeriodontics: { src: teachingPittPeriodontics, alt: 'Dr. Aziz Bohra with periodontics faculty and residents in front of the University of Pittsburgh periodontics department sign', position: 'center 55%' },
+  teachPittResidents: { src: teachingPittResidents, alt: 'Dr. Aziz Bohra with a class of periodontal residents at the University of Pittsburgh, with PerioView endoscope images on the screen behind them', position: 'center 60%' },
+  teachLecture: { src: teachingLecture, alt: 'Dr. Aziz Bohra giving a lecture on gum disease, with a PerioView endoscope unit at the side of the room', position: '60% center' },
+  teachResidentsPerioview: { src: teachingResidentsPerioview, alt: 'Dr. Aziz Bohra with periodontal residents and faculty gathered around a PerioView endoscope unit', position: 'center 55%' },
+  teachEndoscopyLecture: { src: teachingEndoscopyLecture, alt: 'A lecture slide titled Evolution of Dental Endoscopy, showing earlier endoscope systems and the PerioView', position: 'center 30%' },
+  teachHandsOn: { src: teachingHandsOn, alt: 'Periodontal residents treating a patient with the PerioView endoscope during hands-on training', position: 'center 45%' },
   perioviewExplorer: { src: perioviewExplorerCloseup, alt: 'The PerioView explorer, a thin endoscope probe, held at the gumline during a deep cleaning', position: '40% center' },
   toothModel: { src: toothModelTray, alt: 'A tooth model on the tray of a dental treatment unit' },
 

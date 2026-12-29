@@ -31,3 +31,8 @@ Logos: `public/images/logos/` (insurance: Delta Dental, MetLife, Cigna, Aetna). 
 `bleedingGumsHero`, `recedingGumsHero`, `looseTeethHero`, `badBreathHero`, `gumPainHero`, `periodontistHero`, `referringHero`, `surpriseHero`, `avondaleHero`, `maintenanceHero`, `extractionHero`, `ridgeHero`, `sinusHero`, `nightGuardHero` reuse the photos above (real photos of a night guard, or of extraction/bone-graft and sinus-lift cases, would be better: send them and point those slots at them). Real photos of each office (outside, front desk, a treatment room) would make the Surprise and Avondale pages stronger: send them and point `surpriseHero` / `avondaleHero` at them.
 
 All banners now have descriptive alt text (it helps image search and AI tools), and each treatment, symptom, office and doctor page gets its own 1200×630 social-share image cut from its banner at build time.
+
+## Dr. Bohra: teaching & lecturing (his profile page, `#teaching`)
+
+Slots `teachPittPeriodontics`, `teachPittResidents`, `teachLecture`, `teachHandsOn`, `teachEndoscopyLecture`, `teachResidentsPerioview` (files `teaching-*.jpg`), supplied by the practice in Dec 2026. Captions live in `src/content/doctors.json` → `teaching.photos` (`wide: true` = landscape, spans two columns). Only the University of Pittsburgh photos are confirmed by location; keep other captions general unless the practice confirms where they were taken. Photos showing patients must be ones the patient agreed to.
+

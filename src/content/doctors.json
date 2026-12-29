@@ -34,7 +34,40 @@
     "bio": [
       "Dr. Bohra earned his Doctor of Dental Surgery (DDS) at Marquette University School of Dentistry, then completed his specialty training in periodontics, along with a Master of Science in Oral Biology, at the University of Louisville. He founded West Valley Periodontics in 2002 and treats gum disease, receding gums and missing teeth for patients across the West Valley, with a focus on minimally invasive care.",
       "Periodontal endoscopy lets a periodontist see the root surface below the gumline without cutting the gums open. Dr. Bohra has worked with the technology for over 15 years, and that experience led him to co-found PerioView, to carry it forward and make it more accessible. In our treatment rooms, the <a href=\"/perioview-dental-endoscope\">PerioView endoscope</a> is part of everyday care, so patients can be treated less invasively and see exactly what their periodontal therapist sees."
-    ]
+    ],
+    "teaching": {
+      "kicker": "Teaching & lecturing",
+      "title": "Teaching the next generation of <em>periodontists</em>",
+      "lead": "Dr. Bohra trains periodontal residents and lectures on periodontal endoscopy and minimally invasive treatment at universities in the United States and abroad. These photos are from his recent teaching visits.",
+      "photos": [
+        {
+          "image": "teachPittPeriodontics",
+          "caption": "With periodontics faculty and residents at the University of Pittsburgh",
+          "wide": true
+        },
+        {
+          "image": "teachLecture",
+          "caption": "Lecturing on gum disease"
+        },
+        {
+          "image": "teachPittResidents",
+          "caption": "Teaching PerioView endoscopy to periodontal residents at the University of Pittsburgh"
+        },
+        {
+          "image": "teachHandsOn",
+          "caption": "Hands-on PerioView training with periodontal residents"
+        },
+        {
+          "image": "teachEndoscopyLecture",
+          "caption": "Presenting the evolution of dental endoscopy, from early systems to PerioView"
+        },
+        {
+          "image": "teachResidentsPerioview",
+          "caption": "With periodontal residents and faculty after a PerioView training session",
+          "wide": true
+        }
+      ]
+    }
   },
   {
     "id": "clark-chen",

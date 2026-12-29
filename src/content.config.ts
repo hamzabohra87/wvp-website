@@ -152,6 +152,15 @@ const doctors = defineCollection({
       knowsAbout: z.array(z.string()).default([]),
     }),
     bio: z.array(z.string()),
+    /** Optional photo section, e.g. teaching and lecturing (image = slot in src/data/images.ts) */
+    teaching: z
+      .object({
+        kicker: z.string(),
+        title: z.string(),
+        lead: z.string(),
+        photos: z.array(z.object({ image: z.string(), caption: z.string(), wide: z.boolean().default(false) })),
+      })
+      .optional(),
     /** Optional light-hearted story, shown separately and clearly labelled as humor */
   }),
 });
